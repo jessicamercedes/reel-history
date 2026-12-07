@@ -3836,11 +3836,11 @@ window.TMDB_DATA = {
    }
   },
   "queen-cleopatra": {
-   "tmdbId": 218804,
+   "tmdbId": 224387,
    "type": "tv",
    "poster": "posters/queen-cleopatra.jpg",
-   "tmdbUrl": "https://www.themoviedb.org/tv/218804",
-   "imdbUrl": "https://www.imdb.com/title/tt15305648/",
+   "tmdbUrl": "https://www.themoviedb.org/tv/224387",
+   "imdbUrl": "https://www.imdb.com/title/tt27528139/",
    "watch": {
     "US": {
      "stream": [
@@ -3849,7 +3849,7 @@ window.TMDB_DATA = {
      ],
      "rent": [],
      "buy": [],
-     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=US"
+     "link": "https://www.themoviedb.org/tv/224387-queen-cleopatra/watch?locale=US"
     },
     "MX": {
      "stream": [
@@ -3858,7 +3858,7 @@ window.TMDB_DATA = {
      ],
      "rent": [],
      "buy": [],
-     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=MX"
+     "link": "https://www.themoviedb.org/tv/224387-queen-cleopatra/watch?locale=MX"
     },
     "ES": {
      "stream": [
@@ -3867,7 +3867,7 @@ window.TMDB_DATA = {
      ],
      "rent": [],
      "buy": [],
-     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=ES"
+     "link": "https://www.themoviedb.org/tv/224387-queen-cleopatra/watch?locale=ES"
     },
     "GB": {
      "stream": [
@@ -3876,7 +3876,7 @@ window.TMDB_DATA = {
      ],
      "rent": [],
      "buy": [],
-     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=GB"
+     "link": "https://www.themoviedb.org/tv/224387-queen-cleopatra/watch?locale=GB"
     },
     "CA": {
      "stream": [
@@ -3885,7 +3885,7 @@ window.TMDB_DATA = {
      ],
      "rent": [],
      "buy": [],
-     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=CA"
+     "link": "https://www.themoviedb.org/tv/224387-queen-cleopatra/watch?locale=CA"
     }
    }
   },
