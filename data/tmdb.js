@@ -9,6 +9,867 @@ window.TMDB_DATA = {
   "CA"
  ],
  "titles": {
+  "cosmos-1980": {
+   "tmdbId": 1430,
+   "type": "tv",
+   "poster": "posters/cosmos-1980.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/1430",
+   "imdbUrl": "https://www.imdb.com/title/tt0081846/",
+   "watch": {}
+  },
+  "cosmos-2014": {
+   "tmdbId": 58474,
+   "type": "tv",
+   "poster": "posters/cosmos-2014.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/58474",
+   "imdbUrl": "https://www.imdb.com/title/tt2395695/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=CA"
+    }
+   }
+  },
+  "cosmos-2020": {
+   "tmdbId": 58474,
+   "type": "tv",
+   "poster": "posters/cosmos-2020.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/58474",
+   "imdbUrl": "https://www.imdb.com/title/tt2395695/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/58474-cosmos/watch?locale=CA"
+    }
+   }
+  },
+  "into-the-universe": {
+   "tmdbId": 32609,
+   "type": "tv",
+   "poster": "posters/into-the-universe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/32609",
+   "imdbUrl": "https://www.imdb.com/title/tt1655078/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Discovery+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/32609-into-the-universe-with-stephen-hawking/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/32609-into-the-universe-with-stephen-hawking/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/32609-into-the-universe-with-stephen-hawking/watch?locale=CA"
+    }
+   }
+  },
+  "the-universe": {
+   "tmdbId": 2622,
+   "type": "tv",
+   "poster": "posters/the-universe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/2622",
+   "imdbUrl": "https://www.imdb.com/title/tt1051155/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Philo",
+      "HISTORY Vault Apple TV channel",
+      "HISTORY Vault Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "History",
+      "The Roku Channel",
+      "History"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/2622-the-universe/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Tivify"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/2622-the-universe/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/2622-the-universe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/2622-the-universe/watch?locale=CA"
+    }
+   }
+  },
+  "how-the-universe-works": {
+   "tmdbId": 33827,
+   "type": "tv",
+   "poster": "posters/how-the-universe-works.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/33827",
+   "imdbUrl": "https://www.imdb.com/title/tt1832668/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Philo",
+      "Discovery+ Amazon Channel",
+      "Science Channel",
+      "HBO Max",
+      "Discovery +",
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/33827-how-the-universe-works/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/33827-how-the-universe-works/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/33827-how-the-universe-works/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Sky Go",
+      "Discovery+ Amazon Channel",
+      "Discovery+",
+      "HBO Max"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/33827-how-the-universe-works/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Discovery +",
+      "Discovery+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/33827-how-the-universe-works/watch?locale=CA"
+    }
+   }
+  },
+  "wonders-of-the-universe": {
+   "tmdbId": 37783,
+   "type": "tv",
+   "poster": "posters/wonders-of-the-universe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/37783",
+   "imdbUrl": "https://www.imdb.com/title/tt1854226/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/37783-wonders-of-the-universe/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/37783-wonders-of-the-universe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/37783-wonders-of-the-universe/watch?locale=CA"
+    }
+   }
+  },
+  "journey-of-the-universe": {
+   "tmdbId": 291571,
+   "type": "movie",
+   "poster": "posters/journey-of-the-universe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/291571",
+   "imdbUrl": "https://www.imdb.com/title/tt1907696/",
+   "watch": {
+    "US": {
+     "stream": [
+      "FlixFling",
+      "CuriosityStream Apple TV channel",
+      "CuriosityStream Amazon Channel",
+      "Kanopy",
+      "Hoopla",
+      "FlixHouse",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "FlixFling"
+     ],
+     "buy": [
+      "Amazon Video",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/291571-journey-of-the-universe/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/291571-journey-of-the-universe/watch?locale=MX"
+    },
+    "GB": {
+     "stream": [
+      "Gaia Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/291571-journey-of-the-universe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "FlixFling",
+      "Hoopla",
+      "Tubi TV",
+      "Filmzie"
+     ],
+     "rent": [
+      "FlixFling"
+     ],
+     "buy": [
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/291571-journey-of-the-universe/watch?locale=CA"
+    }
+   }
+  },
+  "universe-2021": {
+   "tmdbId": 136919,
+   "type": "tv",
+   "poster": "posters/universe-2021.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/136919",
+   "imdbUrl": "https://www.imdb.com/title/tt15757074/",
+   "watch": {
+    "US": {
+     "stream": [
+      "OnDemandKorea"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/136919-universe/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/136919-universe/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/136919-universe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/136919-universe/watch?locale=CA"
+    }
+   }
+  },
+  "our-universe": {
+   "tmdbId": 213608,
+   "type": "tv",
+   "poster": "posters/our-universe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/213608",
+   "imdbUrl": "https://www.imdb.com/title/tt23181168/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213608-our-universe/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213608-our-universe/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213608-our-universe/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213608-our-universe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213608-our-universe/watch?locale=CA"
+    }
+   }
+  },
+  "voyage-of-time": {
+   "tmdbId": 86822,
+   "type": "movie",
+   "poster": "posters/voyage-of-time.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/86822",
+   "imdbUrl": "https://www.imdb.com/title/tt1945228/",
+   "watch": {
+    "MX": {
+     "stream": [
+      "Filmelier Plus Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/86822-voyage-of-time-life-s-journey/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Acontra Plus"
+     ],
+     "rent": [
+      "Acontra Plus"
+     ],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/86822-voyage-of-time-life-s-journey/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/86822-voyage-of-time-life-s-journey/watch?locale=GB"
+    }
+   }
+  },
+  "tree-of-life": {
+   "tmdbId": 8967,
+   "type": "movie",
+   "poster": "posters/tree-of-life.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/8967",
+   "imdbUrl": "https://www.imdb.com/title/tt0478304/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/8967-the-tree-of-life/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Pluto TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/8967-the-tree-of-life/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Rakuten TV"
+     ],
+     "link": "https://www.themoviedb.org/movie/8967-the-tree-of-life/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Studiocanal Presents Amazon Channel"
+     ],
+     "rent": [
+      "YouTube"
+     ],
+     "buy": [
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/8967-the-tree-of-life/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/8967-the-tree-of-life/watch?locale=CA"
+    }
+   }
+  },
+  "fantasia": {
+   "tmdbId": 756,
+   "type": "movie",
+   "poster": "posters/fantasia.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/756",
+   "imdbUrl": "https://www.imdb.com/title/tt0032455/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/756-fantasia/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/756-fantasia/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/756-fantasia/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/756-fantasia/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/756-fantasia/watch?locale=CA"
+    }
+   }
+  },
+  "the-planets": {
+   "tmdbId": 89667,
+   "type": "tv",
+   "poster": "posters/the-planets.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/89667",
+   "imdbUrl": "https://www.imdb.com/title/tt10394800/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Tencent Video",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/89667-the-planets/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Tencent Video"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/89667-the-planets/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "AMC Channels Amazon Channel",
+      "Tencent Video"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/89667-the-planets/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/89667-the-planets/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tencent Video",
+      "Hoopla",
+      "tvo"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/89667-the-planets/watch?locale=CA"
+    }
+   }
+  },
+  "earth-power-of-the-planet": {
+   "tmdbId": 28877,
+   "type": "tv",
+   "poster": "posters/earth-power-of-the-planet.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/28877",
+   "imdbUrl": "https://www.imdb.com/title/tt1145500/",
+   "watch": {}
+  },
+  "how-the-earth-was-made": {
+   "tmdbId": 25394,
+   "type": "tv",
+   "poster": "posters/how-the-earth-was-made.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/25394",
+   "imdbUrl": "https://www.imdb.com/title/tt1591535/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "HISTORY Vault Apple TV channel",
+      "HISTORY Vault Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/25394-how-the-earth-was-made/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Tivify",
+      "AMC Channels Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/25394-how-the-earth-was-made/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/25394-how-the-earth-was-made/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/25394-how-the-earth-was-made/watch?locale=CA"
+    }
+   }
+  },
+  "earth-2023": {
+   "tmdbId": 116156,
+   "type": "tv",
+   "poster": "posters/earth-2023.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/116156",
+   "imdbUrl": "https://www.imdb.com/title/tt9805674/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Philo",
+      "Discovery+ Amazon Channel",
+      "YouTube TV",
+      "HBO Max",
+      "Discovery +",
+      "Planet Earth Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "BBC iPlayer"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Discovery +",
+      "Discovery+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=CA"
+    }
+   }
+  },
+  "life-on-our-planet": {
+   "tmdbId": 213609,
+   "type": "tv",
+   "poster": "posters/life-on-our-planet.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/213609",
+   "imdbUrl": "https://www.imdb.com/title/tt23181388/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213609-life-on-our-planet/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213609-life-on-our-planet/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213609-life-on-our-planet/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213609-life-on-our-planet/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/213609-life-on-our-planet/watch?locale=CA"
+    }
+   }
+  },
+  "first-life": {
+   "tmdbId": 44082,
+   "type": "tv",
+   "poster": "posters/first-life.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/44082",
+   "imdbUrl": "https://www.imdb.com/title/tt1766363/",
+   "watch": {
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/44082-first-life/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/44082-first-life/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
