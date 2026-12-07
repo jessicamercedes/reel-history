@@ -28,7 +28,8 @@ window.TIMELINE_DATA = {
 
   ERAS: [
     { id: "cosmos",    label: "Birth of the universe and Earth", from: -13.8e9, to: -539e6 },
-    { id: "stone",     label: "Early humans and the cave age", from: -4e6, to: -9700 },
+    { id: "stone",     label: "Early humans and the cave age", from: -4e6, to: -9701 },
+    { id: "farms",     label: "First farms and cities", from: -9700, to: -3000 },
     { id: "tudor",     label: "Tudor & Renaissance", from: 1500, to: 1602 },
     { id: "stuart",    label: "Baroque & Stuart age", from: 1603, to: 1713 },
     { id: "georgian",  label: "Georgian & Revolutions", from: 1714, to: 1810 },
@@ -62,6 +63,17 @@ window.TIMELINE_DATA = {
     { year: -15000, text: "The Lascaux cave paintings in France" },
     { year: -14000, text: "By around this time, people have reached the Americas" },
     { year: -9700, text: "The last Ice Age ends; farming will soon begin" },
+    { year: -9500, text: "Göbekli Tepe, giant carved stone circles in Turkey, is built" },
+    { year: -9000, text: "Around this time, people in the Fertile Crescent start farming wheat and barley" },
+    { year: -8000, text: "Jericho builds a stone wall and tower" },
+    { year: -7400, text: "Çatalhöyük in Turkey, a town of thousands, is settled" },
+    { year: -7000, text: "Around this time, rice farming begins in China" },
+    { year: -5500, text: "Farmers in southern Mesopotamia start digging irrigation canals" },
+    { year: -4000, text: "Uruk begins growing into the world's first big city" },
+    { year: -3500, text: "Around this time, the wheel is invented in Mesopotamia" },
+    { year: -3300, text: "Ötzi the Iceman dies in the Alps; his body is found in 1991" },
+    { year: -3200, text: "Writing is invented in Sumer" },
+    { year: -3000, text: "Work begins on Stonehenge in England" },
     { year: 1509, text: "Henry VIII becomes King of England" },
     { year: 1517, text: "Martin Luther posts his 95 Theses; the Reformation begins" },
     { year: 1534, text: "Act of Supremacy: Henry VIII breaks with Rome" },
@@ -303,6 +315,52 @@ window.TIMELINE_DATA = {
       start: -10000, end: -10000, depicted: "End of the Stone Age", tier: "fiction",
       genres: ["Animation", "Comedy"], regions: ["England"], figures: [],
       note: "Aardman's Stone Age tribe takes on the Bronze Age at football. A joke, not a history lesson." },
+
+    // ---- First farms and cities ----
+    { id: "ascent-of-man", title: "The Ascent of Man", format: "Series", released: "1973", network: "BBC Two",
+      start: -9000, end: -3000, depicted: "First farms to modern science", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Worldwide"], figures: [],
+      note: "Jacob Bronowski's classic series. The \"Harvest of the Seasons\" episode shows how farming changed everything." },
+
+    { id: "guns-germs-and-steel", title: "Guns, Germs and Steel", format: "Series", released: "2005", network: "PBS",
+      start: -9000, end: -3000, depicted: "First farms to the age of empires", tier: "accurate",
+      genres: ["Documentary"], regions: ["Mesopotamia", "Worldwide"], figures: [],
+      note: "Jared Diamond argues that geography and the crops and animals of the Fertile Crescent gave some societies a head start. Some historians dispute how far that goes." },
+
+    { id: "mankind", title: "Mankind: The Story of All of Us", format: "Series", released: "2012", network: "History",
+      start: -9000, end: -3000, depicted: "First farms to today", tier: "mixed",
+      genres: ["Documentary"], regions: ["Worldwide"], figures: [],
+      note: "A fast, dramatized run through all of human history. Entertaining, with simplifications along the way." },
+
+    { id: "first-civilizations", title: "First Civilizations", format: "Series", released: "2018", network: "PBS",
+      start: -9000, end: -3000, depicted: "First farms and cities", tier: "accurate",
+      genres: ["Documentary"], regions: ["Mesopotamia", "Worldwide"], figures: [],
+      note: "Four episodes on war, religion, cities and trade, using archaeology to show how the first civilizations formed." },
+
+    { id: "eternals", title: "Eternals", format: "Movie", released: "2021", network: "Cinema",
+      start: -5000, end: -5000, depicted: "Mesopotamia, 5000 BCE (opening only)", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Mesopotamia"], figures: [],
+      note: "A Marvel film whose immortal heroes first land in ancient Mesopotamia. Only the opening is set there, and it is pure fantasy." },
+
+    { id: "year-one", title: "Year One", format: "Movie", released: "2009", network: "Cinema",
+      start: -4000, end: -4000, depicted: "A made-up early world", tier: "fiction",
+      genres: ["Comedy"], regions: ["Mesopotamia"], figures: [],
+      note: "Jack Black and Michael Cera wander from a hunter village to a city, meeting Bible figures along the way. A silly comedy." },
+
+    { id: "ancient-worlds", title: "Ancient Worlds", format: "Series", released: "2010", network: "BBC Two",
+      start: -4000, end: -3000, depicted: "Uruk to the fall of Rome", tier: "accurate",
+      genres: ["Documentary"], regions: ["Mesopotamia"], figures: [],
+      note: "Historian Richard Miles opens in Uruk, the first city, to ask why people started living together in cities." },
+
+    { id: "iceman", title: "Iceman", format: "Movie", released: "2017", network: "Cinema",
+      start: -3300, end: -3300, depicted: "About 3300 BCE", tier: "mixed",
+      genres: ["Drama", "Adventure"], regions: ["Europe"], figures: ["Ötzi the Iceman"],
+      note: "Imagines the last days of Ötzi, whose real body was found in the Alps. Clothes and tools follow the finds; the revenge story is invented. Dialogue is in a made-up ancient language." },
+
+    { id: "scorpion-king", title: "The Scorpion King", format: "Movie", released: "2002", network: "Cinema",
+      start: -3100, end: -3100, depicted: "About 5,000 years ago", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Egypt"], figures: [],
+      note: "Dwayne Johnson as a warrior who becomes king. A real early Egyptian ruler was called Scorpion, but nothing else here is history." },
 
     // ---- Tudor & Renaissance onward ----
     { id: "spanish-princess", title: "The Spanish Princess", format: "Series", released: "2019–2020", network: "Starz",
