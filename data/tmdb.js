@@ -6706,6 +6706,197 @@ window.TMDB_DATA = {
     }
    }
   },
+  "mulan-1998": {
+   "tmdbId": 10674,
+   "type": "movie",
+   "poster": "posters/mulan-1998.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10674",
+   "imdbUrl": "https://www.imdb.com/title/tt0120762/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/10674-mulan/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/10674-mulan/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10674-mulan/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10674-mulan/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10674-mulan/watch?locale=CA"
+    }
+   }
+  },
+  "mulan-rise-of-a-warrior": {
+   "tmdbId": 32909,
+   "type": "movie",
+   "poster": "posters/mulan-rise-of-a-warrior.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/32909",
+   "imdbUrl": "https://www.imdb.com/title/tt1308138/",
+   "watch": {
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/32909-hua-mu-lan/watch?locale=GB"
+    }
+   }
+  },
+  "mulan-2020": {
+   "tmdbId": 337401,
+   "type": "movie",
+   "poster": "posters/mulan-2020.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/337401",
+   "imdbUrl": "https://www.imdb.com/title/tt4566758/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/337401-mulan/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/337401-mulan/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/337401-mulan/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/337401-mulan/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/337401-mulan/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
