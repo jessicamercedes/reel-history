@@ -1,0 +1,29 @@
+name: Update posters from TMDB
+
+# Run by hand from the Actions tab. Uses the token stored as the TMDB_TOKEN
+# repository secret (never in the code), then saves the new posters and data
+# so GitHub Pages republishes the site.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull data from TMDB
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: node scripts/tmdb-sync.mjs
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add data/tmdb.js posters scripts/tmdb-matches.txt
+          git diff --cached --quiet && echo "Nothing changed" || (git commit -m "Update TMDB data" && git push)

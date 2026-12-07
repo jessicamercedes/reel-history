@@ -4,13 +4,14 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const tierColor = (t) => `var(--${t})`;
   const uniq = (arr) => [...new Set(arr)];
+  const T = window.TMDB_DATA && window.TMDB_DATA.titles ? window.TMDB_DATA : null;
   const byId = Object.fromEntries(D.TITLES.map((t) => [t.id, t]));
 
   // Who appears where, for "connections"
   const figureIndex = {};
   D.TITLES.forEach((t) => t.figures.forEach((f) => (figureIndex[f] ||= []).push(t.id)));
 
-  const state = { q: "", tier: new Set(), era: new Set(), genre: new Set(), format: new Set(), region: new Set(), figure: "", network: "", from: null, to: null, events: true };
+  const state = { q: "", tier: new Set(), era: new Set(), genre: new Set(), format: new Set(), region: new Set(), figure: "", network: "", from: null, to: null, events: true, country: T ? (T.countries.includes("US") ? "US" : T.countries[0]) : "" };
 
   // ---------- Build filter controls ----------
   const chip = (group, value, label, dot) =>
@@ -27,6 +28,14 @@
     .map((f) => `<option value="${esc(f)}">${esc(f)} (${figureIndex[f].length})</option>`).join("");
   $("fNetwork").innerHTML += uniq(D.TITLES.map((t) => t.network)).sort()
     .map((n) => `<option value="${esc(n)}">${esc(n === "Cinema" ? "Cinema release" : n)}</option>`).join("");
+
+  if (T && T.countries.length) {
+    const names = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames(["en"], { type: "region" }) : null;
+    $("fCountry").innerHTML = T.countries.map((c) => `<option value="${esc(c)}">${esc(names ? names.of(c) : c)}</option>`).join("");
+    $("fCountry").value = state.country;
+    $("fCountry").hidden = $("fCountryLabel").hidden = false;
+    $("fCountry").addEventListener("change", (e) => { state.country = e.target.value; render(); });
+  }
 
   // ---------- Filtering ----------
   const eraOf = (year) => D.ERAS.find((e) => year >= e.from && year <= e.to) || (year < D.ERAS[0].from ? D.ERAS[0] : D.ERAS[D.ERAS.length - 1]);
@@ -67,14 +76,26 @@
     const links = related.length
       ? `<p class="links">Same people appear in ${related.slice(0, 4).map((id) => `<a href="#t-${esc(id)}" data-jump="${esc(id)}">${esc(byId[id].title)}</a>`).join(", ")}${related.length > 4 ? ` and ${related.length - 4} more` : ""}</p>`
       : "";
+    const x = T && T.titles[t.id];
+    const poster = x && x.poster
+      ? `<img class="poster img" src="${esc(x.poster)}" alt="Poster for ${esc(t.title)}" loading="lazy" width="92" height="138">`
+      : `<div class="poster" aria-hidden="true"><i>${esc(initials(t.title))}</i><small>${esc(t.title)}</small></div>`;
+    let ext = "";
+    if (x) {
+      const w = x.watch && x.watch[state.country];
+      const watch = w && (w.stream.length || w.rent.length || w.buy.length)
+        ? `<span>${w.stream.length ? `Stream on ${esc(w.stream.slice(0, 3).join(", "))}` : `Rent or buy on ${esc(uniq([...w.rent, ...w.buy]).slice(0, 3).join(", "))}`}${w.link ? ` · <a href="${esc(w.link)}" rel="noopener" target="_blank">All options</a>` : ""}</span>`
+        : `<span>Not streaming in ${esc(state.country)} right now</span>`;
+      ext = `<p class="ext">${watch}<a href="${esc(x.tmdbUrl)}" rel="noopener" target="_blank">TMDB</a>${x.imdbUrl ? `<a href="${esc(x.imdbUrl)}" rel="noopener" target="_blank">IMDb</a>` : ""}</p>`;
+    }
     return `<article class="card" id="t-${esc(t.id)}" style="--c:${tierColor(t.tier)}">
-      <div class="poster" aria-hidden="true"><i>${esc(initials(t.title))}</i><small>${esc(t.title)}</small></div>
+      ${poster}
       <div>
         <h3>${esc(t.title)}</h3>
         <p class="meta">${esc(t.format)} · ${esc(t.released)} · ${esc(t.network === "Cinema" ? "Cinema release" : t.network)}</p>
         <div class="tags"><span class="tag tier">${esc(tier.label)}</span><span class="tag">Set in ${esc(years)}</span>${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(t.regions.join(", "))}</span></div>
         <p class="note">${esc(t.note)}</p>
-        ${people}${links}
+        ${people}${links}${ext}
       </div>
     </article>`;
   }

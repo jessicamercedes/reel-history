@@ -113,6 +113,13 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 
 .foot{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 .foot p{max-width:70ch;margin:0}
+.credits{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.credits p{font-size:13px}
+.credits a{color:var(--ink)}
+.tmdb-logo img{display:block;width:120px;height:auto}
+.poster.img{padding:0;object-fit:cover;width:100%;height:auto;background:var(--c)}
+.ext{display:flex;flex-wrap:wrap;gap:6px 14px;margin:10px 0 0;font-size:13px;color:var(--muted)}
+.ext a{color:var(--ink);font-weight:600}
 
 @media (max-width:900px){
   .layout{grid-template-columns:minmax(0,1fr);gap:16px}
@@ -128,6 +135,7 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
   .card{display:block;padding:12px}
   .card::after{content:"";display:block;clear:both}
   .poster{float:left;width:50px;margin:2px 12px 6px 0;padding:6px}
+  .poster.img{padding:0;width:50px}
   .poster i{font-size:20px}
   .poster small{display:none}
   .card h3{font-size:18px}
