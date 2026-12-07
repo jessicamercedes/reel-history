@@ -462,7 +462,7 @@ window.TIMELINE_DATA = {
       genres: ["Drama", "Romance", "Biography"], regions: ["Egypt", "Rome"], figures: ["Cleopatra", "Julius Caesar", "Mark Antony", "Octavian"],
       note: "TV miniseries of Cleopatra's affairs with Caesar and Antony. Follows the main events, with lots of romance added." },
 
-    { id: "queen-cleopatra", title: "Queen Cleopatra", searchTitle: "African Queens", format: "Series", released: "2023", network: "Netflix",
+    { id: "queen-cleopatra", title: "Queen Cleopatra", format: "Series", released: "2023", network: "Netflix",
       start: -51, end: -30, tier: "mixed",
       genres: ["Documentary", "Biography"], regions: ["Egypt"], figures: ["Cleopatra", "Julius Caesar", "Mark Antony", "Octavian"],
       note: "Docudrama season of Netflix's African Queens. Casting Cleopatra as Black caused debate: her ancestry was Macedonian Greek and her mother's identity is unknown." },
