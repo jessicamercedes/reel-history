@@ -49,7 +49,10 @@ async function findId(t) {
   let r = await api(`/search/${type}`, { query: q, [type === "movie" ? "year" : "first_air_date_year"]: year });
   if (!r.results.length) r = await api(`/search/${type}`, { query: q });
   if (!r.results.length) return null;
-  return { type, id: r.results[0].id };
+  // Prefer an exact title match (e.g. "Earth" over "Planet Earth III"), else the top result.
+  const norm = (x) => String(x || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const exact = r.results.find((x) => norm(x.title || x.name) === norm(q) || norm(x.original_title || x.original_name) === norm(q));
+  return { type, id: (exact || r.results[0]).id };
 }
 
 const pick = (list) => (list || []).map((p) => p.provider_name);
