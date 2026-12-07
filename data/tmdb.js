@@ -2299,6 +2299,553 @@ window.TMDB_DATA = {
     }
    }
   },
+  "ascent-of-man": {
+   "tmdbId": 34851,
+   "type": "tv",
+   "poster": "posters/ascent-of-man.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/34851",
+   "imdbUrl": "https://www.imdb.com/title/tt0069733/",
+   "watch": {}
+  },
+  "guns-germs-and-steel": {
+   "tmdbId": 70456,
+   "type": "tv",
+   "poster": "posters/guns-germs-and-steel.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/70456",
+   "imdbUrl": "https://www.imdb.com/title/tt0475043/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/70456-guns-germs-steel/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/70456-guns-germs-steel/watch?locale=GB"
+    }
+   }
+  },
+  "mankind": {
+   "tmdbId": 62006,
+   "type": "tv",
+   "poster": "posters/mankind.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/62006",
+   "imdbUrl": "https://www.imdb.com/title/tt2431022/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "HISTORY Vault Apple TV channel",
+      "HISTORY Vault Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/62006-mankind-the-story-of-all-of-us/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/62006-mankind-the-story-of-all-of-us/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/62006-mankind-the-story-of-all-of-us/watch?locale=CA"
+    }
+   }
+  },
+  "first-civilizations": {
+   "tmdbId": 78919,
+   "type": "tv",
+   "poster": "posters/first-civilizations.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/78919",
+   "imdbUrl": "https://www.imdb.com/title/tt8539056/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "PBS Documentaries Amazon Channel",
+      "The Great Courses Amazon Channel",
+      "Thirteen",
+      "WETA+",
+      "Hoopla",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/78919-first-civilizations/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "The Great Courses Signature Collection Amazon Channel",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/78919-first-civilizations/watch?locale=MX"
+    },
+    "GB": {
+     "stream": [
+      "The Great Courses Amazon Channel",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/78919-first-civilizations/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "The Great Courses Signature Collection Amazon Channel",
+      "PBS Documentaries Amazon Channel",
+      "Hoopla",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/78919-first-civilizations/watch?locale=CA"
+    }
+   }
+  },
+  "eternals": {
+   "tmdbId": 524434,
+   "type": "movie",
+   "poster": "posters/eternals.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/524434",
+   "imdbUrl": "https://www.imdb.com/title/tt9032400/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/524434-eternals/watch?locale=CA"
+    }
+   }
+  },
+  "year-one": {
+   "tmdbId": 17610,
+   "type": "movie",
+   "poster": "posters/year-one.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/17610",
+   "imdbUrl": "https://www.imdb.com/title/tt1045778/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Sony Pictures Core Amazon Channel",
+      "YouTube",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/17610-year-one/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Howdy Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17610-year-one/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17610-year-one/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17610-year-one/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Sony Pictures Core Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17610-year-one/watch?locale=CA"
+    }
+   }
+  },
+  "ancient-worlds": {
+   "tmdbId": 38019,
+   "type": "tv",
+   "poster": "posters/ancient-worlds.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/38019",
+   "imdbUrl": "https://www.imdb.com/title/tt1777715/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Britbox Apple TV channel",
+      "BBC Select Apple Tv channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/38019-ancient-worlds/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/38019-ancient-worlds/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Britbox Apple TV channel",
+      "BBC Select Apple Tv channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/38019-ancient-worlds/watch?locale=CA"
+    }
+   }
+  },
+  "iceman": {
+   "tmdbId": 467546,
+   "type": "movie",
+   "poster": "posters/iceman.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/467546",
+   "imdbUrl": "https://www.imdb.com/title/tt5907748/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Kanopy",
+      "Hoopla",
+      "Fawesome",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/467546-der-mann-aus-dem-eis/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/467546-der-mann-aus-dem-eis/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Rakuten TV",
+      "Tubi TV",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "BFI Player",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/467546-der-mann-aus-dem-eis/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Hoopla",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/467546-der-mann-aus-dem-eis/watch?locale=CA"
+    }
+   }
+  },
+  "scorpion-king": {
+   "tmdbId": 9334,
+   "type": "movie",
+   "poster": "posters/scorpion-king.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/9334",
+   "imdbUrl": "https://www.imdb.com/title/tt0277296/",
+   "watch": {
+    "US": {
+     "stream": [
+      "YouTube Free"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/9334-the-scorpion-king/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9334-the-scorpion-king/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9334-the-scorpion-king/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV Cinema"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/9334-the-scorpion-king/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9334-the-scorpion-king/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
