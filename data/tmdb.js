@@ -3889,6 +3889,1308 @@ window.TMDB_DATA = {
     }
    }
   },
+  "atlantis-thera": {
+   "tmdbId": 83975,
+   "type": "movie",
+   "poster": "posters/atlantis-thera.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/83975",
+   "imdbUrl": "https://www.imdb.com/title/tt1744825/",
+   "watch": {}
+  },
+  "the-greeks": {
+   "tmdbId": 32162,
+   "type": "tv",
+   "poster": "posters/the-greeks.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/32162",
+   "imdbUrl": "https://www.imdb.com/title/tt5848928/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/32162-the-greeks/watch?locale=US"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/32162-the-greeks/watch?locale=CA"
+    }
+   }
+  },
+  "in-search-of-the-trojan-war": {
+   "tmdbId": 27777,
+   "type": "tv",
+   "poster": "posters/in-search-of-the-trojan-war.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/27777",
+   "imdbUrl": "https://www.imdb.com/title/tt0409571/",
+   "watch": {}
+  },
+  "clash-of-the-titans-1981": {
+   "tmdbId": 10323,
+   "type": "movie",
+   "poster": "posters/clash-of-the-titans-1981.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10323",
+   "imdbUrl": "https://www.imdb.com/title/tt0082186/",
+   "watch": {
+    "US": {
+     "stream": [
+      "TCM"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/10323-clash-of-the-titans/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10323-clash-of-the-titans/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10323-clash-of-the-titans/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10323-clash-of-the-titans/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10323-clash-of-the-titans/watch?locale=CA"
+    }
+   }
+  },
+  "clash-of-the-titans-2010": {
+   "tmdbId": 18823,
+   "type": "movie",
+   "poster": "posters/clash-of-the-titans-2010.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/18823",
+   "imdbUrl": "https://www.imdb.com/title/tt0800320/",
+   "watch": {
+    "US": {
+     "stream": [
+      "History Vault"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/18823-clash-of-the-titans/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18823-clash-of-the-titans/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18823-clash-of-the-titans/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Sky Go",
+      "Now TV Cinema",
+      "HBO Max"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/18823-clash-of-the-titans/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Amazon Prime Video with Ads",
+      "Crave Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18823-clash-of-the-titans/watch?locale=CA"
+    }
+   }
+  },
+  "wrath-of-the-titans": {
+   "tmdbId": 57165,
+   "type": "movie",
+   "poster": "posters/wrath-of-the-titans.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/57165",
+   "imdbUrl": "https://www.imdb.com/title/tt1646987/",
+   "watch": {
+    "US": {
+     "stream": [
+      "YouTube TV",
+      "VIX "
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/57165-wrath-of-the-titans/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/57165-wrath-of-the-titans/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Netflix Standard with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/57165-wrath-of-the-titans/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Sky Go",
+      "Now TV Cinema",
+      "HBO Max"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/57165-wrath-of-the-titans/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Netflix",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/57165-wrath-of-the-titans/watch?locale=CA"
+    }
+   }
+  },
+  "jason-and-the-argonauts": {
+   "tmdbId": 11533,
+   "type": "movie",
+   "poster": "posters/jason-and-the-argonauts.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11533",
+   "imdbUrl": "https://www.imdb.com/title/tt0057197/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Sony Pictures Core Amazon Channel",
+      "Fawesome",
+      "The Roku Channel",
+      "Shout! Factory TV",
+      "YouTube Free",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/11533-jason-and-the-argonauts/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11533-jason-and-the-argonauts/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "rtve"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11533-jason-and-the-argonauts/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11533-jason-and-the-argonauts/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11533-jason-and-the-argonauts/watch?locale=CA"
+    }
+   }
+  },
+  "immortals": {
+   "tmdbId": 37958,
+   "type": "movie",
+   "poster": "posters/immortals.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/37958",
+   "imdbUrl": "https://www.imdb.com/title/tt1253864/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/37958-immortals/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Mercado Play"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/37958-immortals/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/37958-immortals/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "5"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/37958-immortals/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/37958-immortals/watch?locale=CA"
+    }
+   }
+  },
+  "hercules-1997": {
+   "tmdbId": 11970,
+   "type": "movie",
+   "poster": "posters/hercules-1997.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11970",
+   "imdbUrl": "https://www.imdb.com/title/tt0119282/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=CA"
+    }
+   }
+  },
+  "hercules-2014": {
+   "tmdbId": 11970,
+   "type": "movie",
+   "poster": "posters/hercules-2014.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11970",
+   "imdbUrl": "https://www.imdb.com/title/tt0119282/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=CA"
+    }
+   }
+  },
+  "hercules-legendary-journeys": {
+   "tmdbId": 4615,
+   "type": "tv",
+   "poster": "posters/hercules-legendary-journeys.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/4615",
+   "imdbUrl": "https://www.imdb.com/title/tt0111999/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/4615-hercules-the-legendary-journeys/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/4615-hercules-the-legendary-journeys/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/4615-hercules-the-legendary-journeys/watch?locale=CA"
+    }
+   }
+  },
+  "xena": {
+   "tmdbId": 4616,
+   "type": "tv",
+   "poster": "posters/xena.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/4616",
+   "imdbUrl": "https://www.imdb.com/title/tt0112230/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/4616-xena-warrior-princess/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/4616-xena-warrior-princess/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/4616-xena-warrior-princess/watch?locale=CA"
+    }
+   }
+  },
+  "blood-of-zeus": {
+   "tmdbId": 111111,
+   "type": "tv",
+   "poster": "posters/blood-of-zeus.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/111111",
+   "imdbUrl": "https://www.imdb.com/title/tt10009170/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/111111-blood-of-zeus/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/111111-blood-of-zeus/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/111111-blood-of-zeus/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/111111-blood-of-zeus/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/111111-blood-of-zeus/watch?locale=CA"
+    }
+   }
+  },
+  "kaos": {
+   "tmdbId": 102621,
+   "type": "tv",
+   "poster": "posters/kaos.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/102621",
+   "imdbUrl": "https://www.imdb.com/title/tt8550732/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/102621-kaos/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/102621-kaos/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/102621-kaos/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/102621-kaos/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/102621-kaos/watch?locale=CA"
+    }
+   }
+  },
+  "helen-of-troy-1956": {
+   "tmdbId": 42658,
+   "type": "movie",
+   "poster": "posters/helen-of-troy-1956.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/42658",
+   "imdbUrl": "https://www.imdb.com/title/tt0049301/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/42658-helen-of-troy/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/42658-helen-of-troy/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42658-helen-of-troy/watch?locale=CA"
+    }
+   }
+  },
+  "helen-of-troy-2003": {
+   "tmdbId": 5905,
+   "type": "tv",
+   "poster": "posters/helen-of-troy-2003.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/5905",
+   "imdbUrl": "https://www.imdb.com/title/tt0340477/",
+   "watch": {}
+  },
+  "troy": {
+   "tmdbId": 652,
+   "type": "movie",
+   "poster": "posters/troy.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/652",
+   "imdbUrl": "https://www.imdb.com/title/tt0332452/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "Paramount Plus Premium",
+      "Paramount Plus Essential",
+      "Paramount+ Amazon Channel",
+      "Paramount+ Roku Premium Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/652-troy/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "VIX ",
+      "ViX Premium Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/652-troy/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/652-troy/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Sky Go",
+      "Now TV Cinema",
+      "HBO Max"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/652-troy/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Hollywood Suite",
+      "Hollywood Suite Amazon Channel",
+      "Starz Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/652-troy/watch?locale=CA"
+    }
+   }
+  },
+  "troy-fall-of-a-city": {
+   "tmdbId": 71181,
+   "type": "tv",
+   "poster": "posters/troy-fall-of-a-city.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/71181",
+   "imdbUrl": "https://www.imdb.com/title/tt5103758/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads",
+      "Amazon Prime Video Free with Ads",
+      "Amazon MX Player"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/71181-troy-fall-of-a-city/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/71181-troy-fall-of-a-city/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/71181-troy-fall-of-a-city/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/71181-troy-fall-of-a-city/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Netflix",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/71181-troy-fall-of-a-city/watch?locale=CA"
+    }
+   }
+  },
+  "the-trojan-women": {
+   "tmdbId": 47446,
+   "type": "movie",
+   "poster": "posters/the-trojan-women.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/47446",
+   "imdbUrl": "https://www.imdb.com/title/tt0067881/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Kanopy"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/47446-the-trojan-women/watch?locale=US"
+    }
+   }
+  },
+  "ulysses-1954": {
+   "tmdbId": 43194,
+   "type": "movie",
+   "poster": "posters/ulysses-1954.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/43194",
+   "imdbUrl": "https://www.imdb.com/title/tt0047630/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Fawesome",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/43194-ulisse/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/43194-ulisse/watch?locale=ES"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/43194-ulisse/watch?locale=CA"
+    }
+   }
+  },
+  "the-odyssey-1997": {
+   "tmdbId": 9687,
+   "type": "tv",
+   "poster": "posters/the-odyssey-1997.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/9687",
+   "imdbUrl": "https://www.imdb.com/title/tt0118414/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "UP Faith & Family Apple TV channel",
+      "Amazon Prime Video with Ads",
+      "Shout! Factory Amazon Channel",
+      "UP Faith & Family Amazon Channel ",
+      "Fawesome",
+      "Shout! Factory TV",
+      "Amazon Prime Video Free with Ads",
+      "Tubi TV",
+      "Amazon MX Player"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/9687-the-odyssey/watch?locale=US"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/9687-the-odyssey/watch?locale=CA"
+    }
+   }
+  },
+  "the-odyssey-2026": {
+   "tmdbId": 1368337,
+   "type": "movie",
+   "poster": "posters/the-odyssey-2026.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1368337",
+   "imdbUrl": "https://www.imdb.com/title/tt33764258/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Movistar Plus+ Ficción Total "
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
