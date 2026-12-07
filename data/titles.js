@@ -8,6 +8,7 @@
     released  years it came out, as text
     network   where it originally premiered ("Cinema" for theatrical films)
     start/end years depicted on screen (numbers). Cards are placed at `start`.
+              Use negative numbers before year 1: -3000 is 3000 BCE, -4.54e9 is 4.54 billion years ago.
     depicted  optional label shown instead of "start–end" (e.g. "c. 1797")
     tier      "accurate" | "mixed" | "fiction"
     genres    any of GENRES below
@@ -26,6 +27,7 @@ window.TIMELINE_DATA = {
   },
 
   ERAS: [
+    { id: "cosmos",    label: "Birth of the universe and Earth", from: -13.8e9, to: -539e6 },
     { id: "tudor",     label: "Tudor & Renaissance", from: 1500, to: 1602 },
     { id: "stuart",    label: "Baroque & Stuart age", from: 1603, to: 1713 },
     { id: "georgian",  label: "Georgian & Revolutions", from: 1714, to: 1810 },
@@ -33,9 +35,20 @@ window.TIMELINE_DATA = {
     { id: "victorian", label: "Victorian age", from: 1837, to: 1901 }
   ],
 
-  GENRES: ["Drama", "Romance", "Comedy", "Musical", "Biography", "Political", "War", "Adventure", "Fantasy"],
+  GENRES: ["Drama", "Romance", "Comedy", "Musical", "Biography", "Political", "War", "Adventure", "Fantasy", "Documentary", "Science"],
 
   EVENTS: [
+    { year: -13.8e9, text: "The Big Bang: space, time and matter begin" },
+    { year: -13.6e9, text: "The first stars and galaxies light up" },
+    { year: -4.6e9, text: "The Sun and the solar system form from a cloud of gas and dust" },
+    { year: -4.54e9, text: "Earth forms" },
+    { year: -4.5e9, text: "A Mars-sized world hits Earth; the debris becomes the Moon" },
+    { year: -4.4e9, text: "The first oceans appear" },
+    { year: -3.7e9, text: "Earliest signs of life: simple microbes" },
+    { year: -2.4e9, text: "The Great Oxidation: microbes fill the air with oxygen" },
+    { year: -1.8e9, text: "The first complex cells appear" },
+    { year: -720e6, text: "'Snowball Earth': ice covers almost the whole planet" },
+    { year: -539e6, text: "The Cambrian explosion: animal life takes off" },
     { year: 1509, text: "Henry VIII becomes King of England" },
     { year: 1517, text: "Martin Luther posts his 95 Theses; the Reformation begins" },
     { year: 1534, text: "Act of Supremacy: Henry VIII breaks with Rome" },
@@ -71,6 +84,103 @@ window.TIMELINE_DATA = {
   ],
 
   TITLES: [
+    // ---- Birth of the universe and Earth ----
+    { id: "cosmos-1980", title: "Cosmos: A Personal Voyage", searchTitle: "Cosmos", format: "Series", released: "1980", network: "PBS",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "Carl Sagan's classic tour of the cosmos, from the Big Bang to the origin of life. A few details have been updated by newer science." },
+
+    { id: "cosmos-2014", title: "Cosmos: A Spacetime Odyssey", searchTitle: "Cosmos", format: "Series", released: "2014", network: "Fox / National Geographic",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "Neil deGrasse Tyson picks up Sagan's series, opening with the whole history of the universe squeezed into one calendar year." },
+
+    { id: "cosmos-2020", title: "Cosmos: Possible Worlds", format: "Series", released: "2020", network: "National Geographic",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to the far future", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "The third Cosmos season, mixing cosmic history with the origins of life and where we might go next." },
+
+    { id: "into-the-universe", title: "Into the Universe with Stephen Hawking", format: "Series", released: "2010", network: "Discovery Channel",
+      start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Stephen Hawking explains how the universe began and evolved. Its scenes of alien life are imagined, as the show says." },
+
+    { id: "the-universe", title: "The Universe", format: "Series", released: "2007–2015", network: "History",
+      start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Long-running series on stars, planets and the Big Bang, with interviews with working astronomers." },
+
+    { id: "how-the-universe-works", title: "How the Universe Works", format: "Series", released: "2010–", network: "Science Channel",
+      start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Episode-by-episode guide to how galaxies, stars, black holes and planets form." },
+
+    { id: "wonders-of-the-universe", title: "Wonders of the Universe", format: "Series", released: "2011", network: "BBC Two",
+      start: -13.8e9, end: -4.6e9, depicted: "Big Bang onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Brian Cox uses places on Earth to explain time, light and how the elements were made inside stars." },
+
+    { id: "journey-of-the-universe", title: "Journey of the Universe", format: "Movie", released: "2011", network: "PBS",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "Brian Swimme tells the 14-billion-year story of the universe, Earth and life as one connected story, with a reflective tone." },
+
+    { id: "universe-2021", title: "Universe", format: "Series", released: "2021", network: "BBC Two",
+      start: -13.8e9, end: -4.6e9, depicted: "Big Bang to the end of time", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Brian Cox follows the life story of stars, galaxies and black holes, from the first moments to the far future." },
+
+    { id: "our-universe", title: "Our Universe", format: "Series", released: "2022", network: "Netflix",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "Morgan Freeman narrates how cosmic events, like the Big Bang and the Moon's birth, shaped animals on Earth today." },
+
+    { id: "voyage-of-time", title: "Voyage of Time: Life's Journey", format: "Movie", released: "2016", network: "Cinema",
+      start: -13.8e9, end: -539e6, depicted: "Big Bang to the far future", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      note: "Terrence Malick's poetic film of the universe's birth and the rise of life, narrated by Cate Blanchett. More art than lesson." },
+
+    { id: "tree-of-life", title: "The Tree of Life", format: "Movie", released: "2011", network: "Cinema",
+      start: -13.8e9, end: -13.8e9, depicted: "Big Bang to the dinosaurs; story set in 1950s Texas", tier: "mixed",
+      genres: ["Drama"], regions: ["Space", "Earth", "America"], figures: [],
+      note: "A family drama with a famous 20-minute sequence showing the birth of the universe, Earth and early life, made with scientific advice." },
+
+    { id: "fantasia", title: "Fantasia", format: "Movie", released: "1940", network: "Cinema",
+      start: -4.54e9, end: -4.54e9, depicted: "Earth's birth to the dinosaurs", tier: "fiction",
+      genres: ["Musical"], regions: ["Earth"], figures: [],
+      note: "Disney's \"Rite of Spring\" segment shows a young Earth, volcanoes and the first life. Beautiful, but the science is very dated." },
+
+    { id: "the-planets", title: "The Planets", format: "Series", released: "2019", network: "BBC Two",
+      start: -4.6e9, end: -4.54e9, depicted: "Solar system's birth onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      note: "Brian Cox tells the life story of each planet, starting with how the solar system formed 4.6 billion years ago." },
+
+    { id: "earth-power-of-the-planet", title: "Earth: The Power of the Planet", format: "Series", released: "2007", network: "BBC Two",
+      start: -4.54e9, end: -539e6, depicted: "Earth's birth to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "Geologist Iain Stewart shows how volcanoes, ice, oceans and air made Earth able to support life." },
+
+    { id: "how-the-earth-was-made", title: "How the Earth Was Made", format: "Series", released: "2009–2010", network: "History",
+      start: -4.54e9, end: -539e6, depicted: "Earth's birth onward", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "Each episode uses one famous place, like Hawaii or the Grand Canyon, to explain part of Earth's 4.5-billion-year story." },
+
+    { id: "earth-2023", title: "Earth", format: "Series", released: "2023", network: "BBC One",
+      start: -4.54e9, end: -539e6, depicted: "Earth's birth to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "Chris Packham tells Earth's whole 4.5-billion-year history in five episodes, including the Snowball Earth era." },
+
+    { id: "life-on-our-planet", title: "Life on Our Planet", format: "Series", released: "2023", network: "Netflix",
+      start: -3.7e9, end: -539e6, depicted: "First life to today", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "Morgan Freeman narrates life's 4-billion-year story with computer-made ancient creatures based on fossil evidence." },
+
+    { id: "first-life", title: "First Life", format: "Series", released: "2010", network: "BBC Two",
+      start: -3.7e9, end: -539e6, depicted: "First life to the Cambrian", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "David Attenborough looks for the very first animals, in fossils from before and during the Cambrian explosion." },
+
+    // ---- Tudor & Renaissance onward ----
     { id: "spanish-princess", title: "The Spanish Princess", format: "Series", released: "2019–2020", network: "Starz",
       start: 1501, end: 1520, depicted: "1501–c. 1520", tier: "mixed",
       genres: ["Drama", "Romance"], regions: ["England", "Spain"],

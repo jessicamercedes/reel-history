@@ -3,6 +3,13 @@
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const tierColor = (t) => `var(--${t})`;
+  // Years: positive = AD, negative = BCE, very large negative = "years ago"
+  const num = (n) => String(Number(n.toFixed(2)));
+  const fmtYear = (y) => y >= 0 ? `${y}` : y > -10000 ? `${-y} BCE`
+    : y > -1e6 ? `${(-y).toLocaleString("en")} years ago`
+    : y > -1e9 ? `${num(-y / 1e6)} million years ago` : `${num(-y / 1e9)} billion years ago`;
+  const yrCell = (y) => y > -10000 ? esc(fmtYear(y))
+    : y > -1e9 ? `${num(-y / 1e6)}<small>million yrs ago</small>` : `${num(-y / 1e9)}<small>billion yrs ago</small>`;
   const uniq = (arr) => [...new Set(arr)];
   const T = window.TMDB_DATA && window.TMDB_DATA.titles ? window.TMDB_DATA : null;
   const byId = Object.fromEntries(D.TITLES.map((t) => [t.id, t]));
@@ -68,7 +75,7 @@
 
   function card(t) {
     const tier = D.TIERS[t.tier];
-    const years = t.depicted || (t.start === t.end ? `${t.start}` : `${t.start}–${t.end}`);
+    const years = t.depicted || (t.start === t.end ? fmtYear(t.start) : `${fmtYear(t.start)}–${fmtYear(t.end)}`);
     const related = uniq(t.figures.flatMap((f) => figureIndex[f])).filter((id) => id !== t.id);
     const people = t.figures.length
       ? `<div class="people"><span>Real people:</span>${t.figures.map((f) => `<button type="button" data-figure="${esc(f)}" title="Show all titles with ${esc(f)}">${esc(f)}</button>`).join("")}</div>`
@@ -93,7 +100,7 @@
       <div>
         <h3>${esc(t.title)}</h3>
         <p class="meta">${esc(t.format)} · ${esc(t.released)} · ${esc(t.network === "Cinema" ? "Cinema release" : t.network)}</p>
-        <div class="tags"><span class="tag tier">${esc(tier.label)}</span><span class="tag">Set in ${esc(years)}</span>${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(t.regions.join(", "))}</span></div>
+        <div class="tags"><span class="tag tier">${esc(tier.label)}</span><span class="tag">${t.start < -10000 ? "Covers" : "Set in"} ${esc(years)}</span>${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(t.regions.join(", "))}</span></div>
         <p class="note">${esc(t.note)}</p>
         ${people}${links}${ext}
       </div>
@@ -125,10 +132,10 @@
       groups[groups.length - 1].items.push(it);
     });
     $("timeline").innerHTML = groups.map((g) => `<section class="era" data-era="${g.era.id}">
-      <div class="era-head"><h2>${esc(g.era.label)}</h2><span>${g.era.from}–${g.era.to}</span></div>
+      <div class="era-head"><h2>${esc(g.era.label)}</h2><span>${g.era.from < 0 ? `${esc(fmtYear(g.era.from))} to ${esc(fmtYear(g.era.to))}` : `${g.era.from}–${g.era.to}`}</span></div>
       ${g.items.map((it) => it.kind === "e"
-        ? `<div class="row ev"><div class="yr">${it.year}</div><div class="pin"></div><p><b>${it.year}</b> ${esc(it.e.text)}</p></div>`
-        : `<div class="row"><div class="yr">${it.year}</div><div class="pin" style="--c:${tierColor(it.t.tier)}"></div>${card(it.t)}</div>`).join("")}
+        ? `<div class="row ev"><div class="yr">${yrCell(it.year)}</div><div class="pin"></div><p><b>${esc(fmtYear(it.year))}</b> ${esc(it.e.text)}</p></div>`
+        : `<div class="row"><div class="yr">${yrCell(it.year)}</div><div class="pin" style="--c:${tierColor(it.t.tier)}"></div>${card(it.t)}</div>`).join("")}
     </section>`).join("");
   }
 

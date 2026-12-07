@@ -73,6 +73,7 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 
 /* Timeline */
 .era{margin-bottom:12px}
+.era[data-era=cosmos]{--era:light-dark(#3b2a8c,#b8a8ff)}
 .era[data-era=tudor]{--era:light-dark(#8c1d2c,#ff8f9c)}
 .era[data-era=stuart]{--era:light-dark(#7a5a00,#e6c35c)}
 .era[data-era=georgian]{--era:light-dark(#1f6a78,#7fd3e2)}
@@ -86,6 +87,7 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 .row::before{content:"";position:absolute;left:calc(52px + 12px + 10px);top:0;bottom:0;width:2px;background:var(--line)}
 .yr{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:15px;text-align:right;padding-top:18px;font-variant-numeric:tabular-nums}
 .pin{position:relative;z-index:1;width:12px;height:12px;border-radius:50%;margin:22px auto 0;background:var(--c,var(--ink));box-shadow:0 0 0 4px var(--bg)}
+.yr small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:10px;line-height:1.2;color:var(--muted)}
 .ev .yr{color:var(--muted);padding-top:12px}
 .ev .pin{width:8px;height:8px;margin-top:18px;background:var(--bg);border:2px solid var(--muted)}
 .ev p{margin:0;padding:10px 0 10px;color:var(--muted);font-size:15px}
