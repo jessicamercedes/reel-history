@@ -2846,6 +2846,1049 @@ window.TMDB_DATA = {
     }
    }
   },
+  "gods-of-egypt": {
+   "tmdbId": 205584,
+   "type": "movie",
+   "poster": "posters/gods-of-egypt.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/205584",
+   "imdbUrl": "https://www.imdb.com/title/tt2404233/",
+   "watch": {
+    "US": {
+     "stream": [
+      "MovieSphere+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/205584-gods-of-egypt/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/205584-gods-of-egypt/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/205584-gods-of-egypt/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Fifty cent Action Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/205584-gods-of-egypt/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/205584-gods-of-egypt/watch?locale=CA"
+    }
+   }
+  },
+  "land-of-the-pharaohs": {
+   "tmdbId": 42564,
+   "type": "movie",
+   "poster": "posters/land-of-the-pharaohs.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/42564",
+   "imdbUrl": "https://www.imdb.com/title/tt0048283/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/42564-land-of-the-pharaohs/watch?locale=US"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42564-land-of-the-pharaohs/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42564-land-of-the-pharaohs/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42564-land-of-the-pharaohs/watch?locale=CA"
+    }
+   }
+  },
+  "secrets-of-the-saqqara-tomb": {
+   "tmdbId": 753583,
+   "type": "movie",
+   "poster": "posters/secrets-of-the-saqqara-tomb.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/753583",
+   "imdbUrl": "https://www.imdb.com/title/tt13150630/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/753583-secrets-of-the-saqqara-tomb/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/753583-secrets-of-the-saqqara-tomb/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/753583-secrets-of-the-saqqara-tomb/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/753583-secrets-of-the-saqqara-tomb/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/753583-secrets-of-the-saqqara-tomb/watch?locale=CA"
+    }
+   }
+  },
+  "egypts-golden-empire": {
+   "tmdbId": 70114,
+   "type": "tv",
+   "poster": "posters/egypts-golden-empire.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/70114",
+   "imdbUrl": "https://www.imdb.com/title/tt0383766/",
+   "watch": {}
+  },
+  "valley-of-the-kings": {
+   "tmdbId": 55810,
+   "type": "tv",
+   "poster": "posters/valley-of-the-kings.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/55810",
+   "imdbUrl": "https://www.imdb.com/title/tt3809322/",
+   "watch": {
+    "CA": {
+     "stream": [
+      "Knowledge Network"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/55810-ancient-egypt-life-and-death-in-the-valley-of-the-kings/watch?locale=CA"
+    }
+   }
+  },
+  "the-egyptian": {
+   "tmdbId": 24973,
+   "type": "movie",
+   "poster": "posters/the-egyptian.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/24973",
+   "imdbUrl": "https://www.imdb.com/title/tt0046949/",
+   "watch": {}
+  },
+  "tut": {
+   "tmdbId": 62977,
+   "type": "tv",
+   "poster": "posters/tut.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/62977",
+   "imdbUrl": "https://www.imdb.com/title/tt3214310/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Discovery+ Amazon Channel",
+      "Discovery"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/62977-tut/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Discovery+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/62977-tut/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/62977-tut/watch?locale=CA"
+    }
+   }
+  },
+  "ten-commandments": {
+   "tmdbId": 6844,
+   "type": "movie",
+   "poster": "posters/ten-commandments.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/6844",
+   "imdbUrl": "https://www.imdb.com/title/tt0049833/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Paramount Plus Essential",
+      "Hoopla",
+      "The Roku Channel",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/6844-the-ten-commandments/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/6844-the-ten-commandments/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Tivify"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/6844-the-ten-commandments/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Paramount Plus",
+      "Paramount+ Amazon Channel",
+      "Paramount Plus Premium",
+      "Paramount Plus Basic with Ads",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/6844-the-ten-commandments/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/6844-the-ten-commandments/watch?locale=CA"
+    }
+   }
+  },
+  "prince-of-egypt": {
+   "tmdbId": 9837,
+   "type": "movie",
+   "poster": "posters/prince-of-egypt.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/9837",
+   "imdbUrl": "https://www.imdb.com/title/tt0120794/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads",
+      "BYUtv"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/9837-the-prince-of-egypt/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9837-the-prince-of-egypt/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9837-the-prince-of-egypt/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/9837-the-prince-of-egypt/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9837-the-prince-of-egypt/watch?locale=CA"
+    }
+   }
+  },
+  "exodus-gods-and-kings": {
+   "tmdbId": 147441,
+   "type": "movie",
+   "poster": "posters/exodus-gods-and-kings.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/147441",
+   "imdbUrl": "https://www.imdb.com/title/tt1528100/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/147441-exodus-gods-and-kings/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus",
+      "Mercado Play"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/147441-exodus-gods-and-kings/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/147441-exodus-gods-and-kings/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/147441-exodus-gods-and-kings/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/147441-exodus-gods-and-kings/watch?locale=CA"
+    }
+   }
+  },
+  "the-mummy-1999": {
+   "tmdbId": 564,
+   "type": "movie",
+   "poster": "posters/the-mummy-1999.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/564",
+   "imdbUrl": "https://www.imdb.com/title/tt0120616/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/564-the-mummy/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Netflix Standard with Ads",
+      "Universal+ Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/564-the-mummy/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "fuboTV",
+      "Netflix Standard with Ads",
+      "Tivify",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/564-the-mummy/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV Cinema"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/564-the-mummy/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Club Illico",
+      "Starz Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Crave Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/564-the-mummy/watch?locale=CA"
+    }
+   }
+  },
+  "pharaoh-1966": {
+   "tmdbId": 5040,
+   "type": "movie",
+   "poster": "posters/pharaoh-1966.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/5040",
+   "imdbUrl": "https://www.imdb.com/title/tt0060401/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/5040-faraon/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Filmin"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/5040-faraon/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/5040-faraon/watch?locale=GB"
+    }
+   }
+  },
+  "lost-treasures-of-egypt": {
+   "tmdbId": 87994,
+   "type": "tv",
+   "poster": "posters/lost-treasures-of-egypt.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/87994",
+   "imdbUrl": "https://www.imdb.com/title/tt10115054/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus",
+      "Hulu",
+      "fuboTV",
+      "National Geographic"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/87994-lost-treasures-of-egypt/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/87994-lost-treasures-of-egypt/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/87994-lost-treasures-of-egypt/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus",
+      "Sky Go"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/87994-lost-treasures-of-egypt/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/87994-lost-treasures-of-egypt/watch?locale=CA"
+    }
+   }
+  },
+  "asterix-mission-cleopatra": {
+   "tmdbId": 2899,
+   "type": "movie",
+   "poster": "posters/asterix-mission-cleopatra.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/2899",
+   "imdbUrl": "https://www.imdb.com/title/tt0250223/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Kanopy",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/2899-asterix-obelix-mission-cleopatre/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "AMC Channels Amazon Channel"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/2899-asterix-obelix-mission-cleopatre/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/2899-asterix-obelix-mission-cleopatre/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/2899-asterix-obelix-mission-cleopatre/watch?locale=CA"
+    }
+   }
+  },
+  "cleopatra-1963": {
+   "tmdbId": 8095,
+   "type": "movie",
+   "poster": "posters/cleopatra-1963.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/8095",
+   "imdbUrl": "https://www.imdb.com/title/tt0056937/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/8095-cleopatra/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/8095-cleopatra/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "fuboTV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/8095-cleopatra/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/8095-cleopatra/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/8095-cleopatra/watch?locale=CA"
+    }
+   }
+  },
+  "cleopatra-1999": {
+   "tmdbId": 47119,
+   "type": "tv",
+   "poster": "posters/cleopatra-1999.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/47119",
+   "imdbUrl": "https://www.imdb.com/title/tt0178130/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads",
+      "Fawesome",
+      "The Roku Channel",
+      "Amazon Prime Video Free with Ads",
+      "Tubi TV",
+      "Amazon MX Player"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/47119-cleopatra/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Pluto TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/47119-cleopatra/watch?locale=GB"
+    }
+   }
+  },
+  "queen-cleopatra": {
+   "tmdbId": 218804,
+   "type": "tv",
+   "poster": "posters/queen-cleopatra.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/218804",
+   "imdbUrl": "https://www.imdb.com/title/tt15305648/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218804-african-queens-njinga/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
