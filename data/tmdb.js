@@ -6897,6 +6897,1981 @@ window.TMDB_DATA = {
     }
    }
   },
+  "funny-thing-forum": {
+   "tmdbId": 17768,
+   "type": "movie",
+   "poster": "posters/funny-thing-forum.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/17768",
+   "imdbUrl": "https://www.imdb.com/title/tt0060438/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "MGM+ Amazon Channel",
+      "Philo",
+      "MGM Plus Roku Premium Channel",
+      "MGM Plus",
+      "ScreenPix Apple TV channel",
+      "Amazon Prime Video with Ads",
+      "ScreenPix Amazon Channel ",
+      "YouTube Free",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/17768-a-funny-thing-happened-on-the-way-to-the-forum/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17768-a-funny-thing-happened-on-the-way-to-the-forum/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17768-a-funny-thing-happened-on-the-way-to-the-forum/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/17768-a-funny-thing-happened-on-the-way-to-the-forum/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17768-a-funny-thing-happened-on-the-way-to-the-forum/watch?locale=CA"
+    }
+   }
+  },
+  "spartacus-1960": {
+   "tmdbId": 967,
+   "type": "movie",
+   "poster": "posters/spartacus-1960.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/967",
+   "imdbUrl": "https://www.imdb.com/title/tt0054331/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "MGM+ Amazon Channel",
+      "Philo",
+      "MGM Plus Roku Premium Channel",
+      "MGM Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/967-spartacus/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/967-spartacus/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "SkyShowtime",
+      "Sky Showtime Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/967-spartacus/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/967-spartacus/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/967-spartacus/watch?locale=CA"
+    }
+   }
+  },
+  "spartacus-2010": {
+   "tmdbId": 46296,
+   "type": "tv",
+   "poster": "posters/spartacus-2010.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/46296",
+   "imdbUrl": "https://www.imdb.com/title/tt1442449/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Philo",
+      "Starz Amazon Channel",
+      "Spectrum On Demand",
+      "Starz",
+      "Starz Apple TV channel",
+      "Philo"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/46296-spartacus/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "MGM+ Apple TV Channel",
+      "MGM Plus Amazon Channel",
+      "Howdy Amazon Channel",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/46296-spartacus/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "MGM Plus Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/46296-spartacus/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "5"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/46296-spartacus/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Starz Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/46296-spartacus/watch?locale=CA"
+    }
+   }
+  },
+  "rome-hbo": {
+   "tmdbId": 1891,
+   "type": "tv",
+   "poster": "posters/rome-hbo.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/1891",
+   "imdbUrl": "https://www.imdb.com/title/tt0384766/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "HBO Max"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/1891-rome/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/1891-rome/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "HBO Max",
+      "Amazon Prime Video with Ads",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/1891-rome/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/1891-rome/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Crave Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/1891-rome/watch?locale=CA"
+    }
+   }
+  },
+  "julius-caesar-1953": {
+   "tmdbId": 18019,
+   "type": "movie",
+   "poster": "posters/julius-caesar-1953.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/18019",
+   "imdbUrl": "https://www.imdb.com/title/tt0045943/",
+   "watch": {
+    "US": {
+     "stream": [
+      "YouTube TV",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/18019-julius-caesar/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18019-julius-caesar/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18019-julius-caesar/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/18019-julius-caesar/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/18019-julius-caesar/watch?locale=CA"
+    }
+   }
+  },
+  "domina": {
+   "tmdbId": 106734,
+   "type": "tv",
+   "poster": "posters/domina.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/106734",
+   "imdbUrl": "https://www.imdb.com/title/tt11694186/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "MGM+ Amazon Channel",
+      "Philo",
+      "MGM Plus Roku Premium Channel",
+      "MGM Plus",
+      "Spectrum On Demand"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/106734-domina/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/106734-domina/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/106734-domina/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/106734-domina/watch?locale=CA"
+    }
+   }
+  },
+  "i-claudius": {
+   "tmdbId": 5487,
+   "type": "tv",
+   "poster": "posters/i-claudius.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/5487",
+   "imdbUrl": "https://www.imdb.com/title/tt0074006/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Spectrum On Demand"
+     ],
+     "rent": [],
+     "buy": [
+      "Google Play Movies"
+     ],
+     "link": "https://www.themoviedb.org/tv/5487-i-claudius/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Filmin"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/5487-i-claudius/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/5487-i-claudius/watch?locale=GB"
+    }
+   }
+  },
+  "barbarians": {
+   "tmdbId": 93785,
+   "type": "tv",
+   "poster": "posters/barbarians.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/93785",
+   "imdbUrl": "https://www.imdb.com/title/tt9184986/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93785-barbaren/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93785-barbaren/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93785-barbaren/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93785-barbaren/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93785-barbaren/watch?locale=CA"
+    }
+   }
+  },
+  "ben-hur-1959": {
+   "tmdbId": 665,
+   "type": "movie",
+   "poster": "posters/ben-hur-1959.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/665",
+   "imdbUrl": "https://www.imdb.com/title/tt0052618/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Filmin"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/665-ben-hur/watch?locale=CA"
+    }
+   }
+  },
+  "ben-hur-2016": {
+   "tmdbId": 271969,
+   "type": "movie",
+   "poster": "posters/ben-hur-2016.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/271969",
+   "imdbUrl": "https://www.imdb.com/title/tt2638144/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "The Roku Channel",
+      "YouTube Free",
+      "Amazon Prime Video Free with Ads",
+      "Tubi TV",
+      "Amazon MX Player"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/271969-ben-hur/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/271969-ben-hur/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/271969-ben-hur/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Amazon Prime Video Free with Ads",
+      "Amazon MX Player"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/271969-ben-hur/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Netflix",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/271969-ben-hur/watch?locale=CA"
+    }
+   }
+  },
+  "the-robe": {
+   "tmdbId": 29912,
+   "type": "movie",
+   "poster": "posters/the-robe.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/29912",
+   "imdbUrl": "https://www.imdb.com/title/tt0046247/",
+   "watch": {
+    "US": {
+     "stream": [
+      "FlixFling"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/29912-the-robe/watch?locale=US"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/29912-the-robe/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/29912-the-robe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "FlixFling"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "FlixFling",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "FlixFling",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/29912-the-robe/watch?locale=CA"
+    }
+   }
+  },
+  "life-of-brian": {
+   "tmdbId": 583,
+   "type": "movie",
+   "poster": "posters/life-of-brian.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/583",
+   "imdbUrl": "https://www.imdb.com/title/tt0079470/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Peacock Premium",
+      "Amazon Prime Video with Ads",
+      "Peacock Premium Plus",
+      "Shout! Factory Amazon Channel",
+      "The CW",
+      "Kanopy",
+      "Fawesome",
+      "The Roku Channel",
+      "The CW",
+      "Pluto TV",
+      "Shout! Factory TV",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/583-life-of-brian/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/583-life-of-brian/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "fuboTV",
+      "Amazon Prime Video with Ads",
+      "rtve"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/583-life-of-brian/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/583-life-of-brian/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/583-life-of-brian/watch?locale=CA"
+    }
+   }
+  },
+  "quo-vadis": {
+   "tmdbId": 11620,
+   "type": "movie",
+   "poster": "posters/quo-vadis.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11620",
+   "imdbUrl": "https://www.imdb.com/title/tt0043949/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "HBO Max",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/11620-quo-vadis/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11620-quo-vadis/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11620-quo-vadis/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11620-quo-vadis/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11620-quo-vadis/watch?locale=CA"
+    }
+   }
+  },
+  "masada": {
+   "tmdbId": 13397,
+   "type": "tv",
+   "poster": "posters/masada.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/13397",
+   "imdbUrl": "https://www.imdb.com/title/tt0081900/",
+   "watch": {}
+  },
+  "pompeii-the-last-day": {
+   "tmdbId": 69879,
+   "type": "movie",
+   "poster": "posters/pompeii-the-last-day.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/69879",
+   "imdbUrl": "https://www.imdb.com/title/tt0369838/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Britbox Apple TV channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/69879-pompeii-the-last-day/watch?locale=US"
+    }
+   }
+  },
+  "pompeii": {
+   "tmdbId": 76649,
+   "type": "movie",
+   "poster": "posters/pompeii.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/76649",
+   "imdbUrl": "https://www.imdb.com/title/tt1921064/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Starz Apple TV channel",
+      "Sony Pictures Core Amazon Channel"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/76649-pompeii/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "Rakuten TV",
+      "Plex"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/76649-pompeii/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/76649-pompeii/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave"
+     ],
+     "rent": [
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/76649-pompeii/watch?locale=CA"
+    }
+   }
+  },
+  "those-about-to-die": {
+   "tmdbId": 218589,
+   "type": "tv",
+   "poster": "posters/those-about-to-die.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/218589",
+   "imdbUrl": "https://www.imdb.com/title/tt10569934/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Peacock Premium",
+      "Peacock Premium Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218589-those-about-to-die/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Diamond Films Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218589-those-about-to-die/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218589-those-about-to-die/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218589-those-about-to-die/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/218589-those-about-to-die/watch?locale=CA"
+    }
+   }
+  },
+  "centurion": {
+   "tmdbId": 23759,
+   "type": "movie",
+   "poster": "posters/centurion.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/23759",
+   "imdbUrl": "https://www.imdb.com/title/tt1020558/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads",
+      "Magnolia Selects Amazon Channel",
+      "Warriors and Gangsters Amazon Channel",
+      "Kanopy",
+      "Hoopla",
+      "Philo",
+      "The Roku Channel",
+      "Fandango at Home Free",
+      "Xumo Play"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/23759-centurion/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/23759-centurion/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "fuboTV"
+     ],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Rakuten TV"
+     ],
+     "link": "https://www.themoviedb.org/movie/23759-centurion/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/23759-centurion/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "FlixFling"
+     ],
+     "buy": [
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/23759-centurion/watch?locale=CA"
+    }
+   }
+  },
+  "the-eagle": {
+   "tmdbId": 49494,
+   "type": "movie",
+   "poster": "posters/the-eagle.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/49494",
+   "imdbUrl": "https://www.imdb.com/title/tt1034389/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Starz Apple TV channel"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/49494-the-eagle/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/49494-the-eagle/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "AMC Channels Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/49494-the-eagle/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/49494-the-eagle/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave"
+     ],
+     "rent": [],
+     "buy": [
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/49494-the-eagle/watch?locale=CA"
+    }
+   }
+  },
+  "gladiator": {
+   "tmdbId": 98,
+   "type": "movie",
+   "poster": "posters/gladiator.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/98",
+   "imdbUrl": "https://www.imdb.com/title/tt0172495/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Paramount Plus Premium",
+      "Paramount Plus Essential",
+      "Peacock Premium",
+      "Paramount+ Amazon Channel",
+      "Kanopy",
+      "YouTube TV",
+      "Netflix Standard with Ads",
+      "Peacock Premium Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "JustWatch TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Claro video"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Tivify",
+      "Amazon Prime Video with Ads",
+      "Sky Showtime Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Paramount Plus",
+      "Paramount+ Amazon Channel",
+      "Netflix Standard with Ads",
+      "Paramount Plus Premium",
+      "Paramount Plus Basic with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "JustWatch TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/98-gladiator/watch?locale=CA"
+    }
+   }
+  },
+  "fall-of-the-roman-empire": {
+   "tmdbId": 17277,
+   "type": "movie",
+   "poster": "posters/fall-of-the-roman-empire.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/17277",
+   "imdbUrl": "https://www.imdb.com/title/tt0058085/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Kanopy",
+      "Hoopla",
+      "The Roku Channel",
+      "YouTube Free",
+      "Mometu",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17277-the-fall-of-the-roman-empire/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/17277-the-fall-of-the-roman-empire/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/17277-the-fall-of-the-roman-empire/watch?locale=CA"
+    }
+   }
+  },
+  "gladiator-ii": {
+   "tmdbId": 558449,
+   "type": "movie",
+   "poster": "posters/gladiator-ii.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/558449",
+   "imdbUrl": "https://www.imdb.com/title/tt9218128/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "MGM+ Amazon Channel",
+      "Paramount Plus Premium",
+      "Paramount Plus Essential",
+      "Paramount+ Amazon Channel",
+      "Paramount+ Roku Premium Channel",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "JustWatch TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Paramount Plus",
+      "Paramount+ Amazon Channel",
+      "ViX Premium Amazon Channel",
+      "Paramount Plus Premium"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Crave Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "JustWatch TV Store",
+      "CosmoGo",
+      "FlixFling",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/558449-gladiator-ii/watch?locale=CA"
+    }
+   }
+  },
+  "roman-empire-netflix": {
+   "tmdbId": 68708,
+   "type": "tv",
+   "poster": "posters/roman-empire-netflix.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/68708",
+   "imdbUrl": "https://www.imdb.com/title/tt6233538/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "The Great Courses Amazon Channel",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/68708-roman-empire/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/68708-roman-empire/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/68708-roman-empire/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "The Great Courses Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/68708-roman-empire/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/68708-roman-empire/watch?locale=CA"
+    }
+   }
+  },
+  "ancient-rome-rise-and-fall": {
+   "tmdbId": 13398,
+   "type": "tv",
+   "poster": "posters/ancient-rome-rise-and-fall.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/13398",
+   "imdbUrl": "https://www.imdb.com/title/tt0864944/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Britbox Apple TV channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/13398-ancient-rome-the-rise-and-fall-of-an-empire/watch?locale=US"
+    },
+    "CA": {
+     "stream": [
+      "Britbox Apple TV channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/13398-ancient-rome-the-rise-and-fall-of-an-empire/watch?locale=CA"
+    }
+   }
+  },
+  "rome-rise-and-fall": {
+   "tmdbId": 90209,
+   "type": "tv",
+   "poster": "posters/rome-rise-and-fall.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/90209",
+   "imdbUrl": "https://www.imdb.com/title/tt1221224/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HISTORY Vault Apple TV channel",
+      "HISTORY Vault Amazon Channel",
+      "Hoopla"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/90209-rome-rise-and-fall-of-an-empire/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV",
+      "HistoryPlay Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/90209-rome-rise-and-fall-of-an-empire/watch?locale=GB"
+    }
+   }
+  },
+  "meet-the-romans": {
+   "tmdbId": 74778,
+   "type": "tv",
+   "poster": "posters/meet-the-romans.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/74778",
+   "imdbUrl": "https://www.imdb.com/title/tt2656614/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Xive TV Documentaries Amazon Channel",
+      "Amazon Prime Video Free with Ads",
+      "Amazon MX Player"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/74778-meet-the-romans-with-mary-beard/watch?locale=US"
+    },
+    "CA": {
+     "stream": [
+      "Knowledge Network"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/74778-meet-the-romans-with-mary-beard/watch?locale=CA"
+    }
+   }
+  },
+  "agora": {
+   "tmdbId": 26428,
+   "type": "movie",
+   "poster": "posters/agora.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/26428",
+   "imdbUrl": "https://www.imdb.com/title/tt1186830/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "The CW",
+      "Kanopy",
+      "Hoopla",
+      "Fawesome",
+      "The Roku Channel",
+      "The CW",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/26428-agora/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Claro video"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/26428-agora/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/26428-agora/watch?locale=ES"
+    },
+    "CA": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/26428-agora/watch?locale=CA"
+    }
+   }
+  },
+  "the-last-legion": {
+   "tmdbId": 9703,
+   "type": "movie",
+   "poster": "posters/the-last-legion.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/9703",
+   "imdbUrl": "https://www.imdb.com/title/tt0462396/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "Howdy Amazon Channel",
+      "Kanopy",
+      "Hoopla",
+      "Fawesome",
+      "Fandango at Home Free",
+      "YouTube Free",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/9703-the-last-legion/watch?locale=US"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Rakuten TV"
+     ],
+     "link": "https://www.themoviedb.org/movie/9703-the-last-legion/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Fifty cent Action Amazon Channel",
+      "Rakuten TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/9703-the-last-legion/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "Hoopla",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/9703-the-last-legion/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
