@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   sync:
@@ -27,3 +28,7 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git add data/tmdb.js posters scripts/tmdb-matches.txt
           git diff --cached --quiet && echo "Nothing changed" || (git commit -m "Update TMDB data" && git push)
+      - name: Ask GitHub Pages to republish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; it will publish on the next push"
