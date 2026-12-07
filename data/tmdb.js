@@ -11562,6 +11562,3393 @@ window.TMDB_DATA = {
     }
    }
   },
+  "holy-grail": {
+   "tmdbId": 762,
+   "type": "movie",
+   "poster": "posters/holy-grail.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/762",
+   "imdbUrl": "https://www.imdb.com/title/tt0071853/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Peacock Premium",
+      "Britbox Apple TV channel",
+      "BritBox Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Peacock Premium Plus",
+      "Shout! Factory Amazon Channel",
+      "The CW",
+      "Kanopy",
+      "Fawesome",
+      "The Roku Channel",
+      "The CW",
+      "Pluto TV",
+      "Shout! Factory TV",
+      "YouTube Free",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/762-monty-python-and-the-holy-grail/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/762-monty-python-and-the-holy-grail/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "rtve"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/762-monty-python-and-the-holy-grail/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/762-monty-python-and-the-holy-grail/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Britbox Apple TV channel",
+      "Amazon Prime Video with Ads",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/762-monty-python-and-the-holy-grail/watch?locale=CA"
+    }
+   }
+  },
+  "medieval-lives": {
+   "tmdbId": 6091,
+   "type": "tv",
+   "poster": "posters/medieval-lives.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/6091",
+   "imdbUrl": "https://www.imdb.com/title/tt0398514/",
+   "watch": {}
+  },
+  "secrets-of-the-castle": {
+   "tmdbId": 78297,
+   "type": "tv",
+   "poster": "posters/secrets-of-the-castle.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/78297",
+   "imdbUrl": "https://www.imdb.com/title/tt4388710/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Xive TV Documentaries Amazon Channel",
+      "The Roku Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/78297-secrets-of-the-castle/watch?locale=US"
+    }
+   }
+  },
+  "el-cid": {
+   "tmdbId": 16638,
+   "type": "movie",
+   "poster": "posters/el-cid.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/16638",
+   "imdbUrl": "https://www.imdb.com/title/tt0054847/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "The Roku Channel",
+      "YouTube Free",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/16638-el-cid/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "rtve"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/16638-el-cid/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BBC iPlayer"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/16638-el-cid/watch?locale=GB"
+    }
+   }
+  },
+  "crusades-terry-jones": {
+   "tmdbId": 33932,
+   "type": "tv",
+   "poster": "posters/crusades-terry-jones.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/33932",
+   "imdbUrl": "https://www.imdb.com/title/tt0111931/",
+   "watch": {}
+  },
+  "pillars-of-the-earth": {
+   "tmdbId": 33234,
+   "type": "tv",
+   "poster": "posters/pillars-of-the-earth.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/33234",
+   "imdbUrl": "https://www.imdb.com/title/tt1453159/",
+   "watch": {
+    "GB": {
+     "stream": [
+      "STUDIOCANAL PRESENTS Apple TV Channel",
+      "Studiocanal Presents Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/33234-the-pillars-of-the-earth/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Starz Amazon Channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/33234-the-pillars-of-the-earth/watch?locale=CA"
+    }
+   }
+  },
+  "becket": {
+   "tmdbId": 15421,
+   "type": "movie",
+   "poster": "posters/becket.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/15421",
+   "imdbUrl": "https://www.imdb.com/title/tt0057877/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Kanopy",
+      "Hoopla",
+      "The Roku Channel",
+      "Fandango at Home Free",
+      "Pluto TV",
+      "Plex",
+      "Amazon Prime Video Free with Ads",
+      "Tubi TV",
+      "Amazon MX Player"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/15421-becket/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Red Carpet Amazon Channel",
+      "Tivify"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/15421-becket/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Plex"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/15421-becket/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Hoopla",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/15421-becket/watch?locale=CA"
+    }
+   }
+  },
+  "lion-in-winter": {
+   "tmdbId": 18988,
+   "type": "movie",
+   "poster": "posters/lion-in-winter.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/18988",
+   "imdbUrl": "https://www.imdb.com/title/tt0063227/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "BFI Player Amazon Channel",
+      "Howdy Amazon Channel",
+      "Kanopy",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/18988-the-lion-in-winter/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Filmin",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/18988-the-lion-in-winter/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Now TV Cinema",
+      "Studiocanal Presents Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/18988-the-lion-in-winter/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/18988-the-lion-in-winter/watch?locale=CA"
+    }
+   }
+  },
+  "kingdom-of-heaven": {
+   "tmdbId": 1495,
+   "type": "movie",
+   "poster": "posters/kingdom-of-heaven.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1495",
+   "imdbUrl": "https://www.imdb.com/title/tt0320661/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=CA"
+    }
+   }
+  },
+  "robin-hood-1938": {
+   "tmdbId": 10907,
+   "type": "movie",
+   "poster": "posters/robin-hood-1938.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10907",
+   "imdbUrl": "https://www.imdb.com/title/tt0029843/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/10907-the-adventures-of-robin-hood/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10907-the-adventures-of-robin-hood/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10907-the-adventures-of-robin-hood/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10907-the-adventures-of-robin-hood/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10907-the-adventures-of-robin-hood/watch?locale=CA"
+    }
+   }
+  },
+  "robin-hood-prince-of-thieves": {
+   "tmdbId": 8367,
+   "type": "movie",
+   "poster": "posters/robin-hood-prince-of-thieves.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/8367",
+   "imdbUrl": "https://www.imdb.com/title/tt0102798/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Sky Go",
+      "Now TV Cinema",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Crave Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/8367-robin-hood-prince-of-thieves/watch?locale=CA"
+    }
+   }
+  },
+  "robin-hood-2010": {
+   "tmdbId": 20662,
+   "type": "movie",
+   "poster": "posters/robin-hood-2010.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/20662",
+   "imdbUrl": "https://www.imdb.com/title/tt0955308/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "HBO Max Amazon Channel",
+      "Cinemax Amazon Channel",
+      "HBO Max",
+      "Cinemax Apple TV channel",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/20662-robin-hood/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/20662-robin-hood/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Movistar Plus+ Ficción Total ",
+      "SkyShowtime",
+      "Netflix Standard with Ads",
+      "Sky Showtime Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/20662-robin-hood/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/20662-robin-hood/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Netflix",
+      "Netflix Standard with Ads",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/20662-robin-hood/watch?locale=CA"
+    }
+   }
+  },
+  "ironclad": {
+   "tmdbId": 38543,
+   "type": "movie",
+   "poster": "posters/ironclad.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/38543",
+   "imdbUrl": "https://www.imdb.com/title/tt1233301/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/38543-ironclad/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Adrenalina Pura Amazon channel",
+      "Adrenalina Pura Apple TV channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/38543-ironclad/watch?locale=MX"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/38543-ironclad/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/38543-ironclad/watch?locale=CA"
+    }
+   }
+  },
+  "braveheart": {
+   "tmdbId": 197,
+   "type": "movie",
+   "poster": "posters/braveheart.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/197",
+   "imdbUrl": "https://www.imdb.com/title/tt0112573/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "Paramount Plus Premium",
+      "Paramount Plus Essential",
+      "Paramount+ Amazon Channel",
+      "Paramount+ Roku Premium Channel",
+      "YouTube Free"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus",
+      "fuboTV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Paramount Plus",
+      "Paramount+ Amazon Channel",
+      "iciTouTV",
+      "Club Illico",
+      "Netflix Standard with Ads",
+      "Paramount Plus Premium",
+      "Paramount Plus Basic with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "FlixFling",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/197-braveheart/watch?locale=CA"
+    }
+   }
+  },
+  "outlaw-king": {
+   "tmdbId": 454227,
+   "type": "movie",
+   "poster": "posters/outlaw-king.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/454227",
+   "imdbUrl": "https://www.imdb.com/title/tt6679794/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/454227-outlaw-king/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/454227-outlaw-king/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/454227-outlaw-king/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/454227-outlaw-king/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/454227-outlaw-king/watch?locale=CA"
+    }
+   }
+  },
+  "knightfall": {
+   "tmdbId": 73117,
+   "type": "tv",
+   "poster": "posters/knightfall.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/73117",
+   "imdbUrl": "https://www.imdb.com/title/tt4555364/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/73117-knightfall/watch?locale=US"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/73117-knightfall/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/73117-knightfall/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/73117-knightfall/watch?locale=CA"
+    }
+   }
+  },
+  "name-of-the-rose": {
+   "tmdbId": 192,
+   "type": "movie",
+   "poster": "posters/name-of-the-rose.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/192",
+   "imdbUrl": "https://www.imdb.com/title/tt0091605/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "The CW",
+      "Kanopy",
+      "Hoopla",
+      "Fawesome",
+      "The Roku Channel",
+      "The CW",
+      "Pluto TV",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/192-the-name-of-the-rose/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Diamond Films Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/192-the-name-of-the-rose/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Amazon Prime Video with Ads",
+      "Runtime"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/192-the-name-of-the-rose/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/192-the-name-of-the-rose/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/192-the-name-of-the-rose/watch?locale=CA"
+    }
+   }
+  },
+  "black-death": {
+   "tmdbId": 41215,
+   "type": "movie",
+   "poster": "posters/black-death.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/41215",
+   "imdbUrl": "https://www.imdb.com/title/tt1181791/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Amazon Prime Video with Ads",
+      "Magnolia Selects Amazon Channel",
+      "Monsters and Nightmares Amazon Channel",
+      "Warriors and Gangsters Amazon Channel",
+      "Kanopy",
+      "Hoopla",
+      "Philo",
+      "The Roku Channel",
+      "Fandango at Home Free",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/41215-black-death/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "fuboTV",
+      "Amazon Prime Video with Ads",
+      "Tivify"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/41215-black-death/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/41215-black-death/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "FlixFling"
+     ],
+     "buy": [
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/41215-black-death/watch?locale=CA"
+    }
+   }
+  },
+  "seventh-seal": {
+   "tmdbId": 490,
+   "type": "movie",
+   "poster": "posters/seventh-seal.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/490",
+   "imdbUrl": "https://www.imdb.com/title/tt0050976/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Criterion Channel",
+      "HBO Max",
+      "Kanopy",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/490-det-sjunde-inseglet/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Nuestro Cine MX"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/490-det-sjunde-inseglet/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Amazon Prime Video with Ads",
+      "Tivify"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/490-det-sjunde-inseglet/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel",
+      "BBC iPlayer"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/490-det-sjunde-inseglet/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Criterion Channel",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/490-det-sjunde-inseglet/watch?locale=CA"
+    }
+   }
+  },
+  "a-knights-tale": {
+   "tmdbId": 9476,
+   "type": "movie",
+   "poster": "posters/a-knights-tale.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/9476",
+   "imdbUrl": "https://www.imdb.com/title/tt0183790/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Paramount Plus Essential",
+      "YouTube TV",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/9476-a-knight-s-tale/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9476-a-knight-s-tale/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9476-a-knight-s-tale/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/9476-a-knight-s-tale/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "StackTV Amazon Channel",
+      "Starz Amazon Channel",
+      "Crave Amazon Channel",
+      "Global TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/9476-a-knight-s-tale/watch?locale=CA"
+    }
+   }
+  },
+  "the-last-duel": {
+   "tmdbId": 617653,
+   "type": "movie",
+   "poster": "posters/the-last-duel.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/617653",
+   "imdbUrl": "https://www.imdb.com/title/tt4244994/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus",
+      "Hulu",
+      "fuboTV",
+      "YouTube TV",
+      "FXNow"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus",
+      "Paramount Plus",
+      "Paramount Plus Premium"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Disney Plus",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Disney Plus",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/617653-the-last-duel/watch?locale=CA"
+    }
+   }
+  },
+  "hollow-crown": {
+   "tmdbId": 44037,
+   "type": "tv",
+   "poster": "posters/hollow-crown.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/44037",
+   "imdbUrl": "https://www.imdb.com/title/tt2262456/",
+   "watch": {
+    "US": {
+     "stream": [
+      "The Roku Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/44037-the-hollow-crown/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/44037-the-hollow-crown/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/44037-the-hollow-crown/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/44037-the-hollow-crown/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/44037-the-hollow-crown/watch?locale=CA"
+    }
+   }
+  },
+  "henry-v-1989": {
+   "tmdbId": 10705,
+   "type": "movie",
+   "poster": "posters/henry-v-1989.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10705",
+   "imdbUrl": "https://www.imdb.com/title/tt0097499/",
+   "watch": {
+    "US": {
+     "stream": [
+      "fuboTV",
+      "MGM+ Amazon Channel",
+      "MGM Plus Roku Premium Channel",
+      "MGM Plus",
+      "Hoopla",
+      "The Roku Channel",
+      "YouTube Free",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/10705-henry-v/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "fuboTV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/10705-henry-v/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10705-henry-v/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Hoopla",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/10705-henry-v/watch?locale=CA"
+    }
+   }
+  },
+  "the-king-2019": {
+   "tmdbId": 504949,
+   "type": "movie",
+   "poster": "posters/the-king-2019.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/504949",
+   "imdbUrl": "https://www.imdb.com/title/tt7984766/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/504949-the-king/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/504949-the-king/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/504949-the-king/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/504949-the-king/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/504949-the-king/watch?locale=CA"
+    }
+   }
+  },
+  "passion-of-joan-of-arc": {
+   "tmdbId": 780,
+   "type": "movie",
+   "poster": "posters/passion-of-joan-of-arc.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/780",
+   "imdbUrl": "https://www.imdb.com/title/tt0019254/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Criterion Channel",
+      "FlixFling",
+      "HBO Max",
+      "France Channel Amazon Channel",
+      "Darkroom",
+      "Fawesome",
+      "The Roku Channel",
+      "Plex",
+      "Xumo Play",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/780-la-passion-de-jeanne-d-arc/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/780-la-passion-de-jeanne-d-arc/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Tivify"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/780-la-passion-de-jeanne-d-arc/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel",
+      "Amazon Prime Video with Ads",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/780-la-passion-de-jeanne-d-arc/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Criterion Channel",
+      "FlixFling",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "FlixFling"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "FlixFling"
+     ],
+     "link": "https://www.themoviedb.org/movie/780-la-passion-de-jeanne-d-arc/watch?locale=CA"
+    }
+   }
+  },
+  "the-messenger-joan": {
+   "tmdbId": 10047,
+   "type": "movie",
+   "poster": "posters/the-messenger-joan.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10047",
+   "imdbUrl": "https://www.imdb.com/title/tt0151137/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Howdy Amazon Channel",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/10047-joan-of-arc/watch?locale=US"
+    },
+    "GB": {
+     "stream": [
+      "Studiocanal Presents Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10047-joan-of-arc/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Sony Pictures Core Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10047-joan-of-arc/watch?locale=CA"
+    }
+   }
+  },
+  "the-white-queen": {
+   "tmdbId": 57092,
+   "type": "tv",
+   "poster": "posters/the-white-queen.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/57092",
+   "imdbUrl": "https://www.imdb.com/title/tt2372220/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Philo",
+      "Starz Amazon Channel",
+      "Spectrum On Demand",
+      "Starz",
+      "Starz Apple TV channel",
+      "Starz Roku Premium Channel",
+      "Howdy Amazon Channel",
+      "Amazon Prime Video",
+      "Philo",
+      "The Roku Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/57092-the-white-queen/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "Howdy Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/57092-the-white-queen/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/57092-the-white-queen/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Channel 4"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/57092-the-white-queen/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Starz Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/57092-the-white-queen/watch?locale=CA"
+    }
+   }
+  },
+  "the-white-princess": {
+   "tmdbId": 70215,
+   "type": "tv",
+   "poster": "posters/the-white-princess.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/70215",
+   "imdbUrl": "https://www.imdb.com/title/tt5705956/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Philo",
+      "Britbox Apple TV channel",
+      "BritBox",
+      "BritBox Amazon Channel",
+      "Starz Amazon Channel",
+      "Spectrum On Demand",
+      "Starz",
+      "Starz Apple TV channel",
+      "Howdy Amazon Channel",
+      "The Roku Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/70215-the-white-princess/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Sony One Amazon Channel",
+      "Howdy Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/70215-the-white-princess/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/70215-the-white-princess/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Sky Go",
+      "Channel 4"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/70215-the-white-princess/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "BritBox Amazon Channel",
+      "BritBox",
+      "Starz Amazon Channel",
+      "Britbox Apple TV channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/70215-the-white-princess/watch?locale=CA"
+    }
+   }
+  },
+  "rashomon": {
+   "tmdbId": 548,
+   "type": "movie",
+   "poster": "posters/rashomon.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/548",
+   "imdbUrl": "https://www.imdb.com/title/tt0042876/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Criterion Channel",
+      "HBO Max",
+      "Kanopy",
+      "Fawesome",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "Acontra Plus",
+      "Amazon Prime Video with Ads",
+      "Tivify",
+      "Plex"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Criterion Channel",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/548-luo-sheng-men/watch?locale=CA"
+    }
+   }
+  },
+  "curse-of-the-golden-flower": {
+   "tmdbId": 1494,
+   "type": "movie",
+   "poster": "posters/curse-of-the-golden-flower.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1494",
+   "imdbUrl": "https://www.imdb.com/title/tt0473444/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Howdy Amazon Channel",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1494-man-cheng-jin-dai-huang-jin-jia/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Howdy Amazon Channel"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1494-man-cheng-jin-dai-huang-jin-jia/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1494-man-cheng-jin-dai-huang-jin-jia/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Sky Store"
+     ],
+     "buy": [
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/1494-man-cheng-jin-dai-huang-jin-jia/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1494-man-cheng-jin-dai-huang-jin-jia/watch?locale=CA"
+    }
+   }
+  },
+  "mongol": {
+   "tmdbId": 12246,
+   "type": "movie",
+   "poster": "posters/mongol.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/12246",
+   "imdbUrl": "https://www.imdb.com/title/tt0416044/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/12246-mongol/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/12246-mongol/watch?locale=GB"
+    }
+   }
+  },
+  "the-conqueror": {
+   "tmdbId": 24751,
+   "type": "movie",
+   "poster": "posters/the-conqueror.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/24751",
+   "imdbUrl": "https://www.imdb.com/title/tt0049092/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/24751-the-conqueror/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/24751-the-conqueror/watch?locale=ES"
+    }
+   }
+  },
+  "marco-polo": {
+   "tmdbId": 60699,
+   "type": "tv",
+   "poster": "posters/marco-polo.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/60699",
+   "imdbUrl": "https://www.imdb.com/title/tt2189461/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/60699-marco-polo/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/60699-marco-polo/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/60699-marco-polo/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/60699-marco-polo/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/60699-marco-polo/watch?locale=CA"
+    }
+   }
+  },
+  "padmaavat": {
+   "tmdbId": 432527,
+   "type": "movie",
+   "poster": "posters/padmaavat.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/432527",
+   "imdbUrl": "https://www.imdb.com/title/tt5935704/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/432527-pdmavt/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/432527-pdmavt/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/432527-pdmavt/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/432527-pdmavt/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/432527-pdmavt/watch?locale=CA"
+    }
+   }
+  },
+  "jodhaa-akbar": {
+   "tmdbId": 14073,
+   "type": "movie",
+   "poster": "posters/jodhaa-akbar.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/14073",
+   "imdbUrl": "https://www.imdb.com/title/tt0449994/",
+   "watch": {}
+  },
+  "kagemusha": {
+   "tmdbId": 11953,
+   "type": "movie",
+   "poster": "posters/kagemusha.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11953",
+   "imdbUrl": "https://www.imdb.com/title/tt0080979/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11953-ying-wu-zhe/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "YouTube"
+     ],
+     "buy": [
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11953-ying-wu-zhe/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/11953-ying-wu-zhe/watch?locale=CA"
+    }
+   }
+  },
+  "ran": {
+   "tmdbId": 11645,
+   "type": "movie",
+   "poster": "posters/ran.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11645",
+   "imdbUrl": "https://www.imdb.com/title/tt0089881/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Lionsgate+ Amazon Channel",
+      "BFI Player Amazon Channel",
+      "Kanopy",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/11645-luan/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11645-luan/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "STUDIOCANAL PRESENTS Apple TV Channel",
+      "Studiocanal Presents Amazon Channel",
+      "BBC iPlayer"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "BFI Player",
+      "YouTube"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11645-luan/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11645-luan/watch?locale=CA"
+    }
+   }
+  },
+  "throne-of-blood": {
+   "tmdbId": 3777,
+   "type": "movie",
+   "poster": "posters/throne-of-blood.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/3777",
+   "imdbUrl": "https://www.imdb.com/title/tt0050613/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Criterion Channel",
+      "HBO Max"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/3777-zhi-zhu-chao-cheng/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Ink Amazon Channel",
+      "Tivify"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Acontra Plus"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/3777-zhi-zhu-chao-cheng/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/3777-zhi-zhu-chao-cheng/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Criterion Channel"
+     ],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/3777-zhi-zhu-chao-cheng/watch?locale=CA"
+    }
+   }
+  },
+  "seven-samurai": {
+   "tmdbId": 346,
+   "type": "movie",
+   "poster": "posters/seven-samurai.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/346",
+   "imdbUrl": "https://www.imdb.com/title/tt0047478/",
+   "watch": {
+    "US": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Criterion Channel",
+      "HBO Max",
+      "Kanopy",
+      "Shout! Factory TV",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/346-qi-ren-no-shi/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "Acontra Plus",
+      "Acontra Plus Amazon Channel",
+      "Red Carpet Amazon Channel",
+      "Tivify",
+      "Runtime"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/346-qi-ren-no-shi/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/346-qi-ren-no-shi/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Criterion Channel",
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/346-qi-ren-no-shi/watch?locale=CA"
+    }
+   }
+  },
+  "age-of-samurai": {
+   "tmdbId": 93736,
+   "type": "tv",
+   "poster": "posters/age-of-samurai.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/93736",
+   "imdbUrl": "https://www.imdb.com/title/tt10551256/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93736-age-of-samurai-battle-for-japan/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93736-age-of-samurai-battle-for-japan/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93736-age-of-samurai-battle-for-japan/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93736-age-of-samurai-battle-for-japan/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/93736-age-of-samurai-battle-for-japan/watch?locale=CA"
+    }
+   }
+  },
+  "the-admiral": {
+   "tmdbId": 282631,
+   "type": "movie",
+   "poster": "posters/the-admiral.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/282631",
+   "imdbUrl": "https://www.imdb.com/title/tt3541262/",
+   "watch": {
+    "US": {
+     "stream": [
+      "The Roku Channel"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/282631-myeonglyang/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Runtime"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/282631-myeonglyang/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Studiocanal Presents Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/282631-myeonglyang/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/282631-myeonglyang/watch?locale=CA"
+    }
+   }
+  },
+  "lost-kingdoms-central-america": {
+   "tmdbId": 75645,
+   "type": "tv",
+   "poster": "posters/lost-kingdoms-central-america.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/75645",
+   "imdbUrl": "https://www.imdb.com/title/tt4058292/",
+   "watch": {}
+  },
+  "lost-kingdoms-south-america": {
+   "tmdbId": 53708,
+   "type": "tv",
+   "poster": "posters/lost-kingdoms-south-america.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/53708",
+   "imdbUrl": "https://www.imdb.com/title/tt2646312/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/53708-lost-kingdoms-of-south-america/watch?locale=US"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/53708-lost-kingdoms-of-south-america/watch?locale=CA"
+    }
+   }
+  },
+  "breaking-the-maya-code": {
+   "tmdbId": 57000,
+   "type": "movie",
+   "poster": "posters/breaking-the-maya-code.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/57000",
+   "imdbUrl": "https://www.imdb.com/title/tt0496253/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Kanopy"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/57000-breaking-the-maya-code/watch?locale=US"
+    }
+   }
+  },
+  "maya-and-the-three": {
+   "tmdbId": 132141,
+   "type": "tv",
+   "poster": "posters/maya-and-the-three.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/132141",
+   "imdbUrl": "https://www.imdb.com/title/tt8787772/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/132141-maya-y-los-tres/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/132141-maya-y-los-tres/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/132141-maya-y-los-tres/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/132141-maya-y-los-tres/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/132141-maya-y-los-tres/watch?locale=CA"
+    }
+   }
+  },
+  "emperors-new-groove": {
+   "tmdbId": 11688,
+   "type": "movie",
+   "poster": "posters/emperors-new-groove.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/11688",
+   "imdbUrl": "https://www.imdb.com/title/tt0120917/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/11688-the-emperor-s-new-groove/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/11688-the-emperor-s-new-groove/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11688-the-emperor-s-new-groove/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/11688-the-emperor-s-new-groove/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Disney Plus"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/11688-the-emperor-s-new-groove/watch?locale=CA"
+    }
+   }
+  },
+  "apocalypto": {
+   "tmdbId": 1579,
+   "type": "movie",
+   "poster": "posters/apocalypto.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1579",
+   "imdbUrl": "https://www.imdb.com/title/tt0472043/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "Hulu",
+      "Peacock Premium",
+      "Amazon Prime Video with Ads",
+      "Peacock Premium Plus",
+      "The CW",
+      "Kanopy",
+      "The Roku Channel",
+      "The CW",
+      "Pluto TV",
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1579-apocalypto/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Howdy Amazon Channel"
+     ],
+     "rent": [
+      "Claro video"
+     ],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/1579-apocalypto/watch?locale=MX"
+    },
+    "GB": {
+     "stream": [
+      "Lionsgate+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/1579-apocalypto/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/1579-apocalypto/watch?locale=CA"
+    }
+   }
+  },
+  "1492-conquest-of-paradise": {
+   "tmdbId": 1492,
+   "type": "movie",
+   "poster": "posters/1492-conquest-of-paradise.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1492",
+   "imdbUrl": "https://www.imdb.com/title/tt0103594/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Kanopy"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1492-1492-conquest-of-paradise/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Filmin"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/1492-1492-conquest-of-paradise/watch?locale=ES"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1492-1492-conquest-of-paradise/watch?locale=CA"
+    }
+   }
+  },
+  "road-to-el-dorado": {
+   "tmdbId": 10501,
+   "type": "movie",
+   "poster": "posters/road-to-el-dorado.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/10501",
+   "imdbUrl": "https://www.imdb.com/title/tt0138749/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/10501-the-road-to-el-dorado/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10501-the-road-to-el-dorado/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10501-the-road-to-el-dorado/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/10501-the-road-to-el-dorado/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/10501-the-road-to-el-dorado/watch?locale=CA"
+    }
+   }
+  },
+  "hernan": {
+   "tmdbId": 94536,
+   "type": "tv",
+   "poster": "posters/hernan.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/94536",
+   "imdbUrl": "https://www.imdb.com/title/tt9645942/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/94536-hernan/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/94536-hernan/watch?locale=ES"
+    }
+   }
+  },
+  "the-other-conquest": {
+   "tmdbId": 89540,
+   "type": "movie",
+   "poster": "posters/the-other-conquest.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/89540",
+   "imdbUrl": "https://www.imdb.com/title/tt0175996/",
+   "watch": {}
+  },
+  "royal-hunt-of-the-sun": {
+   "tmdbId": 202886,
+   "type": "movie",
+   "poster": "posters/royal-hunt-of-the-sun.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/202886",
+   "imdbUrl": "https://www.imdb.com/title/tt0064907/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Plex",
+      "Tubi TV"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/202886-the-royal-hunt-of-the-sun/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/202886-the-royal-hunt-of-the-sun/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/202886-the-royal-hunt-of-the-sun/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/202886-the-royal-hunt-of-the-sun/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Tubi TV",
+      "Plex"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/202886-the-royal-hunt-of-the-sun/watch?locale=CA"
+    }
+   }
+  },
+  "aguirre": {
+   "tmdbId": 2000,
+   "type": "movie",
+   "poster": "posters/aguirre.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/2000",
+   "imdbUrl": "https://www.imdb.com/title/tt0068182/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Philo",
+      "Fandor",
+      "History Vault",
+      "Night Flight Plus",
+      "Fandor Amazon Channel",
+      "Cohen Media Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Shout! Factory Amazon Channel",
+      "Cineverse Amazon Channel",
+      "Kanopy",
+      "Fawesome",
+      "The Roku Channel",
+      "Fandango at Home Free",
+      "Pluto TV",
+      "Shout! Factory TV",
+      "Plex",
+      "Amazon Prime Video Free with Ads",
+      "Cineverse",
+      "Tubi TV",
+      "Amazon MX Player"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/2000-aguirre-der-zorn-gottes/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Filmin",
+      "fuboTV",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Rakuten TV"
+     ],
+     "link": "https://www.themoviedb.org/movie/2000-aguirre-der-zorn-gottes/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "BFI Player",
+      "BFI Player Amazon Channel",
+      "BFI Player Apple TV Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Curzon Home Cinema"
+     ],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/movie/2000-aguirre-der-zorn-gottes/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Fandor",
+      "Amazon Prime Video with Ads",
+      "Tubi TV",
+      "Plex",
+      "Cineverse"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/2000-aguirre-der-zorn-gottes/watch?locale=CA"
+    }
+   }
+  },
   "spanish-princess": {
    "tmdbId": 86428,
    "type": "tv",
