@@ -15,6 +15,8 @@
     regions   where the story takes place
     figures   real historical people who appear (used for connections)
     note      one or two sentences: real history vs. fiction
+    era       optional era id, for when eras overlap in time (e.g. "egypt" vs "bronze").
+              Without it, a title goes in the narrowest era containing its start year.
 
   To add a world history marker, add a line to EVENTS.
   Eras (the time period filter and section headers) live in ERAS.
@@ -31,6 +33,7 @@ window.TIMELINE_DATA = {
     { id: "stone",     label: "Early humans and the cave age", from: -4e6, to: -9701 },
     { id: "farms",     label: "First farms and cities", from: -9700, to: -3101 },
     { id: "egypt",     label: "Ancient Egypt", from: -3100, to: -30 },
+    { id: "bronze",    label: "Bronze Age and Troy", from: -1600, to: -1100 },
     { id: "tudor",     label: "Tudor & Renaissance", from: 1500, to: 1602 },
     { id: "stuart",    label: "Baroque & Stuart age", from: 1603, to: 1713 },
     { id: "georgian",  label: "Georgian & Revolutions", from: 1714, to: 1810 },
@@ -80,12 +83,21 @@ window.TIMELINE_DATA = {
     { year: -2560, text: "The Great Pyramid of Giza is finished for King Khufu" },
     { year: -2500, text: "Around this time, the Great Sphinx is carved" },
     { year: -1754, text: "Hammurabi's code of laws in Babylon" },
-    { year: -1479, text: "Hatshepsut rules Egypt as a female pharaoh" },
-    { year: -1353, text: "Akhenaten makes Egypt worship one sun god, the Aten" },
-    { year: -1332, text: "Tutankhamun becomes pharaoh, aged about nine" },
-    { year: -1279, text: "Ramesses II, \"the Great\", begins his 66-year reign" },
-    { year: -1274, text: "Battle of Kadesh between Egypt and the Hittites" },
-    { year: -1177, text: "Around this time, the Bronze Age world collapses; Egypt fights off the Sea Peoples" },
+    { year: -1479, era: "egypt", text: "Hatshepsut rules Egypt as a female pharaoh" },
+    { year: -1353, era: "egypt", text: "Akhenaten makes Egypt worship one sun god, the Aten" },
+    { year: -1332, era: "egypt", text: "Tutankhamun becomes pharaoh, aged about nine" },
+    { year: -1279, era: "egypt", text: "Ramesses II, \"the Great\", begins his 66-year reign" },
+    { year: -1274, era: "egypt", text: "Battle of Kadesh between Egypt and the Hittites" },
+    { year: -1600, text: "Around this time, a huge eruption on Thera (Santorini) buries the Minoan town of Akrotiri" },
+    { year: -1600, text: "Mycenaean Greek kingdoms rise on the mainland" },
+    { year: -1450, text: "Mycenaean Greeks take over Knossos on Crete; they write in Linear B, the earliest Greek" },
+    { year: -1250, text: "Mycenae's Lion Gate is built" },
+    { year: -1184, text: "The traditional date for the fall of Troy, from ancient Greek writers" },
+    { year: -1180, text: "Around this time, the real city at Troy, in today's Turkey, is destroyed" },
+    { year: -1177, text: "Around this time, the Bronze Age world collapses and Greek palaces burn" },
+    { year: -1100, text: "Greece enters a \"dark age\"; writing is forgotten for centuries" },
+    { year: -750, era: "bronze", text: "Around this time, Homer's Iliad and Odyssey are written down, about 400 years after Troy fell" },
+    { year: -1177, era: "egypt", text: "Around this time, the Bronze Age world collapses; Egypt fights off the Sea Peoples" },
     { year: -776, text: "The first Olympic Games in Greece" },
     { year: -525, text: "Persia conquers Egypt" },
     { year: -332, text: "Alexander the Great takes Egypt and founds Alexandria" },
@@ -397,42 +409,42 @@ window.TIMELINE_DATA = {
       genres: ["Documentary"], regions: ["Egypt"], figures: ["Wahtye"],
       note: "Archaeologists open an untouched 4,400-year-old tomb of a royal priest and try to learn who he and his family were." },
 
-    { id: "egypts-golden-empire", title: "Egypt's Golden Empire", format: "Series", released: "2001", network: "PBS",
+    { id: "egypts-golden-empire", era: "egypt", title: "Egypt's Golden Empire", format: "Series", released: "2001", network: "PBS",
       start: -1550, end: -1070, depicted: "The New Kingdom", tier: "accurate",
       genres: ["Documentary"], regions: ["Egypt"], figures: ["Hatshepsut", "Akhenaten", "Ramesses II"],
       note: "Three episodes on Egypt's most powerful age, from Hatshepsut to Ramesses the Great." },
 
-    { id: "valley-of-the-kings", title: "Ancient Egypt: Life and Death in the Valley of the Kings", format: "Series", released: "2013", network: "BBC Two",
+    { id: "valley-of-the-kings", era: "egypt", title: "Ancient Egypt: Life and Death in the Valley of the Kings", format: "Series", released: "2013", network: "BBC Two",
       start: -1550, end: -1070, depicted: "The New Kingdom", tier: "accurate",
       genres: ["Documentary"], regions: ["Egypt"], figures: [],
       note: "Joann Fletcher looks at the ordinary workers who built and decorated the royal tombs, not just the kings." },
 
-    { id: "the-egyptian", title: "The Egyptian", format: "Movie", released: "1954", network: "Cinema",
+    { id: "the-egyptian", era: "egypt", title: "The Egyptian", format: "Movie", released: "1954", network: "Cinema",
       start: -1350, end: -1330, depicted: "Reign of Akhenaten", tier: "mixed",
       genres: ["Drama"], regions: ["Egypt"], figures: ["Akhenaten", "Horemheb"],
       note: "A fictional doctor lives through Akhenaten's religious revolution. Based on Mika Waltari's novel; the real history is followed loosely." },
 
-    { id: "tut", title: "Tut", format: "Series", released: "2015", network: "Spike",
+    { id: "tut", era: "egypt", title: "Tut", format: "Series", released: "2015", network: "Spike",
       start: -1332, end: -1323, depicted: "Reign of Tutankhamun", tier: "mixed",
       genres: ["Drama", "Biography"], regions: ["Egypt"], figures: ["Tutankhamun", "Ay", "Horemheb"],
       note: "Shows the boy king as a warrior and lover. Tutankhamun was real, but the battles and intrigue are mostly invented." },
 
-    { id: "ten-commandments", title: "The Ten Commandments", format: "Movie", released: "1956", network: "Cinema",
+    { id: "ten-commandments", era: "egypt", title: "The Ten Commandments", format: "Movie", released: "1956", network: "Cinema",
       start: -1279, end: -1279, depicted: "Reign of Ramesses II", tier: "mixed",
       genres: ["Drama"], regions: ["Egypt"], figures: ["Ramesses II", "Seti I", "Nefertari"],
       note: "Charlton Heston as Moses against Yul Brynner's Ramesses. Ramesses was real; historians have found no evidence of the Exodus as told." },
 
-    { id: "prince-of-egypt", title: "The Prince of Egypt", format: "Movie", released: "1998", network: "Cinema",
+    { id: "prince-of-egypt", era: "egypt", title: "The Prince of Egypt", format: "Movie", released: "1998", network: "Cinema",
       start: -1279, end: -1279, depicted: "Reign of Ramesses II", tier: "mixed",
       genres: ["Animation", "Musical", "Drama"], regions: ["Egypt"], figures: ["Ramesses II", "Seti I"],
       note: "Animated musical of the Exodus story, with Moses and Ramesses raised as brothers. A Bible story, not a history." },
 
-    { id: "exodus-gods-and-kings", title: "Exodus: Gods and Kings", format: "Movie", released: "2014", network: "Cinema",
+    { id: "exodus-gods-and-kings", era: "egypt", title: "Exodus: Gods and Kings", format: "Movie", released: "2014", network: "Cinema",
       start: -1279, end: -1279, depicted: "Reign of Ramesses II", tier: "mixed",
       genres: ["Drama", "War"], regions: ["Egypt"], figures: ["Ramesses II", "Seti I"],
       note: "Ridley Scott's Exodus with Christian Bale. Lavish sets; criticised for casting white actors as Egyptians." },
 
-    { id: "the-mummy-1999", title: "The Mummy", format: "Movie", released: "1999", network: "Cinema",
+    { id: "the-mummy-1999", era: "egypt", title: "The Mummy", format: "Movie", released: "1999", network: "Cinema",
       start: -1290, end: -1290, depicted: "Opens in 1290 BCE; story set in 1926", tier: "fiction",
       genres: ["Adventure", "Fantasy"], regions: ["Egypt"], figures: ["Seti I"],
       note: "Only the opening is in ancient Egypt, where a priest is cursed for killing Pharaoh Seti I. The rest is 1920s adventure." },
@@ -466,6 +478,117 @@ window.TIMELINE_DATA = {
       start: -51, end: -30, tier: "mixed",
       genres: ["Documentary", "Biography"], regions: ["Egypt"], figures: ["Cleopatra", "Julius Caesar", "Mark Antony", "Octavian"],
       note: "Docudrama season of Netflix's African Queens. Casting Cleopatra as Black caused debate: her ancestry was Macedonian Greek and her mother's identity is unknown." },
+
+    // ---- Bronze Age and Troy ----
+    { id: "atlantis-thera", title: "Atlantis: End of a World, Birth of a Legend", format: "Movie", released: "2011", network: "BBC One",
+      start: -1600, end: -1600, depicted: "About 1600 BCE", tier: "mixed",
+      genres: ["Documentary", "Drama"], regions: ["Greece"], figures: [],
+      note: "Docudrama about the Minoans of Thera when their volcano erupted, and how that may have inspired the Atlantis legend. The family story is invented." },
+
+    { id: "the-greeks", title: "The Greeks", format: "Series", released: "2016", network: "PBS",
+      start: -1600, end: -1100, depicted: "Bronze Age to classical Greece", tier: "accurate",
+      genres: ["Documentary"], regions: ["Greece"], figures: [],
+      note: "Starts with the Mycenaean world of Agamemnon and follows how Greek civilization grew from it." },
+
+    { id: "in-search-of-the-trojan-war", title: "In Search of the Trojan War", format: "Series", released: "1985", network: "BBC Two",
+      start: -1250, end: -1180, depicted: "Troy and Mycenae", tier: "accurate",
+      genres: ["Documentary"], regions: ["Greece", "Troy"], figures: [],
+      note: "Michael Wood asks whether the Trojan War really happened, visiting the digs at Troy and Mycenae. Some findings are now dated." },
+
+    { id: "clash-of-the-titans-1981", title: "Clash of the Titans", searchTitle: "Clash of the Titans", format: "Movie", released: "1981", network: "Cinema",
+      start: -1400, end: -1400, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Perseus fights Medusa and the Kraken, with Ray Harryhausen's stop-motion monsters. Myth, not history." },
+
+    { id: "clash-of-the-titans-2010", title: "Clash of the Titans", format: "Movie", released: "2010", network: "Cinema",
+      start: -1400, end: -1400, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Remake of the Perseus story with Sam Worthington. Mixes up its myths freely." },
+
+    { id: "wrath-of-the-titans", title: "Wrath of the Titans", format: "Movie", released: "2012", network: "Cinema",
+      start: -1400, end: -1400, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Sequel in which Perseus rescues Zeus from the underworld. Pure fantasy." },
+
+    { id: "jason-and-the-argonauts", title: "Jason and the Argonauts", format: "Movie", released: "1963", network: "Cinema",
+      start: -1300, end: -1300, depicted: "Greek myth, a generation before Troy", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Jason sails for the Golden Fleece and fights the famous skeleton army. A classic of myth on film." },
+
+    { id: "immortals", title: "Immortals", format: "Movie", released: "2011", network: "Cinema",
+      start: -1300, end: -1300, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "A violent, stylised take on Theseus fighting a mad king. Loose with the original myth." },
+
+    { id: "hercules-1997", title: "Hercules", format: "Movie", released: "1997", network: "Cinema",
+      start: -1250, end: -1250, depicted: "Greek myth", tier: "fiction",
+      genres: ["Animation", "Musical", "Comedy"], regions: ["Greece"], figures: [],
+      note: "Disney's gospel-singing take on Hercules. Very loose with the myths, but a lot of fun." },
+
+    { id: "hercules-2014", title: "Hercules", format: "Movie", released: "2014", network: "Cinema",
+      start: -1250, end: -1250, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Dwayne Johnson plays Hercules as a mercenary whose legend is partly spin. Myth, retold." },
+
+    { id: "hercules-legendary-journeys", title: "Hercules: The Legendary Journeys", format: "Series", released: "1995–1999", network: "Syndication",
+      start: -1250, end: -1250, depicted: "Greek myth", tier: "fiction",
+      genres: ["Adventure", "Fantasy", "Comedy"], regions: ["Greece"], figures: [],
+      note: "Kevin Sorbo's campy Hercules battles monsters and gods each week. Happily mixes up any era." },
+
+    { id: "xena", title: "Xena: Warrior Princess", format: "Series", released: "1995–2001", network: "Syndication",
+      start: -1250, end: -1250, depicted: "Greek myth and beyond", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Spin-off of Hercules. Xena meets Troy, Caesar and more, ignoring the centuries between them." },
+
+    { id: "blood-of-zeus", title: "Blood of Zeus", format: "Series", released: "2020–2025", network: "Netflix",
+      start: -1250, end: -1250, depicted: "Greek myth", tier: "fiction",
+      genres: ["Animation", "Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Adult animated series about a son of Zeus fighting demons. Original story built from Greek myth." },
+
+    { id: "kaos", title: "Kaos", format: "Series", released: "2024", network: "Netflix",
+      start: -1250, end: -1250, depicted: "A modern-day mythical world", tier: "fiction",
+      genres: ["Comedy", "Fantasy", "Drama"], regions: ["Greece"], figures: [],
+      note: "Jeff Goldblum as a paranoid Zeus in a darkly comic retelling of the myths, set in a modern-looking world." },
+
+    { id: "helen-of-troy-1956", title: "Helen of Troy", searchTitle: "Helen of Troy", format: "Movie", released: "1956", network: "Cinema",
+      start: -1184, end: -1184, depicted: "The Trojan War", tier: "mixed",
+      genres: ["Drama", "Romance", "War"], regions: ["Greece", "Troy"], figures: [],
+      note: "Hollywood epic of Helen and Paris. Troy was a real city; the war as told is legend." },
+
+    { id: "helen-of-troy-2003", title: "Helen of Troy", format: "Series", released: "2003", network: "USA Network",
+      start: -1184, end: -1184, depicted: "The Trojan War", tier: "mixed",
+      genres: ["Drama", "Romance", "War"], regions: ["Greece", "Troy"], figures: [],
+      note: "Miniseries told from Helen's side, from her childhood to the fall of Troy. Legend, not history." },
+
+    { id: "troy", title: "Troy", format: "Movie", released: "2004", network: "Cinema",
+      start: -1184, end: -1184, depicted: "The Trojan War", tier: "mixed",
+      genres: ["Drama", "War"], regions: ["Greece", "Troy"], figures: [],
+      note: "Brad Pitt as Achilles. Drops the gods and squeezes a ten-year war into weeks. Troy was real; this story is legend." },
+
+    { id: "troy-fall-of-a-city", title: "Troy: Fall of a City", format: "Series", released: "2018", network: "BBC One / Netflix",
+      start: -1184, end: -1184, depicted: "The Trojan War", tier: "mixed",
+      genres: ["Drama", "War", "Romance"], regions: ["Greece", "Troy"], figures: [],
+      note: "Eight episodes covering the whole war, with the gods on screen. Legend told as drama." },
+
+    { id: "the-trojan-women", title: "The Trojan Women", format: "Movie", released: "1971", network: "Cinema",
+      start: -1184, end: -1184, depicted: "The day after Troy falls", tier: "mixed",
+      genres: ["Drama", "War"], regions: ["Greece", "Troy"], figures: [],
+      note: "Katharine Hepburn in Euripides' ancient play about the women of Troy after defeat. Legend, but a powerful anti-war story." },
+
+    { id: "ulysses-1954", title: "Ulysses", format: "Movie", released: "1954", network: "Cinema",
+      start: -1180, end: -1170, depicted: "After the Trojan War", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Kirk Douglas as Ulysses (Odysseus) on his long voyage home. Myth with Hollywood touches." },
+
+    { id: "the-odyssey-1997", title: "The Odyssey", searchTitle: "The Odyssey", format: "Series", released: "1997", network: "NBC",
+      start: -1180, end: -1170, depicted: "After the Trojan War", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Greece"], figures: [],
+      note: "Armand Assante as Odysseus in a fairly faithful TV version of Homer's poem." },
+
+    { id: "the-odyssey-2026", title: "The Odyssey", format: "Movie", released: "2026", network: "Cinema",
+      start: -1180, end: -1170, depicted: "After the Trojan War", tier: "fiction",
+      genres: ["Adventure", "Fantasy", "Drama"], regions: ["Greece"], figures: [],
+      note: "Christopher Nolan's epic of Odysseus' journey home, with Matt Damon. Homer's myth on a huge scale." },
 
     // ---- Tudor & Renaissance onward ----
     { id: "spanish-princess", title: "The Spanish Princess", format: "Series", released: "2019–2020", network: "Starz",

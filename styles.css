@@ -77,6 +77,7 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 .era[data-era=stone]{--era:light-dark(#8a4b1c,#f0a868)}
 .era[data-era=farms]{--era:light-dark(#3d6b1f,#9fd67a)}
 .era[data-era=egypt]{--era:light-dark(#9a6a00,#f2c14e)}
+.era[data-era=bronze]{--era:light-dark(#8c4a2f,#f0a07a)}
 .era[data-era=tudor]{--era:light-dark(#8c1d2c,#ff8f9c)}
 .era[data-era=stuart]{--era:light-dark(#7a5a00,#e6c35c)}
 .era[data-era=georgian]{--era:light-dark(#1f6a78,#7fd3e2)}

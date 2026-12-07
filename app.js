@@ -5,7 +5,7 @@
   const tierColor = (t) => `var(--${t})`;
   // Years: positive = AD, negative = BCE, very large negative = "years ago"
   const num = (n) => String(Number(n.toFixed(2)));
-  const fmtYear = (y) => y >= 0 ? `${y}` : y > -1e6 ? `${(-y).toLocaleString("en")} BCE`
+  const fmtYear = (y) => y >= 0 ? `${y}` : y > -10000 ? `${-y} BCE` : y > -1e6 ? `${(-y).toLocaleString("en")} BCE`
     : y > -1e9 ? `${num(-y / 1e6)} million years ago` : `${num(-y / 1e9)} billion years ago`;
   const yrCell = (y) => y > -10000 ? esc(fmtYear(y))
     : y > -1e6 ? `${num(-y / 1000)}k<small>BCE</small>`
@@ -45,11 +45,21 @@
   }
 
   // ---------- Filtering ----------
-  const eraOf = (year) => D.ERAS.find((e) => year >= e.from && year <= e.to) || [...D.ERAS].reverse().find((e) => e.from <= year) || D.ERAS[0];
+  // Eras can overlap in time (e.g. Egypt and the Bronze Age). An item goes in the era named
+  // by its optional `era` field, otherwise in the narrowest era that contains its year.
+  const eraById = Object.fromEntries(D.ERAS.map((e, i) => [e.id, Object.assign(e, { idx: i })]));
+  const eraOf = (year, tag) => {
+    if (tag && eraById[tag]) return eraById[tag];
+    const hits = D.ERAS.filter((e) => year >= e.from && year <= e.to);
+    if (hits.length) return hits.reduce((a, b) => (b.to - b.from < a.to - a.from ? b : a));
+    return [...D.ERAS].reverse().find((e) => e.from <= year) || D.ERAS[0];
+  };
+  const titleEra = (t) => eraOf(t.start, t.era);
+  const eventEra = (e) => eraOf(e.year, e.era);
   const overlaps = (a1, a2, b1, b2) => a1 <= b2 && a2 >= b1;
 
-  function inTime(start, end) {
-    if (state.era.size && !D.ERAS.some((e) => state.era.has(e.id) && overlaps(start, end, e.from, e.to))) return false;
+  function inTime(start, end, era) {
+    if (state.era.size && !state.era.has(era.id)) return false;
     if (state.from != null && end < state.from) return false;
     if (state.to != null && start > state.to) return false;
     return true;
@@ -62,7 +72,7 @@
     if (state.region.size && !t.regions.some((r) => state.region.has(r))) return false;
     if (state.figure && !t.figures.includes(state.figure)) return false;
     if (state.network && t.network !== state.network) return false;
-    if (!inTime(t.start, t.end)) return false;
+    if (!inTime(t.start, t.end, titleEra(t))) return false;
     if (state.q) {
       const hay = [t.title, t.network, t.note, ...t.genres, ...t.regions, ...t.figures, D.TIERS[t.tier].label].join(" ").toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -109,13 +119,17 @@
 
   function render() {
     const shown = D.TITLES.filter(matches);
-    const items = shown.map((t) => ({ kind: "t", year: t.start, t }));
+    const items = shown.map((t) => ({ kind: "t", year: t.start, t, era: titleEra(t) }));
     if (state.events && shown.length) {
+      const shownEras = new Set(items.map((it) => it.era.id));
       const lo = Math.min(...shown.map((t) => t.start)) - 5;
       const hi = Math.max(...shown.map((t) => t.end)) + 5;
-      D.EVENTS.filter((e) => e.year >= lo && e.year <= hi && inTime(e.year, e.year)).forEach((e) => items.push({ kind: "e", year: e.year, e }));
+      D.EVENTS.forEach((e) => {
+        const era = eventEra(e);
+        if (shownEras.has(era.id) && e.year >= lo && e.year <= hi && inTime(e.year, e.year, era)) items.push({ kind: "e", year: e.year, e, era });
+      });
     }
-    items.sort((a, b) => a.year - b.year || (a.kind === "e" ? -1 : 1));
+    items.sort((a, b) => a.era.idx - b.era.idx || a.year - b.year || (a.kind === "e" ? -1 : 1));
 
     $("count").textContent = `Showing ${shown.length} of ${D.TITLES.length} titles`;
     const active = state.tier.size + state.era.size + state.genre.size + state.format.size + state.region.size + !!state.figure + !!state.network + !!state.q + (state.from != null) + (state.to != null);
@@ -127,7 +141,7 @@
     }
     const groups = [];
     items.forEach((it) => {
-      const era = eraOf(it.year);
+      const era = it.era;
       if (!groups.length || groups[groups.length - 1].era !== era) groups.push({ era, items: [] });
       groups[groups.length - 1].items.push(it);
     });
