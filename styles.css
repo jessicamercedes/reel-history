@@ -88,6 +88,16 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 .era[data-era=medieval]{--era:light-dark(#5a3d8a,#c4a8ff)}
 .era[data-era=medasia]{--era:light-dark(#b03030,#ff9a9a)}
 .era[data-era=americas]{--era:light-dark(#1f7a4d,#7fe0ad)}
+.era[data-era=renaissance]{--era:light-dark(#9a5b13,#f5b867)}
+.era[data-era=explore]{--era:light-dark(#0f6e8c,#6fd0f0)}
+.era[data-era=westciv]{--era:light-dark(#8a5a2b,#e8b585)}
+.era[data-era=edwardian]{--era:light-dark(#5b6b2f,#c4d98a)}
+.era[data-era=ww1]{--era:light-dark(#5d5d3a,#d1d19a)}
+.era[data-era=twenties]{--era:light-dark(#9a7a12,#f0d36a)}
+.era[data-era=ww2]{--era:light-dark(#4b5a3a,#b7c9a0)}
+.era[data-era=postwar]{--era:light-dark(#c2410c,#ffa26b)}
+.era[data-era=late20]{--era:light-dark(#a21caf,#f0a0ff)}
+.era[data-era=today]{--era:light-dark(#0e7490,#67e8f9)}
 .era[data-era=tudor]{--era:light-dark(#8c1d2c,#ff8f9c)}
 .era[data-era=stuart]{--era:light-dark(#7a5a00,#e6c35c)}
 .era[data-era=georgian]{--era:light-dark(#1f6a78,#7fd3e2)}
