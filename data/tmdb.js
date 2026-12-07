@@ -745,47 +745,51 @@ window.TMDB_DATA = {
    }
   },
   "earth-2023": {
-   "tmdbId": 116156,
+   "tmdbId": 230803,
    "type": "tv",
    "poster": "posters/earth-2023.jpg",
-   "tmdbUrl": "https://www.themoviedb.org/tv/116156",
-   "imdbUrl": "https://www.imdb.com/title/tt9805674/",
+   "tmdbUrl": "https://www.themoviedb.org/tv/230803",
+   "imdbUrl": "https://www.imdb.com/title/tt28485477/",
    "watch": {
     "US": {
      "stream": [
-      "HBO Max Amazon Channel",
-      "Philo",
-      "Discovery+ Amazon Channel",
-      "YouTube TV",
-      "HBO Max",
-      "Discovery +",
-      "Planet Earth Amazon Channel"
+      "BBC Select Apple Tv channel"
      ],
      "rent": [],
      "buy": [
       "Amazon Video",
-      "Google Play Movies",
-      "Fandango At Home"
+      "Apple TV Store",
+      "Google Play Movies"
      ],
-     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=US"
+     "link": "https://www.themoviedb.org/tv/230803-earth/watch?locale=US"
+    },
+    "ES": {
+     "stream": [
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total "
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/230803-earth/watch?locale=ES"
     },
     "GB": {
      "stream": [
-      "Sky Go",
       "BBC iPlayer"
      ],
      "rent": [],
-     "buy": [],
-     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=GB"
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/230803-earth/watch?locale=GB"
     },
     "CA": {
-     "stream": [
-      "Discovery +",
-      "Discovery+ Amazon Channel"
-     ],
+     "stream": [],
      "rent": [],
-     "buy": [],
-     "link": "https://www.themoviedb.org/tv/116156-planet-earth-iii/watch?locale=CA"
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/230803-earth/watch?locale=CA"
     }
    }
   },
