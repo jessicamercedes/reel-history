@@ -9,6 +9,120 @@ window.TMDB_DATA = {
   "CA"
  ],
  "titles": {
+  "300": {
+   "tmdbId": 1271,
+   "type": "movie",
+   "poster": "posters/300.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1271",
+   "imdbUrl": "https://www.imdb.com/title/tt0416449/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Paramount Plus Essential",
+      "ViX Premium Amazon Channel"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand",
+      "Plex"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1271-300/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel",
+      "Universal+ Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1271-300/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Movistar Plus+",
+      "Movistar Plus+ Ficción Total ",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1271-300/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Now TV Cinema",
+      "HBO Max"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/1271-300/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Crave",
+      "Starz Amazon Channel",
+      "Amazon Prime Video with Ads",
+      "Crave Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video",
+      "Plex"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1271-300/watch?locale=CA"
+    }
+   }
+  },
   "cosmos-1980": {
    "tmdbId": 1430,
    "type": "tv",
@@ -5208,6 +5322,503 @@ window.TMDB_DATA = {
       "Amazon Video"
      ],
      "link": "https://www.themoviedb.org/movie/1368337-the-odyssey/watch?locale=CA"
+    }
+   }
+  },
+  "the-spartans": {
+   "tmdbId": 1362,
+   "type": "tv",
+   "poster": "posters/the-spartans.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/1362",
+   "imdbUrl": "https://www.imdb.com/title/tt0416424/",
+   "watch": {}
+  },
+  "athens-dawn-of-democracy": {
+   "tmdbId": 43759,
+   "type": "tv",
+   "poster": "posters/athens-dawn-of-democracy.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/43759",
+   "imdbUrl": null,
+   "watch": {
+    "GB": {
+     "stream": [
+      "Channel 4"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/43759-athens-the-truth-about-democracy/watch?locale=GB"
+    }
+   }
+  },
+  "greeks-crucible-of-civilization": {
+   "tmdbId": 70027,
+   "type": "tv",
+   "poster": "posters/greeks-crucible-of-civilization.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/70027",
+   "imdbUrl": "https://www.imdb.com/title/tt0239018/",
+   "watch": {}
+  },
+  "greatest-show-on-earth": {
+   "tmdbId": 57969,
+   "type": "tv",
+   "poster": "posters/greatest-show-on-earth.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/57969",
+   "imdbUrl": null,
+   "watch": {}
+  },
+  "300-spartans-1962": {
+   "tmdbId": 19972,
+   "type": "movie",
+   "poster": "posters/300-spartans-1962.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/19972",
+   "imdbUrl": "https://www.imdb.com/title/tt0055719/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Wonder Project Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/19972-the-300-spartans/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/19972-the-300-spartans/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/19972-the-300-spartans/watch?locale=CA"
+    }
+   }
+  },
+  "300-rise-of-an-empire": {
+   "tmdbId": 53182,
+   "type": "movie",
+   "poster": "posters/300-rise-of-an-empire.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/53182",
+   "imdbUrl": "https://www.imdb.com/title/tt1253863/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Paramount Plus Essential",
+      "VIX "
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home",
+      "Spectrum On Demand"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/53182-300-rise-of-an-empire/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Claro video"
+     ],
+     "link": "https://www.themoviedb.org/movie/53182-300-rise-of-an-empire/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/53182-300-rise-of-an-empire/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "HBO Max Amazon Channel",
+      "Now TV Cinema",
+      "HBO Max"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/53182-300-rise-of-an-empire/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Crave",
+      "Starz Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/53182-300-rise-of-an-empire/watch?locale=CA"
+    }
+   }
+  },
+  "alexander-1956": {
+   "tmdbId": 42668,
+   "type": "movie",
+   "poster": "posters/alexander-1956.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/42668",
+   "imdbUrl": "https://www.imdb.com/title/tt0048937/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Amazon Prime Video",
+      "ScreenPix Apple TV channel",
+      "Amazon Prime Video with Ads",
+      "ScreenPix Amazon Channel ",
+      "Fandango at Home Free",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/42668-alexander-the-great/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42668-alexander-the-great/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Filmin",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/movie/42668-alexander-the-great/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/42668-alexander-the-great/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads",
+      "Tubi TV"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/42668-alexander-the-great/watch?locale=CA"
+    }
+   }
+  },
+  "alexander-2004": {
+   "tmdbId": 1966,
+   "type": "movie",
+   "poster": "posters/alexander-2004.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/1966",
+   "imdbUrl": "https://www.imdb.com/title/tt0346491/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/1966-alexander/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1966-alexander/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Amazon Prime Video",
+      "Amazon Prime Video with Ads"
+     ],
+     "rent": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Rakuten TV",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1966-alexander/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store",
+      "YouTube"
+     ],
+     "link": "https://www.themoviedb.org/movie/1966-alexander/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "CosmoGo",
+      "YouTube",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/1966-alexander/watch?locale=CA"
+    }
+   }
+  },
+  "alexander-making-of-a-god": {
+   "tmdbId": 242392,
+   "type": "tv",
+   "poster": "posters/alexander-making-of-a-god.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/242392",
+   "imdbUrl": "https://www.imdb.com/title/tt27494999/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/242392-alexander-the-making-of-a-god/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/242392-alexander-the-making-of-a-god/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/242392-alexander-the-making-of-a-god/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/242392-alexander-the-making-of-a-god/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/242392-alexander-the-making-of-a-god/watch?locale=CA"
+    }
+   }
+  },
+  "footsteps-of-alexander": {
+   "tmdbId": 22867,
+   "type": "tv",
+   "poster": "posters/footsteps-of-alexander.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/22867",
+   "imdbUrl": "https://www.imdb.com/title/tt0272979/",
+   "watch": {}
+  },
+  "colossus-of-rhodes": {
+   "tmdbId": 43020,
+   "type": "movie",
+   "poster": "posters/colossus-of-rhodes.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/movie/43020",
+   "imdbUrl": "https://www.imdb.com/title/tt0054756/",
+   "watch": {
+    "US": {
+     "stream": [],
+     "rent": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "YouTube"
+     ],
+     "buy": [
+      "Amazon Video",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/movie/43020-il-colosso-di-rodi/watch?locale=US"
+    },
+    "MX": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/43020-il-colosso-di-rodi/watch?locale=MX"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/43020-il-colosso-di-rodi/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [
+      "Amazon Video"
+     ],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/43020-il-colosso-di-rodi/watch?locale=CA"
     }
    }
   },
