@@ -51,7 +51,9 @@ async function findId(t) {
   if (!r.results.length) return null;
   // Prefer an exact title match (e.g. "Earth" over "Planet Earth III"), else the top result.
   const norm = (x) => String(x || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-  const exact = r.results.find((x) => norm(x.title || x.name) === norm(q) || norm(x.original_title || x.original_name) === norm(q));
+  const isExact = (x) => norm(x.title || x.name) === norm(q) || norm(x.original_title || x.original_name) === norm(q);
+  const yearOf = (x) => parseInt((x.release_date || x.first_air_date || "").slice(0, 4), 10);
+  const exact = r.results.find((x) => isExact(x) && yearOf(x) === year) || r.results.find(isExact);
   return { type, id: (exact || r.results[0]).id };
 }
 
