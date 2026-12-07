@@ -4510,23 +4510,29 @@ window.TMDB_DATA = {
    }
   },
   "hercules-2014": {
-   "tmdbId": 11970,
+   "tmdbId": 184315,
    "type": "movie",
    "poster": "posters/hercules-2014.jpg",
-   "tmdbUrl": "https://www.themoviedb.org/movie/11970",
-   "imdbUrl": "https://www.imdb.com/title/tt0119282/",
+   "tmdbUrl": "https://www.themoviedb.org/movie/184315",
+   "imdbUrl": "https://www.imdb.com/title/tt1267297/",
    "watch": {
     "US": {
      "stream": [
-      "Disney Plus",
-      "fuboTV"
+      "fuboTV",
+      "MGM+ Amazon Channel",
+      "Philo",
+      "MGM Plus Roku Premium Channel",
+      "MGM Plus",
+      "Kanopy",
+      "Hoopla"
      ],
      "rent": [
       "Amazon Video",
       "Apple TV Store",
       "Google Play Movies",
       "YouTube",
-      "Fandango At Home"
+      "Fandango At Home",
+      "Plex"
      ],
      "buy": [
       "Amazon Video",
@@ -4535,38 +4541,48 @@ window.TMDB_DATA = {
       "YouTube",
       "Fandango At Home"
      ],
-     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=US"
+     "link": "https://www.themoviedb.org/movie/184315-hercules/watch?locale=US"
     },
     "MX": {
      "stream": [
-      "Disney Plus"
-     ],
-     "rent": [],
-     "buy": [],
-     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=MX"
-    },
-    "ES": {
-     "stream": [
-      "Disney Plus",
-      "fuboTV"
+      "MGM+ Apple TV Channel",
+      "MGM Plus Amazon Channel",
+      "Universal+ Amazon Channel"
      ],
      "rent": [
-      "Rakuten TV",
+      "Apple TV Store",
       "Amazon Video"
      ],
      "buy": [
-      "Rakuten TV",
+      "Apple TV Store",
       "Amazon Video"
      ],
-     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=ES"
+     "link": "https://www.themoviedb.org/movie/184315-hercules/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "fuboTV",
+      "MGM Plus Amazon Channel"
+     ],
+     "rent": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/movie/184315-hercules/watch?locale=ES"
     },
     "GB": {
      "stream": [
-      "Disney Plus",
-      "YouTube Free"
+      "MGM Plus Amazon Channel"
      ],
      "rent": [
-      "Rakuten TV"
+      "Apple TV Store",
+      "Rakuten TV",
+      "Amazon Video",
+      "Sky Store"
      ],
      "buy": [
       "Apple TV Store",
@@ -4575,16 +4591,20 @@ window.TMDB_DATA = {
       "Sky Store",
       "YouTube"
      ],
-     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=GB"
+     "link": "https://www.themoviedb.org/movie/184315-hercules/watch?locale=GB"
     },
     "CA": {
      "stream": [
-      "Disney Plus"
+      "Netflix",
+      "Crave",
+      "MGM Amazon Channel",
+      "Netflix Standard with Ads",
+      "Crave Amazon Channel",
+      "Hoopla"
      ],
      "rent": [
       "Apple TV Store",
       "CosmoGo",
-      "YouTube",
       "Amazon Video"
      ],
      "buy": [
@@ -4593,7 +4613,7 @@ window.TMDB_DATA = {
       "YouTube",
       "Amazon Video"
      ],
-     "link": "https://www.themoviedb.org/movie/11970-hercules/watch?locale=CA"
+     "link": "https://www.themoviedb.org/movie/184315-hercules/watch?locale=CA"
     }
    }
   },
