@@ -5,10 +5,10 @@
   const tierColor = (t) => `var(--${t})`;
   // Years: positive = AD, negative = BCE, very large negative = "years ago"
   const num = (n) => String(Number(n.toFixed(2)));
-  const fmtYear = (y) => y >= 0 ? `${y}` : y > -10000 ? `${-y} BCE`
-    : y > -1e6 ? `${(-y).toLocaleString("en")} years ago`
+  const fmtYear = (y) => y >= 0 ? `${y}` : y > -1e6 ? `${(-y).toLocaleString("en")} BCE`
     : y > -1e9 ? `${num(-y / 1e6)} million years ago` : `${num(-y / 1e9)} billion years ago`;
   const yrCell = (y) => y > -10000 ? esc(fmtYear(y))
+    : y > -1e6 ? `${num(-y / 1000)}k<small>BCE</small>`
     : y > -1e9 ? `${num(-y / 1e6)}<small>million yrs ago</small>` : `${num(-y / 1e9)}<small>billion yrs ago</small>`;
   const uniq = (arr) => [...new Set(arr)];
   const T = window.TMDB_DATA && window.TMDB_DATA.titles ? window.TMDB_DATA : null;
@@ -45,7 +45,7 @@
   }
 
   // ---------- Filtering ----------
-  const eraOf = (year) => D.ERAS.find((e) => year >= e.from && year <= e.to) || (year < D.ERAS[0].from ? D.ERAS[0] : D.ERAS[D.ERAS.length - 1]);
+  const eraOf = (year) => D.ERAS.find((e) => year >= e.from && year <= e.to) || [...D.ERAS].reverse().find((e) => e.from <= year) || D.ERAS[0];
   const overlaps = (a1, a2, b1, b2) => a1 <= b2 && a2 >= b1;
 
   function inTime(start, end) {
@@ -100,7 +100,7 @@
       <div>
         <h3>${esc(t.title)}</h3>
         <p class="meta">${esc(t.format)} · ${esc(t.released)} · ${esc(t.network === "Cinema" ? "Cinema release" : t.network)}</p>
-        <div class="tags"><span class="tag tier">${esc(tier.label)}</span><span class="tag">${t.start < -10000 ? "Covers" : "Set in"} ${esc(years)}</span>${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(t.regions.join(", "))}</span></div>
+        <div class="tags"><span class="tag tier">${esc(tier.label)}</span><span class="tag">${t.genres.includes("Documentary") ? "Covers" : "Set in"} ${esc(years)}</span>${t.genres.map((g) => `<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(t.regions.join(", "))}</span></div>
         <p class="note">${esc(t.note)}</p>
         ${people}${links}${ext}
       </div>

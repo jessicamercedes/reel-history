@@ -74,6 +74,7 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 /* Timeline */
 .era{margin-bottom:12px}
 .era[data-era=cosmos]{--era:light-dark(#3b2a8c,#b8a8ff)}
+.era[data-era=stone]{--era:light-dark(#8a4b1c,#f0a868)}
 .era[data-era=tudor]{--era:light-dark(#8c1d2c,#ff8f9c)}
 .era[data-era=stuart]{--era:light-dark(#7a5a00,#e6c35c)}
 .era[data-era=georgian]{--era:light-dark(#1f6a78,#7fd3e2)}

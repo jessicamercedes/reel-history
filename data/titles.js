@@ -28,6 +28,7 @@ window.TIMELINE_DATA = {
 
   ERAS: [
     { id: "cosmos",    label: "Birth of the universe and Earth", from: -13.8e9, to: -539e6 },
+    { id: "stone",     label: "Early humans and the cave age", from: -4e6, to: -9700 },
     { id: "tudor",     label: "Tudor & Renaissance", from: 1500, to: 1602 },
     { id: "stuart",    label: "Baroque & Stuart age", from: 1603, to: 1713 },
     { id: "georgian",  label: "Georgian & Revolutions", from: 1714, to: 1810 },
@@ -35,7 +36,7 @@ window.TIMELINE_DATA = {
     { id: "victorian", label: "Victorian age", from: 1837, to: 1901 }
   ],
 
-  GENRES: ["Drama", "Romance", "Comedy", "Musical", "Biography", "Political", "War", "Adventure", "Fantasy", "Documentary", "Science"],
+  GENRES: ["Drama", "Romance", "Comedy", "Musical", "Biography", "Political", "War", "Adventure", "Fantasy", "Documentary", "Science", "Animation"],
 
   EVENTS: [
     { year: -13.8e9, text: "The Big Bang: space, time and matter begin" },
@@ -49,6 +50,18 @@ window.TIMELINE_DATA = {
     { year: -1.8e9, text: "The first complex cells appear" },
     { year: -720e6, text: "'Snowball Earth': ice covers almost the whole planet" },
     { year: -539e6, text: "The Cambrian explosion: animal life takes off" },
+    { year: -3.3e6, text: "The oldest known stone tools are made, in Kenya" },
+    { year: -3.2e6, text: "\"Lucy\" lives in Ethiopia: an early human ancestor who walked upright" },
+    { year: -1.9e6, text: "Homo erectus appears and soon spreads out of Africa" },
+    { year: -1e6, text: "Around this time, early humans are using fire" },
+    { year: -300000, text: "The oldest known Homo sapiens fossils, from Morocco" },
+    { year: -70000, text: "Around this time, modern humans begin spreading out of Africa" },
+    { year: -38000, text: "Around this time, the last Neanderthals disappear" },
+    { year: -30000, text: "Paintings in France's Chauvet Cave, among the oldest known" },
+    { year: -18000, text: "The coldest point of the last Ice Age" },
+    { year: -15000, text: "The Lascaux cave paintings in France" },
+    { year: -14000, text: "By around this time, people have reached the Americas" },
+    { year: -9700, text: "The last Ice Age ends; farming will soon begin" },
     { year: 1509, text: "Henry VIII becomes King of England" },
     { year: 1517, text: "Martin Luther posts his 95 Theses; the Reformation begins" },
     { year: 1534, text: "Act of Supremacy: Henry VIII breaks with Rome" },
@@ -87,57 +100,57 @@ window.TIMELINE_DATA = {
     // ---- Birth of the universe and Earth ----
     { id: "cosmos-1980", title: "Cosmos: A Personal Voyage", searchTitle: "Cosmos", format: "Series", released: "1980", network: "PBS",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "Carl Sagan's classic tour of the cosmos, from the Big Bang to the origin of life. A few details have been updated by newer science." },
 
     { id: "cosmos-2014", title: "Cosmos: A Spacetime Odyssey", searchTitle: "Cosmos", format: "Series", released: "2014", network: "Fox / National Geographic",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "Neil deGrasse Tyson picks up Sagan's series, opening with the whole history of the universe squeezed into one calendar year." },
 
     { id: "cosmos-2020", title: "Cosmos: Possible Worlds", format: "Series", released: "2020", network: "National Geographic",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to the far future", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "The third Cosmos season, mixing cosmic history with the origins of life and where we might go next." },
 
     { id: "into-the-universe", title: "Into the Universe with Stephen Hawking", format: "Series", released: "2010", network: "Discovery Channel",
       start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Stephen Hawking explains how the universe began and evolved. Its scenes of alien life are imagined, as the show says." },
 
     { id: "the-universe", title: "The Universe", format: "Series", released: "2007–2015", network: "History",
       start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Long-running series on stars, planets and the Big Bang, with interviews with working astronomers." },
 
     { id: "how-the-universe-works", title: "How the Universe Works", format: "Series", released: "2010–", network: "Science Channel",
       start: -13.8e9, end: -4.54e9, depicted: "Big Bang onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Episode-by-episode guide to how galaxies, stars, black holes and planets form." },
 
     { id: "wonders-of-the-universe", title: "Wonders of the Universe", format: "Series", released: "2011", network: "BBC Two",
       start: -13.8e9, end: -4.6e9, depicted: "Big Bang onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Brian Cox uses places on Earth to explain time, light and how the elements were made inside stars." },
 
     { id: "journey-of-the-universe", title: "Journey of the Universe", format: "Movie", released: "2011", network: "PBS",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "Brian Swimme tells the 14-billion-year story of the universe, Earth and life as one connected story, with a reflective tone." },
 
     { id: "universe-2021", title: "Universe", format: "Series", released: "2021", network: "BBC Two",
       start: -13.8e9, end: -4.6e9, depicted: "Big Bang to the end of time", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Brian Cox follows the life story of stars, galaxies and black holes, from the first moments to the far future." },
 
     { id: "our-universe", title: "Our Universe", format: "Series", released: "2022", network: "Netflix",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "Morgan Freeman narrates how cosmic events, like the Big Bang and the Moon's birth, shaped animals on Earth today." },
 
     { id: "voyage-of-time", title: "Voyage of Time: Life's Journey", format: "Movie", released: "2016", network: "Cinema",
       start: -13.8e9, end: -539e6, depicted: "Big Bang to the far future", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space", "Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space", "Earth"], figures: [],
       note: "Terrence Malick's poetic film of the universe's birth and the rise of life, narrated by Cate Blanchett. More art than lesson." },
 
     { id: "tree-of-life", title: "The Tree of Life", format: "Movie", released: "2011", network: "Cinema",
@@ -152,33 +165,144 @@ window.TIMELINE_DATA = {
 
     { id: "the-planets", title: "The Planets", format: "Series", released: "2019", network: "BBC Two",
       start: -4.6e9, end: -4.54e9, depicted: "Solar system's birth onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Space"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Space"], figures: [],
       note: "Brian Cox tells the life story of each planet, starting with how the solar system formed 4.6 billion years ago." },
 
     { id: "earth-power-of-the-planet", title: "Earth: The Power of the Planet", format: "Series", released: "2007", network: "BBC Two",
       start: -4.54e9, end: -539e6, depicted: "Earth's birth to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Earth"], figures: [],
       note: "Geologist Iain Stewart shows how volcanoes, ice, oceans and air made Earth able to support life." },
 
     { id: "how-the-earth-was-made", title: "How the Earth Was Made", format: "Series", released: "2009–2010", network: "History",
       start: -4.54e9, end: -539e6, depicted: "Earth's birth onward", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Earth"], figures: [],
       note: "Each episode uses one famous place, like Hawaii or the Grand Canyon, to explain part of Earth's 4.5-billion-year story." },
 
     { id: "earth-2023", title: "Earth", format: "Series", released: "2023", network: "BBC One",
       start: -4.54e9, end: -539e6, depicted: "Earth's birth to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Earth"], figures: [],
       note: "Chris Packham tells Earth's whole 4.5-billion-year history in five episodes, including the Snowball Earth era." },
 
     { id: "life-on-our-planet", title: "Life on Our Planet", format: "Series", released: "2023", network: "Netflix",
       start: -3.7e9, end: -539e6, depicted: "First life to today", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Earth"], figures: [],
       note: "Morgan Freeman narrates life's 4-billion-year story with computer-made ancient creatures based on fossil evidence." },
 
     { id: "first-life", title: "First Life", format: "Series", released: "2010", network: "BBC Two",
       start: -3.7e9, end: -539e6, depicted: "First life to the Cambrian", tier: "accurate",
-      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      genres: ["Documentary", "Science", "Animation"], regions: ["Earth"], figures: [],
       note: "David Attenborough looks for the very first animals, in fossils from before and during the Cambrian explosion." },
+
+    // ---- Early humans and the cave age ----
+    { id: "2001-dawn-of-man", title: "2001: A Space Odyssey", format: "Movie", released: "1968", network: "Cinema",
+      start: -4e6, end: -4e6, depicted: "\"The Dawn of Man\" prologue, millions of years ago", tier: "fiction",
+      genres: ["Drama", "Adventure"], regions: ["Africa"], figures: [],
+      note: "Only the famous opening fits here: ape-like human ancestors learn to use a bone as a tool. The rest is set in space." },
+
+    { id: "walking-with-cavemen", title: "Walking with Cavemen", format: "Series", released: "2003", network: "BBC One",
+      start: -3.2e6, end: -30000, depicted: "Lucy to modern humans", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa", "Europe"], figures: [],
+      note: "Actors in prosthetics play early human species, from Lucy onward. Based on the science of its time, with some guesswork about behaviour." },
+
+    { id: "becoming-human", title: "Becoming Human", format: "Series", released: "2009", network: "PBS",
+      start: -3.2e6, end: -30000, depicted: "Lucy to modern humans", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa", "Europe"], figures: [],
+      note: "A NOVA series following the fossil hunters who pieced together the human family tree." },
+
+    { id: "origins-of-us", title: "Origins of Us", format: "Series", released: "2011", network: "BBC Two",
+      start: -3.2e6, end: -30000, depicted: "Millions of years of evolution", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa"], figures: [],
+      note: "Alice Roberts uses the human body itself, bones, guts and brain, to tell the story of how we evolved." },
+
+    { id: "one-million-years-bc", title: "One Million Years B.C.", format: "Movie", released: "1966", network: "Cinema",
+      start: -1e6, end: -1e6, depicted: "\"One million years B.C.\"", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Earth"], figures: [],
+      note: "Raquel Welch's fur bikini and cavemen fighting dinosaurs. Dinosaurs died out about 65 million years before the first humans." },
+
+    { id: "caveman-1981", title: "Caveman", format: "Movie", released: "1981", network: "Cinema",
+      start: -1e6, end: -1e6, depicted: "\"One zillion B.C.\"", tier: "fiction",
+      genres: ["Comedy"], regions: ["Earth"], figures: [],
+      note: "Ringo Starr comedy with a made-up caveman language and clay-animation dinosaurs. Pure slapstick." },
+
+    { id: "the-croods", title: "The Croods", format: "Movie", released: "2013", network: "Cinema",
+      start: -300000, end: -300000, depicted: "A made-up prehistoric world", tier: "fiction",
+      genres: ["Animation", "Comedy", "Adventure"], regions: ["Earth"], figures: [],
+      note: "A cave family on a road trip through an invented world. Fun, with no attempt at real prehistory." },
+
+    { id: "croods-new-age", title: "The Croods: A New Age", format: "Movie", released: "2020", network: "Cinema",
+      start: -300000, end: -300000, depicted: "A made-up prehistoric world", tier: "fiction",
+      genres: ["Animation", "Comedy", "Adventure"], regions: ["Earth"], figures: [],
+      note: "The Croods meet a more \"advanced\" family. Still a cartoon world, not real history." },
+
+    { id: "primal", title: "Primal", format: "Series", released: "2019–", network: "Adult Swim",
+      start: -300000, end: -300000, depicted: "A made-up prehistoric world", tier: "fiction",
+      genres: ["Animation", "Adventure", "Fantasy"], regions: ["Earth"], figures: [],
+      note: "Wordless, violent animated series about a caveman and a dinosaur. Gorgeous, but it mixes eras freely. For adults." },
+
+    { id: "cave-of-bones", title: "Unknown: Cave of Bones", format: "Movie", released: "2023", network: "Netflix",
+      start: -250000, end: -250000, depicted: "About 250,000 years ago", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa"], figures: [],
+      note: "Scientists in a South African cave study Homo naledi. Its claims that naledi buried its dead are still debated by other experts." },
+
+    { id: "quest-for-fire", title: "Quest for Fire", format: "Movie", released: "1981", network: "Cinema",
+      start: -80000, end: -80000, depicted: "About 80,000 years ago", tier: "mixed",
+      genres: ["Adventure", "Drama"], regions: ["Europe"], figures: [],
+      note: "A tribe that can keep fire but not make it sends three men to find more. Made with expert advice on language and gesture, though it squeezes very different human groups together." },
+
+    { id: "secrets-of-the-neanderthals", title: "Secrets of the Neanderthals", format: "Movie", released: "2024", network: "Netflix",
+      start: -75000, end: -40000, depicted: "Neanderthal times", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Asia", "Europe"], figures: [],
+      note: "Follows a dig at Shanidar Cave in Iraqi Kurdistan, showing Neanderthals as caring people, not brutes." },
+
+    { id: "incredible-human-journey", title: "The Incredible Human Journey", format: "Series", released: "2009", network: "BBC Two",
+      start: -200000, end: -14000, depicted: "Out of Africa to the Americas", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa", "Europe", "Asia", "America"], figures: [],
+      note: "Alice Roberts follows how modern humans spread from Africa to every continent." },
+
+    { id: "first-peoples", title: "First Peoples", format: "Series", released: "2015", network: "PBS",
+      start: -200000, end: -14000, depicted: "Out of Africa to the Americas", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Africa", "Europe", "Asia", "America"], figures: [],
+      note: "One episode per continent, telling how the first modern humans arrived and met other human species." },
+
+    { id: "cave-of-forgotten-dreams", title: "Cave of Forgotten Dreams", format: "Movie", released: "2010", network: "Cinema",
+      start: -30000, end: -30000, depicted: "Chauvet Cave paintings, about 32,000 years ago", tier: "accurate",
+      genres: ["Documentary"], regions: ["Europe"], figures: [],
+      note: "Werner Herzog gets rare access to France's Chauvet Cave and its Ice Age paintings of horses, lions and rhinos." },
+
+    { id: "clan-of-the-cave-bear", title: "The Clan of the Cave Bear", format: "Movie", released: "1986", network: "Cinema",
+      start: -26000, end: -26000, depicted: "Ice Age Europe", tier: "mixed",
+      genres: ["Drama", "Adventure"], regions: ["Europe"], figures: [],
+      note: "A modern human girl raised by Neanderthals. Based on Jean Auel's novel; we now know Neanderthals were more capable than shown." },
+
+    { id: "alpha", title: "Alpha", format: "Movie", released: "2018", network: "Cinema",
+      start: -18000, end: -18000, depicted: "About 20,000 years ago", tier: "mixed",
+      genres: ["Adventure", "Drama"], regions: ["Europe"], figures: [],
+      note: "A young hunter befriends a wolf, a fictional take on how dogs were tamed. The Ice Age setting is well done; the story is invented." },
+
+    { id: "ice-age", title: "Ice Age", format: "Movie", released: "2002", network: "Cinema",
+      start: -18000, end: -18000, depicted: "The last Ice Age", tier: "fiction",
+      genres: ["Animation", "Comedy"], regions: ["America"], figures: [],
+      note: "A mammoth, a sloth and a sabre-tooth cat return a human baby to its tribe. Real Ice Age animals, cartoon everything else." },
+
+    { id: "prehistoric-planet-ice-age", title: "Prehistoric Planet: Ice Age", format: "Series", released: "2023", network: "Apple TV+",
+      start: -18000, end: -18000, depicted: "The last Ice Age", tier: "accurate",
+      genres: ["Documentary", "Science"], regions: ["Earth"], figures: [],
+      note: "Mammoths, cave lions and early humans brought to life with effects, based on fossil evidence." },
+
+    { id: "ancient-apocalypse", title: "Ancient Apocalypse", format: "Series", released: "2022", network: "Netflix",
+      start: -10800, end: -9700, depicted: "End of the Ice Age", tier: "fiction",
+      genres: ["Documentary"], regions: ["Earth"], figures: [],
+      note: "Graham Hancock argues for a lost Ice Age civilization. Archaeologists widely reject its claims, so treat it as entertainment." },
+
+    { id: "10000-bc", title: "10,000 BC", format: "Movie", released: "2008", network: "Cinema",
+      start: -10000, end: -10000, depicted: "\"10,000 BC\"", tier: "fiction",
+      genres: ["Adventure", "Fantasy"], regions: ["Africa"], figures: [],
+      note: "Mammoth hunters reach a pyramid-building empire. The pyramids came about 7,000 years later." },
+
+    { id: "early-man", title: "Early Man", format: "Movie", released: "2018", network: "Cinema",
+      start: -10000, end: -10000, depicted: "End of the Stone Age", tier: "fiction",
+      genres: ["Animation", "Comedy"], regions: ["England"], figures: [],
+      note: "Aardman's Stone Age tribe takes on the Bronze Age at football. A joke, not a history lesson." },
 
     // ---- Tudor & Renaissance onward ----
     { id: "spanish-princess", title: "The Spanish Princess", format: "Series", released: "2019–2020", network: "Starz",
