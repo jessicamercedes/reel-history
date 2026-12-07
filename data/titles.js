@@ -35,7 +35,7 @@ window.TIMELINE_DATA = {
     { id: "egypt",     label: "Ancient Egypt", from: -3100, to: -30 },
     { id: "bronze",    label: "Bronze Age and Troy", from: -1600, to: -1100 },
     { id: "greece",    label: "Ancient Greece", from: -800, to: -146 },
-    { id: "asia",      label: "Ancient China and India", from: -2600, to: 220 },
+    { id: "asia",      label: "Ancient China and India", from: -2600, to: 589 },
     { id: "tudor",     label: "Tudor & Renaissance", from: 1500, to: 1602 },
     { id: "stuart",    label: "Baroque & Stuart age", from: 1603, to: 1713 },
     { id: "georgian",  label: "Georgian & Revolutions", from: 1714, to: 1810 },
@@ -127,6 +127,8 @@ window.TIMELINE_DATA = {
     { year: -130, era: "asia", text: "Around this time, the Silk Road trade routes open" },
     { year: 208, era: "asia", text: "Battle of Red Cliffs in China" },
     { year: 220, era: "asia", text: "The Han dynasty ends; China splits into Three Kingdoms" },
+    { year: 386, era: "asia", text: "The Northern Wei dynasty rises in northern China, the setting of the Mulan legend" },
+    { year: 589, era: "asia", text: "The Sui dynasty reunites China" },
     { year: -525, era: "egypt", text: "Persia conquers Egypt" },
     { year: -332, era: "egypt", text: "Alexander the Great takes Egypt and founds Alexandria" },
     { year: -51, era: "egypt", text: "Cleopatra VII becomes queen of Egypt" },
@@ -764,6 +766,21 @@ window.TIMELINE_DATA = {
       start: 208, end: 208, depicted: "208 CE", tier: "mixed",
       genres: ["War", "Drama"], regions: ["China"], figures: ["Cao Cao", "Liu Bei", "Sun Quan", "Zhou Yu", "Zhuge Liang"],
       note: "John Woo's epic of the Battle of Red Cliffs. The battle and leaders are real; many details come from the later novel Romance of the Three Kingdoms." },
+
+    { id: "mulan-1998", era: "asia", title: "Mulan", format: "Movie", released: "1998", network: "Cinema",
+      start: 450, end: 450, depicted: "Northern Wei era, 400s CE", tier: "fiction",
+      genres: ["Animation", "Musical", "Adventure"], regions: ["China"], figures: [],
+      note: "Disney's take on the Ballad of Mulan, a folk poem about a woman who fights in her father's place. Mulan is a legend, not a recorded person, and the film adds a dragon sidekick and Huns." },
+
+    { id: "mulan-rise-of-a-warrior", era: "asia", title: "Mulan: Rise of a Warrior", format: "Movie", released: "2009", network: "Cinema",
+      start: 450, end: 450, depicted: "Northern Wei era, 400s CE", tier: "fiction",
+      genres: ["War", "Drama"], regions: ["China"], figures: [],
+      note: "Chinese live-action version starring Zhao Wei, told as a gritty war drama. Closer to the spirit of the old poem, but still a legend." },
+
+    { id: "mulan-2020", era: "asia", title: "Mulan", format: "Movie", released: "2020", network: "Cinema",
+      start: 450, end: 450, depicted: "Northern Wei era, 400s CE", tier: "fiction",
+      genres: ["Adventure", "Drama", "War"], regions: ["China"], figures: [],
+      note: "Disney's live-action remake, without songs or the dragon. Adds magic powers and a witch; the legend is retold freely." },
 
     // ---- Tudor & Renaissance onward ----
     { id: "spanish-princess", title: "The Spanish Princess", format: "Series", released: "2019–2020", network: "Starz",
