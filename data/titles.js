@@ -608,7 +608,7 @@ window.TIMELINE_DATA = {
       genres: ["Documentary"], regions: ["Greece"], figures: ["Leonidas I"],
       note: "Bettany Hughes tells the real story of Sparta, from its harsh training of boys to its defeat." },
 
-    { id: "athens-dawn-of-democracy", title: "Athens: The Dawn of Democracy", format: "Series", released: "2007", network: "Channel 4",
+    { id: "athens-dawn-of-democracy", title: "Athens: The Truth About Democracy", format: "Series", released: "2007", network: "Channel 4",
       start: -508, end: -399, depicted: "Athens' golden age", tier: "accurate",
       genres: ["Documentary"], regions: ["Greece"], figures: ["Pericles", "Socrates"],
       note: "Bettany Hughes on how Athens invented democracy, and who was left out of it." },
