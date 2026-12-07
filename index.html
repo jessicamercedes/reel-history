@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel History</title>
+<meta name="description" content="Period movies and TV shows placed on a timeline of real world history, rated by historical accuracy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top band">
+  <div class="wrap">
+    <p class="brand">Reel History</p>
+    <h1>Period dramas, placed in real history</h1>
+    <p class="lede">Scroll from 1500 to 1900 and see where your favourite shows and movies sit against the events that actually happened, and how true to history each one is.</p>
+    <aside class="spot" aria-label="Featured connection">
+      <div>
+        <h2>Same king, two stories</h2>
+        <p>The lovesick young George III in <em>Queen Charlotte</em> is the same king Hamilton sings "You'll Be Back" at. He reigned from 1760 to 1820, through the American Revolution and into the Regency of <em>Bridgerton</em>.</p>
+      </div>
+      <button type="button" class="btn" data-figure="George III">Show every George III title</button>
+    </aside>
+    <ul class="legend" id="legend"></ul>
+  </div>
+</header>
+
+<div class="layout wrap">
+  <button type="button" class="filter-toggle btn ghost" id="filterToggle" aria-expanded="false" aria-controls="filters">Filters <span id="activeCount"></span></button>
+
+  <aside class="filters" id="filters" aria-label="Filters">
+    <div class="f-head">
+      <p class="count" id="count" aria-live="polite"></p>
+      <button type="button" class="link" id="reset">Clear all</button>
+    </div>
+
+    <label class="f-label" for="q">Search</label>
+    <input id="q" type="search" placeholder="Title, person, place…" autocomplete="off">
+
+    <fieldset><legend>Accuracy</legend><div class="chips" id="fTier"></div></fieldset>
+    <fieldset><legend>Time period</legend><div class="chips" id="fEra"></div>
+      <div class="range">
+        <label>From <input id="yFrom" type="number" inputmode="numeric" min="1400" max="2000" placeholder="1500"></label>
+        <label>To <input id="yTo" type="number" inputmode="numeric" min="1400" max="2000" placeholder="1901"></label>
+      </div>
+    </fieldset>
+    <fieldset><legend>Genre</legend><div class="chips" id="fGenre"></div></fieldset>
+    <fieldset><legend>Format</legend><div class="chips" id="fFormat"></div></fieldset>
+    <fieldset><legend>Region</legend><div class="chips" id="fRegion"></div></fieldset>
+
+    <label class="f-label" for="fFigure">Real historical figure</label>
+    <select id="fFigure"><option value="">Anyone</option></select>
+
+    <label class="f-label" for="fNetwork">Originally on</label>
+    <select id="fNetwork"><option value="">Any network or cinema</option></select>
+
+    <label class="switch"><input type="checkbox" id="fEvents" checked> Show world history events</label>
+  </aside>
+
+  <main id="timeline" class="timeline" aria-live="polite"></main>
+</div>
+
+<footer class="foot band">
+  <div class="wrap">
+    <p>Accuracy ratings and notes are an editorial summary of common historical criticism, written for this first version. Streaming availability changes by country, so "Originally on" shows where each title premiered.</p>
+  </div>
+</footer>
+
+<script src="data/titles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
