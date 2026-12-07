@@ -85,6 +85,9 @@ input[type=search],input[type=number],select{width:100%;min-height:44px;font-siz
 .era[data-era=bible]{--era:light-dark(#6b4f1d,#e8c27a)}
 .era[data-era=fall]{--era:light-dark(#4a4a4a,#c8c8c8)}
 .era[data-era=vikings]{--era:light-dark(#1f5c5c,#7fd6d6)}
+.era[data-era=medieval]{--era:light-dark(#5a3d8a,#c4a8ff)}
+.era[data-era=medasia]{--era:light-dark(#b03030,#ff9a9a)}
+.era[data-era=americas]{--era:light-dark(#1f7a4d,#7fe0ad)}
 .era[data-era=tudor]{--era:light-dark(#8c1d2c,#ff8f9c)}
 .era[data-era=stuart]{--era:light-dark(#7a5a00,#e6c35c)}
 .era[data-era=georgian]{--era:light-dark(#1f6a78,#7fd3e2)}
