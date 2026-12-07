@@ -1,0 +1,122 @@
+/*
+  THEME   Explorer's map
+  VOICE   an old sea chart pulled out of a captain's chest
+  LOOK    parchment paper with faint coastlines, latitude lines, a compass rose and a sea serpent;
+          the timeline is a dotted voyage route, years are waypoints, era headers are map cartouches
+  TYPE    IM Fell English for headings (old printed maps), EB Garamond for reading text
+  Loaded after styles.css, so it only overrides.
+*/
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+
+:root{
+  color-scheme:light;
+  --paper:#efe2c4;
+  --bg:#f4ead2;
+  --panel:#e8d8b2;
+  --ink:#3a2a1a;
+  --muted:#6e5a40;
+  --line:#c9b088;
+  --accurate:#1f4f7a;
+  --mixed:#6b7a2a;
+  --fiction:#a8342a;
+  --sea:#4f7f8f;
+  --r:4px;
+  /* Paper grain made with an SVG noise filter */
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* Big blotchy stains */
+  --stain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .5 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E");
+  /* Map tile: lat/long grid, rhumb lines, coastlines with hatching, a few islands and soundings */
+  --chart:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='1400' viewBox='0 0 1200 1400' fill='none' stroke='%237a5c38' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg stroke-width='.7' opacity='.35'%3E%3Cpath d='M0 200H1200M0 550H1200M0 900H1200M0 1250H1200M200 0V1400M600 0V1400M1000 0V1400'/%3E%3C/g%3E%3Cg stroke-width='.5' opacity='.22'%3E%3Cpath d='M600 700L0 0M600 700L1200 0M600 700L0 1400M600 700L1200 1400M600 700L0 700M600 700L1200 700M600 700L600 0M600 700L600 1400M600 700L0 330M600 700L1200 330M600 700L0 1070M600 700L1200 1070'/%3E%3C/g%3E%3Cg stroke-width='1.6' opacity='.5'%3E%3Cpath d='M1200 120c-40 10-70 40-110 38s-60-30-95-10-30 60-70 75-90-5-115 25-10 70-45 95-85 10-100 45 20 80-5 110-70 30-80 70 25 70 5 105-60 40-55 80 50 60 40 100'/%3E%3Cpath d='M0 860c50-8 80 20 120 8s55-50 95-45 55 45 95 50 70-25 95 5 0 75 30 100 85 5 110 40-15 85 15 115 80 20 95 60-10 70 20 67'/%3E%3Cpath d='M820 1180c25-30 70-28 90-5s5 55-25 65-80-25-65-60z'/%3E%3Cpath d='M300 330c18-22 55-20 64 4s-8 40-34 42-43-26-30-46z'/%3E%3Cpath d='M360 380c8-8 22-6 24 4s-10 16-18 12-10-10-6-16z'/%3E%3C/g%3E%3Cg stroke-width='.8' opacity='.35'%3E%3Cpath d='M1200 140c-38 12-66 40-104 40s-62-28-92-8-34 62-74 76-88-4-112 26-12 68-46 94-84 12-98 46 18 80-8 108-68 34-78 72 24 70 4 104-58 42-52 80 48 62 40 98'/%3E%3Cpath d='M1200 165c-36 12-62 40-98 42s-64-26-90-6-38 62-78 78-86-2-108 28-14 66-48 92-82 14-94 48 16 78-10 106-66 36-76 74 22 70 2 102-56 44-48 80 46 62 38 96'/%3E%3Cpath d='M0 885c48-8 78 20 118 8s56-48 94-43 56 45 96 50 70-24 94 6 2 74 32 98 84 6 108 40-14 84 16 112 78 22 92 60-8 70 22 66'/%3E%3C/g%3E%3Cg fill='%237a5c38' stroke='none' opacity='.35' font-family='Georgia,serif' font-style='italic' font-size='13'%3E%3Ctext x='250' y='560'%3E14%3C/text%3E%3Ctext x='330' y='610'%3E22%3C/text%3E%3Ctext x='420' y='540'%3E31%3C/text%3E%3Ctext x='700' y='900'%3E9%3C/text%3E%3Ctext x='760' y='860'%3E17%3C/text%3E%3Ctext x='520' y='1050'%3E40%3C/text%3E%3C/g%3E%3C/svg%3E");
+  /* Compass rose */
+  --compass:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-110 -110 220 220'%3E%3Cg fill='none' stroke='%235a3e22'%3E%3Ccircle r='92' stroke-width='1.2'/%3E%3Ccircle r='86' stroke-width='.6'/%3E%3Ccircle r='40' stroke-width='.8'/%3E%3Cpath d='M0-86V86M-86 0H86M-61-61L61 61M-61 61L61-61' stroke-width='.4'/%3E%3C/g%3E%3Cg stroke='%235a3e22' stroke-width='.8'%3E%3Cpath d='M0 0L-9-9 0-70 9-9z' fill='%23f4ead2' transform='rotate(45)'/%3E%3Cpath d='M0 0L-9-9 0-70 9-9z' fill='%23f4ead2' transform='rotate(135)'/%3E%3Cpath d='M0 0L-9-9 0-70 9-9z' fill='%23f4ead2' transform='rotate(225)'/%3E%3Cpath d='M0 0L-9-9 0-70 9-9z' fill='%23f4ead2' transform='rotate(315)'/%3E%3Cpath d='M0 0L-12-12 0-95 12-12z' fill='%23a8342a'/%3E%3Cpath d='M0 0L12-12 0-95z' fill='%235a3e22'/%3E%3Cpath d='M0 0L-12-12 0-95 12-12z' fill='%23f4ead2' transform='rotate(90)'/%3E%3Cpath d='M0 0L12-12 0-95z' fill='%235a3e22' transform='rotate(90)'/%3E%3Cpath d='M0 0L-12-12 0-95 12-12z' fill='%23f4ead2' transform='rotate(180)'/%3E%3Cpath d='M0 0L12-12 0-95z' fill='%235a3e22' transform='rotate(180)'/%3E%3Cpath d='M0 0L-12-12 0-95 12-12z' fill='%23f4ead2' transform='rotate(270)'/%3E%3Cpath d='M0 0L12-12 0-95z' fill='%235a3e22' transform='rotate(270)'/%3E%3C/g%3E%3Ccircle r='4' fill='%235a3e22'/%3E%3Cg fill='%235a3e22' font-family='Georgia,serif' font-size='16' text-anchor='middle'%3E%3Ctext y='-97'%3EN%3C/text%3E%3Ctext y='109'%3ES%3C/text%3E%3Ctext x='103' y='6'%3EE%3C/text%3E%3Ctext x='-103' y='6'%3EW%3C/text%3E%3C/g%3E%3C/svg%3E");
+  /* Sea serpent with waves */
+  --serpent:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 150' fill='none' stroke='%235a3e22' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 110c20-60 60-60 70-20M90 90c8 22 30 22 40-5M130 85c10-45 50-45 60-5M190 75c6 20 28 20 36-2'/%3E%3Cpath d='M226 73c6-30 30-46 52-38 14 5 20 18 14 26-4 6-14 4-20 0l-10 6c-6 4-14 2-16-6' fill='%23efe2c4'/%3E%3Cpath d='M268 42c4-12 2-22-4-28M276 44c8-10 12-20 10-30M258 46c-2-12-8-20-16-24'/%3E%3Ccircle cx='272' cy='48' r='2' fill='%235a3e22'/%3E%3Cpath d='M292 58l14-4-10 10' /%3E%3Cpath d='M40 96l-6-14 12 6M150 62l-2-14 10 8M198 58l2-12 8 10' stroke-width='1.1'/%3E%3Cpath d='M0 128c15-8 30 8 45 0s30 8 45 0 30 8 45 0 30 8 45 0 30 8 45 0 30 8 45 0M30 142c15-8 30 8 45 0s30 8 45 0 30 8 45 0 30 8 45 0' stroke-width='1'/%3E%3Cpath d='M50 103c4-10 12-14 20-12M140 78c5-8 12-10 20-8' stroke-width='.8'/%3E%3C/svg%3E");
+  /* Ship */
+  --ship:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 140' fill='none' stroke='%235a3e22' stroke-width='1.4' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M20 100h120l-14 18H36z' fill='%23e8d8b2'/%3E%3Cpath d='M80 100V18M52 100V38M108 100V40'/%3E%3Cpath d='M80 22c18 6 22 24 18 40H62c-4-16 0-34 18-40z' fill='%23f4ead2'/%3E%3Cpath d='M80 64c16 4 20 18 16 30H64c-4-12 0-26 16-30z' fill='%23f4ead2'/%3E%3Cpath d='M52 42c12 4 14 18 11 28H41c-3-10-1-24 11-28z' fill='%23f4ead2'/%3E%3Cpath d='M108 44c12 4 14 18 11 28H97c-3-10-1-24 11-28z' fill='%23f4ead2'/%3E%3Cpath d='M80 18l14-6-14-4' fill='%23a8342a'/%3E%3Cpath d='M0 126c13-6 26 6 40 0s26 6 40 0 26 6 40 0 26 6 40 0' stroke-width='1'/%3E%3C/svg%3E");
+}
+
+html{background:var(--paper)}
+body{
+  font-family:"EB Garamond",Georgia,serif;font-size:18px;line-height:1.5;
+  background:
+    radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(110,70,25,.28) 100%) fixed,
+    var(--grain),
+    var(--stain),
+    var(--chart),
+    var(--paper);
+  background-size:auto,300px 300px,900px 900px,1200px 1400px,auto;
+}
+/* Fixed ornaments: compass rose bottom right */
+body::after{
+  content:"";position:fixed;right:-40px;bottom:-40px;width:300px;height:300px;z-index:0;pointer-events:none;
+  background:var(--compass) center/contain no-repeat;opacity:.22;
+}
+h1,h2,h3{font-family:"IM Fell English",Georgia,serif;font-weight:400;letter-spacing:.01em}
+.layout,.top,.foot{position:relative;z-index:1}
+
+/* Header as a map title block */
+.top{position:relative;overflow:hidden;border-bottom:3px double var(--ink)}
+.top::before{content:"";position:absolute;right:max(3vw,10px);top:24px;width:min(34vw,380px);aspect-ratio:320/150;background:var(--serpent) center/contain no-repeat;opacity:.75;pointer-events:none}
+.top::after{content:"";position:absolute;right:max(6vw,40px);top:250px;width:120px;aspect-ratio:160/140;background:var(--ship) center/contain no-repeat;opacity:.55;pointer-events:none}
+.top .wrap{position:relative;z-index:1}
+.brand{font-family:"IM Fell English SC",serif;font-size:22px;letter-spacing:.12em;font-weight:400}
+.brand::before{width:30px;height:30px;border-radius:50%;background:var(--compass) center/contain no-repeat;transform:rotate(-12deg)}
+h1{font-size:clamp(36px,5.4vw,60px);font-style:italic}
+.lede{font-size:20px;color:var(--muted)}
+.spot{background:rgba(244,234,210,.75);border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:4px;border-radius:2px;box-shadow:0 2px 0 rgba(90,62,34,.15)}
+.spot h2{font-size:24px}
+.legend li{font-size:16px}
+
+/* Buttons and controls */
+.btn{background:var(--ink);color:#f4ead2;border-radius:3px;font-family:"IM Fell English SC",serif;font-size:17px;letter-spacing:.06em;font-weight:400}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1.5px solid var(--ink)}
+.link{color:var(--fiction)}
+input[type=search],input[type=number],select{background:rgba(244,234,210,.9);border:1px solid var(--muted);border-radius:3px;font-family:"EB Garamond",serif;font-size:17px}
+.chip{background:rgba(244,234,210,.85);border:1px solid var(--line);border-radius:3px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:#f4ead2;border-color:var(--ink)}
+legend,.f-label{font-family:"IM Fell English SC",serif;font-size:16px;letter-spacing:.06em;color:var(--ink);font-weight:400;border-bottom:1px solid var(--line);padding-bottom:2px}
+.count{font-family:"IM Fell English",serif;font-size:19px;font-weight:400}
+.filters{background:rgba(239,226,196,.55);border:1px solid var(--line);padding:12px 14px 20px;border-radius:2px}
+
+/* Era headers as map cartouches */
+.era-head{background:transparent;border:0;padding:18px 0 14px;margin-bottom:10px;justify-content:center;text-align:center;flex-direction:column;align-items:center;gap:2px;isolation:isolate}
+.era-head::before{content:"";position:absolute;inset:4px -6px 4px;z-index:-1;background:var(--grain),#f1e5c8;border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;border-radius:2px;box-shadow:0 6px 14px -10px rgba(60,35,10,.6)}
+.era-head h2{font-size:clamp(26px,3.4vw,36px);color:color-mix(in srgb,var(--era) 65%,#4a2f14)}
+.era-head{top:0;background:linear-gradient(var(--paper) 0 6px,transparent 6px)}
+.era-head span{font-family:"IM Fell English",serif;font-style:italic;font-size:16px}
+.era-head span::before,.era-head span::after{content:" ~ ";color:var(--line)}
+
+/* Route: dotted voyage line, waypoint pins */
+.row::before{width:0;background:none;border-left:2.5px dashed color-mix(in srgb,var(--fiction) 70%,var(--ink));left:calc(52px + 12px + 10px)}
+.yr{font-family:"IM Fell English",serif;font-weight:400;font-size:16px;font-style:italic}
+.yr small{font-family:"EB Garamond",serif;font-size:11px}
+.pin{width:16px;height:16px;margin-top:20px;border-radius:50%;background:var(--bg);border:2px solid var(--c,var(--ink));box-shadow:0 0 0 3px var(--paper)}
+.pin::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--c,var(--ink))}
+.ev .pin{width:12px;height:12px;margin-top:16px;background:none;border:0;box-shadow:none}
+.ev .pin::after{inset:0;border-radius:0;background:none;color:var(--muted);content:"✕";font:700 12px/12px Georgia,serif;text-align:center}
+.ev p{font-style:italic;font-size:17px}
+
+/* Cards as pinned paper notes */
+.card{background:rgba(247,239,220,.92);border:1px solid var(--line);border-radius:2px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 8px 18px -14px rgba(60,35,10,.8)}
+.card h3{font-size:24px}
+.meta{font-style:italic;font-size:16px}
+.poster,.poster.img{border-radius:1px;border:4px solid #f8f1e0;box-shadow:0 0 0 1px var(--line),0 4px 10px -6px rgba(60,35,10,.7);filter:sepia(.18) saturate(.92)}
+.tag{background:transparent;border:1px solid var(--line);border-radius:2px;font-size:14px}
+.tag.tier{background:color-mix(in srgb,var(--c) 12%,transparent);border-color:color-mix(in srgb,var(--c) 45%,transparent)}
+.note{font-size:17px}
+.people button{border-radius:2px;font-family:"EB Garamond",serif;font-size:15px}
+.links a,.ext a{color:var(--accurate)}
+
+.foot{border-top:3px double var(--ink)}
+
+@media (max-width:900px){
+  .top::before{width:200px;top:10px;opacity:.4}
+  .top::after{display:none}
+  .filter-toggle{background:var(--bg)}
+  .filters{background:#efe2c4}
+}
+@media (max-width:600px){
+  .row::before{left:calc(40px + 8px + 7px)}
+  .pin{width:14px;height:14px}
+  body::after{width:180px;height:180px}
+}

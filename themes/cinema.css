@@ -1,0 +1,93 @@
+/*
+  THEME   Cinema night
+  VOICE   the lights go down in an old movie palace
+  LOOK    near-black screen with a soft spotlight and film grain, gold marquee type,
+          the timeline drawn as a strip of film with sprocket holes, posters glowing like screens
+  TYPE    Bebas Neue for headings (marquee letters), Inter for reading text
+  Loaded after styles.css, so it only overrides.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap");
+
+:root{
+  color-scheme:dark;
+  --bg:#0c0b0e;
+  --panel:#17151b;
+  --ink:#f3ede2;
+  --muted:#a59d90;
+  --line:#2c2830;
+  --gold:#e3b85c;
+  --accurate:#6fb2ff;
+  --mixed:#e3b85c;
+  --fiction:#ff6f61;
+  --r:10px;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+body{background:var(--grain),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:1}
+
+/* Header: spotlight + curtain edges */
+.top{position:relative;overflow:hidden;background:
+  radial-gradient(ellipse 60% 90% at 30% 0%,rgba(227,184,92,.20),transparent 70%),
+  linear-gradient(90deg,#3a0d12 0,#5a141b 2%,#2a080c 4%,transparent 9%,transparent 91%,#2a080c 96%,#5a141b 98%,#3a0d12 100%);
+  border-bottom:1px solid var(--line)}
+.brand{font-family:"Bebas Neue",sans-serif;font-size:28px;letter-spacing:.18em;color:var(--gold);font-weight:400}
+.brand::before{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,var(--bg) 0 18%,transparent 19%),conic-gradient(var(--gold) 0 25%,#8c6a24 0 50%,var(--gold) 0 75%,#8c6a24 0);}
+h1{font-size:clamp(48px,7.5vw,96px);max-width:14ch;background:linear-gradient(180deg,#fff6df,#e3b85c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:18px}
+.spot{background:linear-gradient(135deg,#1d1a22,#141217);border:1px solid #3a3340;box-shadow:0 20px 50px -30px rgba(227,184,92,.35)}
+.spot h2{font-size:28px;color:var(--gold)}
+.legend b{color:var(--ink)}
+
+.btn{background:var(--gold);color:#1a1408;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#3a3340}
+.link{color:var(--gold)}
+input[type=search],input[type=number],select{background:#121015;border-color:#3a3340}
+.chip{background:#121015;border-color:#2f2a35}
+.chip[aria-pressed=true]{background:var(--gold);color:#1a1408;border-color:var(--gold)}
+legend,.f-label{text-transform:uppercase;letter-spacing:.12em;font-size:11px}
+
+/* Era headers: marquee bar */
+.era-head{background:rgba(15,14,18,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:18px 0 12px}
+.era-head h2{font-size:clamp(32px,4.4vw,48px);color:var(--ink);text-shadow:0 0 24px color-mix(in srgb,var(--era) 60%,transparent)}
+.era-head::after{content:"";position:absolute;left:0;bottom:-1px;width:120px;height:3px;background:var(--era)}
+.era-head span{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--gold)}
+/* Brighter era colours on dark */
+.era[data-era]{--era:var(--gold)}
+.era[data-era=cosmos]{--era:#b8a8ff}.era[data-era=stone]{--era:#f0a868}.era[data-era=farms]{--era:#9fd67a}.era[data-era=egypt]{--era:#f2c14e}
+.era[data-era=bronze]{--era:#f0a07a}.era[data-era=greece]{--era:#7fb2ff}.era[data-era=asia]{--era:#ff8a8f}.era[data-era=rome]{--era:#ff8f80}
+.era[data-era=vikings]{--era:#7fd6d6}.era[data-era=medieval]{--era:#c4a8ff}.era[data-era=ww2]{--era:#b7c9a0}.era[data-era=today]{--era:#67e8f9}
+
+/* Timeline as a film strip */
+.row::before{left:calc(52px + 12px + 1px);width:20px;background:
+  repeating-linear-gradient(180deg,transparent 0 5px,#0c0b0e 5px 11px,transparent 11px 16px) left 3px top/4px 16px repeat-y,
+  repeating-linear-gradient(180deg,transparent 0 5px,#0c0b0e 5px 11px,transparent 11px 16px) right 3px top/4px 16px repeat-y,
+  #26222b}
+.yr{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:22px;letter-spacing:.04em;color:var(--gold)}
+.yr small{color:var(--muted)}
+.pin{width:14px;height:14px;background:var(--c,var(--gold));box-shadow:0 0 0 3px #26222b,0 0 14px 2px var(--c,var(--gold))}
+.ev .yr{color:var(--muted)}
+.ev .pin{background:#26222b;border-color:var(--muted);box-shadow:0 0 0 3px #26222b}
+
+/* Cards: dark panels, glowing posters */
+.card{grid-template-columns:110px minmax(0,1fr);background:linear-gradient(180deg,#17151b,#121015);border-color:#26222b;box-shadow:0 18px 40px -28px #000}
+.card:hover{border-color:#3a3340}
+.poster,.poster.img{border-radius:6px;box-shadow:0 0 0 1px rgba(255,255,255,.06),0 10px 28px -8px color-mix(in srgb,var(--c) 55%,transparent)}
+.card h3{font-size:28px}
+.tag{background:#211e26}
+.tag.tier{background:color-mix(in srgb,var(--c) 18%,#121015)}
+.people button{border-color:#3a3340}
+.people button:hover{border-color:var(--gold);color:var(--gold)}
+.links a,.ext a{color:var(--gold)}
+.foot{background:#08070a}
+.tmdb-logo img{filter:brightness(1.4)}
+
+@media (max-width:900px){
+  .filters{background:var(--panel)}
+  .top{background:radial-gradient(ellipse 80% 90% at 30% 0%,rgba(227,184,92,.20),transparent 70%)}
+}
+@media (max-width:600px){
+  .row::before{left:calc(40px + 8px - 2px)}
+  .card{display:block}
+  .yr{font-size:18px}
+  .card h3{font-size:24px}
+}
