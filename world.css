@@ -1,0 +1,118 @@
+/* World view: region lanes side by side on one shared time axis (see world.js) */
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* View switch */
+.views{min-width:0}
+.view-switch{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--panel);margin:0 0 14px}
+.view-switch button{min-height:40px;padding:6px 16px;border-radius:999px;border:0;background:none;cursor:pointer;font-weight:600;font-size:15px;display:inline-flex;gap:8px;align-items:baseline}
+.view-switch button small{font-weight:500;font-size:12px;color:var(--muted)}
+.view-switch button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgb(0 0 0/.12)}
+.view-switch button[aria-pressed=true] small{color:var(--muted)}
+
+/* In World view the lanes need the width, so the filters fold away behind a button, as on phones */
+body.world-mode .layout{grid-template-columns:minmax(0,1fr);gap:12px}
+body.world-mode .filter-toggle{display:inline-flex;align-items:center;gap:8px;justify-self:start}
+body.world-mode .filters{display:none;position:static;max-height:none;background:var(--panel);border-radius:var(--r);padding:16px}
+body.world-mode .filters.open{display:block}
+body.world-mode .layout>.filter-toggle{order:0}
+
+.world{--ruler:58px;position:relative}
+
+/* Sticky bar: year under the line, tools, lane headers */
+.w-bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0 0}
+.w-now{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:6px}
+.w-year{margin:0;display:flex;align-items:baseline;gap:10px}
+.w-year small{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.w-year b{font-family:"Inter Tight",sans-serif;font-size:clamp(22px,3vw,30px);font-variant-numeric:tabular-nums;color:var(--fiction)}
+.w-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.w-jump select{width:auto;min-height:38px;font-size:14px;padding:6px 10px;max-width:60vw}
+.w-zoom{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.w-zoom button{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);font-size:20px;line-height:1;cursor:pointer;color:var(--ink)}
+.w-zoom button:disabled{opacity:.35;cursor:default}
+.w-heads{display:grid;grid-template-columns:var(--ruler) repeat(var(--n,5),minmax(0,1fr))}
+.w-head{border:0;background:none;text-align:left;padding:6px 8px 8px;cursor:pointer;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:1px;min-height:44px}
+.w-head b{font-family:"Inter Tight",sans-serif;font-size:15px;line-height:1.15}
+.w-head small{font-size:12px;color:var(--muted);min-height:1.2em}
+.w-head b span{font-weight:500;color:var(--muted);opacity:0;transition:opacity .15s}
+.w-head:hover b span,.w-head:focus-visible b span{opacity:1}
+.w-hidden{display:flex;gap:6px;flex-wrap:wrap}
+.w-hidden:empty{display:none}
+.w-add{min-height:36px;padding:4px 12px;border-radius:999px;border:1.5px dashed var(--line);background:none;cursor:pointer;font-size:13px;font-weight:600}
+
+/* Body */
+.w-body{display:grid;grid-template-columns:var(--ruler) minmax(0,1fr);position:relative}
+.w-ruler{position:relative}
+.w-ruler span{position:absolute;right:8px;transform:translateY(-2px);font-family:"Inter Tight",sans-serif;font-weight:700;font-size:13px;text-align:right;font-variant-numeric:tabular-nums;line-height:1.1}
+.w-ruler small{display:block;font:500 10px/1.1 Inter,sans-serif;color:var(--muted)}
+.w-lanes{position:relative;
+  background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100% / var(--n)))}
+
+.w-card{position:absolute;display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:8px;align-items:start;text-align:left;
+  padding:3px 6px 3px 3px;border:1px solid var(--line);border-radius:9px;background:var(--bg);cursor:pointer;overflow:hidden;
+  transition:box-shadow .15s,border-color .15s,transform .15s}
+.w-card img,.w-card i{grid-row:1/3;width:40px;height:58px;border-radius:6px;object-fit:cover;background:var(--c)}
+.w-card i{display:grid;place-items:center;color:#fff;font:700 15px "Inter Tight",sans-serif;font-style:normal;text-transform:uppercase}
+.w-t{font-family:"Inter Tight",sans-serif;font-weight:700;font-size:13.5px;line-height:1.18;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding-top:2px}
+.w-y{font-size:11.5px;color:var(--muted);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;align-self:end;padding-bottom:3px}
+.w-card:hover{border-color:var(--c)}
+.w-card.on{border-color:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 45%,transparent),0 4px 14px color-mix(in srgb,var(--c) 22%,transparent);z-index:2}
+.w-card.flash{transform:scale(1.04);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 50%,transparent)}
+
+.w-span{position:absolute;width:3px;border-radius:2px;background:var(--c);opacity:.16;pointer-events:none}
+.w-span.on{opacity:.75}
+
+.w-ev{position:absolute;margin:0;padding:4px 6px 4px 10px;font-size:12px;line-height:1.3;color:var(--muted);border-left:2px solid var(--line);overflow:hidden;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.w-ev b{color:var(--ink);font-weight:600}
+.w-ev.on{border-left-color:var(--fiction);color:var(--ink);background:color-mix(in srgb,var(--fiction) 8%,transparent)}
+
+.w-gap{position:absolute;left:0;right:0;text-align:center;font-size:12px;font-style:italic;color:var(--muted);pointer-events:none}
+.w-gap::before,.w-gap::after{content:"";display:inline-block;width:min(18%,120px);border-top:1px dashed var(--line);vertical-align:middle;margin:0 10px}
+
+/* The same-time line */
+.w-line{position:fixed;left:0;right:0;top:42vh;height:0;border-top:2px solid var(--fiction);z-index:5;pointer-events:none;opacity:.85}
+.w-line::before{content:"";position:absolute;left:0;top:-6px;width:10px;height:10px;border-radius:50%;background:var(--fiction)}
+
+/* Detail popup */
+.w-detail{border:0;border-radius:var(--r);padding:0;max-width:min(680px,94vw);width:100%;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgb(0 0 0/.35)}
+.w-detail::backdrop{background:rgb(0 0 0/.45)}
+.w-detail .card{margin:0;border:0}
+.w-detail form{position:absolute;right:8px;top:8px;z-index:1}
+.w-close{width:40px;height:40px;border-radius:50%;border:0;background:var(--panel);font-size:22px;cursor:pointer;color:var(--ink)}
+
+/* Narrow lanes (phones, or many lanes): poster tiles and one-line events */
+.world.compact{--ruler:44px}
+.world.compact .w-card{grid-template-columns:1fr;grid-template-rows:1fr auto;justify-items:center;padding:3px;text-align:center}
+.world.compact .w-card img,.world.compact .w-card i{grid-row:auto;width:42px;height:56px}
+.world.compact .w-t{display:none}
+.world.compact .w-y{font-size:10px;padding:2px 0 0;max-width:100%}
+.world.compact .w-ev{-webkit-line-clamp:1;font-size:11px;padding:4px 4px 4px 6px}
+.world.compact .w-ev span{display:none}
+.world.compact .w-head{padding:4px 4px 6px}
+.world.compact .w-head b{font-size:12px}
+.world.compact .w-head small{font-size:10.5px}
+.world.compact .w-ruler span{font-size:11px;right:5px}
+
+.w-ev{cursor:pointer}
+.w-evd{padding:28px 64px 28px 28px}
+.w-evd p{margin:0;font-size:17px}
+.w-evd .w-evy{font:700 24px "Inter Tight",sans-serif;color:var(--fiction);margin-bottom:6px}
+
+@media (max-width:600px){
+  .view-switch button small{display:none}
+  .w-year small,.w-zoom span{display:none}
+  .w-now{flex-wrap:nowrap;gap:8px}
+  .w-year b{font-size:20px;white-space:nowrap}
+  .w-tools{gap:6px;justify-content:flex-end}
+  .w-jump select{max-width:110px;min-height:34px;font-size:13px;padding:4px 6px}
+  .w-zoom{gap:4px}
+  .w-zoom button{width:32px;height:32px;font-size:17px}
+  .w-hidden{order:3;flex-basis:100%;justify-content:flex-end}
+}
+
+/* In World view the filters open as a drawer over the lanes, so the timeline doesn't jump */
+.w-done{display:none}
+body.world-mode .filters.open{position:fixed;top:0;right:0;bottom:0;left:auto;width:min(360px,92vw);z-index:30;overflow:auto;border-radius:var(--r) 0 0 var(--r);box-shadow:-10px 0 40px rgb(0 0 0/.25);padding:16px 18px 40px}
+body.world-mode .filters.open .w-done{display:block;width:100%;margin-bottom:12px}
+body.world-mode .filter-toggle{position:fixed;right:16px;bottom:16px;top:auto;z-index:25;background:var(--bg);box-shadow:0 6px 20px rgb(0 0 0/.18)}

@@ -5,7 +5,8 @@ A static site (plain HTML, CSS, JavaScript, no build step). Open `index.html` in
 ## Files
 - `index.html`: page layout and filter panel
 - `styles.css`: look and feel. Each era section has `data-era="…"`, so the theme can change by period (see the `.era[data-era=…]` rules)
-- `app.js`: filtering and rendering
+- `app.js`: filtering and rendering (era view)
+- `world.js`, `world.css`: the World view, with region lanes side by side on one shared time axis. Open it with the "World view" button or `index.html#world`
 - `data/titles.js`: **all content**. Add titles, world history events and eras here. Field guide at the top of the file.
 
 ## Eras so far

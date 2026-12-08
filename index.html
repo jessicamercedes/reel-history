@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="world.css">
 </head>
 <body>
 <header class="top band">
@@ -64,7 +65,14 @@
     <label class="switch"><input type="checkbox" id="fEvents" checked> Show world history events</label>
   </aside>
 
-  <main id="timeline" class="timeline" aria-live="polite"></main>
+  <div class="views">
+    <div class="view-switch" role="group" aria-label="How to show the timeline">
+      <button type="button" data-view="eras" aria-pressed="true">By era</button>
+      <button type="button" data-view="world" aria-pressed="false">World view <small>same time, side by side</small></button>
+    </div>
+    <main id="timeline" class="timeline view" aria-live="polite"></main>
+    <section id="world" class="world view" aria-label="World view: what was happening at the same time around the world" hidden></section>
+  </div>
 </div>
 
 <footer class="foot band">
@@ -80,5 +88,6 @@
 <script src="data/titles.js"></script>
 <script src="data/tmdb.js"></script>
 <script src="app.js"></script>
+<script src="world.js"></script>
 </body>
 </html>
