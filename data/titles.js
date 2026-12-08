@@ -3082,6 +3082,11 @@ window.TIMELINE_DATA = {
     { id: "austenland", era: "today", title: "Austenland", format: "Movie", released: "2013", network: "Cinema",
       start: 2013, end: 2013, depicted: "Modern England", tier: "fiction",
       genres: ["Comedy", "Romance"], regions: ["England"], figures: [],
-      note: "A superfan visits a Jane Austen theme resort hoping for her own Mr Darcy." }
+      note: "A superfan visits a Jane Austen theme resort hoping for her own Mr Darcy." },
+
+    { id: "anne-with-an-e", era: "victorian", title: "Anne with an E", format: "Series", released: "2017–2019", network: "CBC / Netflix",
+      start: 1896, end: 1899, depicted: "1890s Prince Edward Island", tier: "fiction",
+      genres: ["Drama"], regions: ["Canada"], figures: [],
+      note: "An orphan girl finds a home in rural Canada, from L. M. Montgomery's Anne of Green Gables. Darker than the book, adding real issues of the time like the treatment of Indigenous children." }
   ]
 };
