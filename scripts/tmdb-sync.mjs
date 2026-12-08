@@ -41,6 +41,7 @@ async function api(p, params = {}) {
   throw new Error("Rate limited too many times: " + p);
 }
 
+const usedIds = new Set();
 async function findId(t) {
   if (t.tmdb?.id) return { type: t.tmdb.type, id: t.tmdb.id };
   const type = t.format === "Movie" ? "movie" : "tv";
@@ -53,8 +54,12 @@ async function findId(t) {
   const norm = (x) => String(x || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const isExact = (x) => norm(x.title || x.name) === norm(q) || norm(x.original_title || x.original_name) === norm(q);
   const yearOf = (x) => parseInt((x.release_date || x.first_air_date || "").slice(0, 4), 10);
-  const exact = r.results.find((x) => isExact(x) && yearOf(x) === year) || r.results.find(isExact);
-  return { type, id: (exact || r.results[0]).id };
+  // Skip entries already used by another title (e.g. two different "Emma" films from 1996).
+  const free = (x) => !usedIds.has(`${type}:${x.id}`);
+  const exact = r.results.find((x) => isExact(x) && yearOf(x) === year && free(x)) || r.results.find((x) => isExact(x) && free(x)) || r.results.find(isExact);
+  const pick = exact || r.results[0];
+  usedIds.add(`${type}:${pick.id}`);
+  return { type, id: pick.id };
 }
 
 const pick = (list) => (list || []).map((p) => p.provider_name);

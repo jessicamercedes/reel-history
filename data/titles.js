@@ -2956,6 +2956,132 @@ window.TIMELINE_DATA = {
     { id: "dumb-money", era: "today", title: "Dumb Money", format: "Movie", released: "2023", network: "Cinema",
       start: 2020, end: 2021, depicted: "2020–2021", tier: "mixed",
       genres: ["Comedy", "Drama"], regions: ["America"], figures: ["Keith Gill"],
-      note: "Small investors push up GameStop shares against Wall Street." }
+      note: "Small investors push up GameStop shares against Wall Street." },
+
+    // ---- The Buccaneers and Jane Austen adaptations ----
+    { id: "the-buccaneers", era: "victorian", title: "The Buccaneers", format: "Series", released: "2023–", network: "Apple TV+",
+      start: 1870, end: 1876, depicted: "1870s", tier: "fiction",
+      genres: ["Drama", "Romance"], regions: ["England"], figures: [],
+      note: "Rich young Americans marry into the British aristocracy, from Edith Wharton's last novel. Fiction, but based on real 'dollar princesses' of the time." },
+
+    { id: "pride-and-prejudice-1940", era: "regency", title: "Pride and Prejudice", format: "Movie", released: "1940", network: "Cinema",
+      start: 1797, end: 1797, depicted: "Austen's England (but 1830s costumes)", tier: "fiction",
+      genres: ["Romance", "Comedy"], regions: ["England"], figures: [],
+      note: "Greer Garson and Laurence Olivier. Charming, but dressed decades too late in hooped skirts." },
+
+    { id: "pride-and-prejudice-1980", era: "regency", title: "Pride and Prejudice", format: "Series", released: "1980", network: "BBC Two",
+      start: 1797, end: 1797, depicted: "About 1797", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "A faithful BBC version, scripted by novelist Fay Weldon." },
+
+    { id: "pride-and-prejudice-and-zombies", era: "regency", title: "Pride and Prejudice and Zombies", format: "Movie", released: "2016", network: "Cinema",
+      start: 1797, end: 1797, depicted: "Austen's England, with zombies", tier: "fiction",
+      genres: ["Comedy", "Fantasy", "Romance"], regions: ["England"], figures: [],
+      note: "The Bennet sisters fight the undead. Austen's plot, horror-comedy twist." },
+
+    { id: "death-comes-to-pemberley", era: "regency", title: "Death Comes to Pemberley", format: "Series", released: "2013", network: "BBC One",
+      start: 1803, end: 1803, depicted: "1803", tier: "fiction",
+      genres: ["Drama"], regions: ["England"], figures: [],
+      note: "P. D. James' murder mystery set six years after Pride and Prejudice." },
+
+    { id: "lost-in-austen", era: "regency", title: "Lost in Austen", format: "Series", released: "2008", network: "ITV",
+      start: 1797, end: 1797, depicted: "Austen's world, by time travel", tier: "fiction",
+      genres: ["Comedy", "Fantasy", "Romance"], regions: ["England"], figures: [],
+      note: "A modern London fan swaps places with Elizabeth Bennet." },
+
+    { id: "bridget-joness-diary", era: "today", title: "Bridget Jones's Diary", format: "Movie", released: "2001", network: "Cinema",
+      start: 2001, end: 2001, depicted: "Modern London", tier: "fiction",
+      genres: ["Comedy", "Romance"], regions: ["England"], figures: [],
+      note: "Pride and Prejudice moved to modern London, with Colin Firth as Mark Darcy." },
+
+    { id: "bride-and-prejudice", era: "today", title: "Bride and Prejudice", format: "Movie", released: "2004", network: "Cinema",
+      start: 2004, end: 2004, depicted: "Modern India, London and LA", tier: "fiction",
+      genres: ["Musical", "Romance", "Comedy"], regions: ["India", "England", "America"], figures: [],
+      note: "Bollywood musical version of Pride and Prejudice." },
+
+    { id: "fire-island", era: "today", title: "Fire Island", format: "Movie", released: "2022", network: "Hulu",
+      start: 2022, end: 2022, depicted: "Modern Fire Island", tier: "fiction",
+      genres: ["Comedy", "Romance"], regions: ["America"], figures: [],
+      note: "Pride and Prejudice retold among gay friends on a New York beach holiday." },
+
+    { id: "sense-and-sensibility-2008", era: "regency", title: "Sense and Sensibility", format: "Series", released: "2008", network: "BBC One",
+      start: 1800, end: 1800, depicted: "About 1800", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Andrew Davies' version, with more of the story's darker side." },
+
+    { id: "emma-1996", era: "regency", title: "Emma", format: "Movie", released: "1996", network: "Cinema",
+      start: 1815, end: 1815, depicted: "About 1815", tier: "fiction",
+      genres: ["Romance", "Comedy"], regions: ["England"], figures: [],
+      note: "Gwyneth Paltrow as the matchmaking heroine." },
+
+    { id: "emma-1996-itv", era: "regency", title: "Emma", format: "Movie", released: "1996", network: "ITV",
+      start: 1815, end: 1815, depicted: "About 1815", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Kate Beckinsale's TV version, written by Andrew Davies." },
+
+    { id: "emma-2009", era: "regency", title: "Emma", format: "Series", released: "2009", network: "BBC One",
+      start: 1815, end: 1815, depicted: "About 1815", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Romola Garai in a four-part BBC version." },
+
+    { id: "clueless", era: "late20", title: "Clueless", format: "Movie", released: "1995", network: "Cinema",
+      start: 1995, end: 1995, depicted: "1990s Beverly Hills", tier: "fiction",
+      genres: ["Comedy", "Romance"], regions: ["America"], figures: [],
+      note: "Emma moved to a Beverly Hills high school. A '90s classic." },
+
+    { id: "persuasion-1995", era: "regency", title: "Persuasion", format: "Movie", released: "1995", network: "BBC Two",
+      start: 1814, end: 1814, depicted: "1814", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Amanda Root and Ciarán Hinds. Often called the most faithful Austen adaptation." },
+
+    { id: "persuasion-2007", era: "regency", title: "Persuasion", format: "Movie", released: "2007", network: "ITV",
+      start: 1814, end: 1814, depicted: "1814", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Sally Hawkins as Anne Elliot." },
+
+    { id: "persuasion-2022", era: "regency", title: "Persuasion", format: "Movie", released: "2022", network: "Netflix",
+      start: 1814, end: 1814, depicted: "1814", tier: "fiction",
+      genres: ["Romance", "Comedy"], regions: ["England"], figures: [],
+      note: "Dakota Johnson's modern-talking Anne, who speaks to the camera." },
+
+    { id: "mansfield-park-1999", era: "regency", title: "Mansfield Park", format: "Movie", released: "1999", network: "Cinema",
+      start: 1806, end: 1806, depicted: "About 1806", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Patricia Rozema's version, which adds Austen's own letters and stresses the family's slave-plantation wealth." },
+
+    { id: "mansfield-park-2007", era: "regency", title: "Mansfield Park", format: "Movie", released: "2007", network: "ITV",
+      start: 1806, end: 1806, depicted: "About 1806", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "Billie Piper as Fanny Price." },
+
+    { id: "northanger-abbey-1987", era: "regency", title: "Northanger Abbey", format: "Movie", released: "1987", network: "BBC",
+      start: 1798, end: 1798, depicted: "About 1798", tier: "fiction",
+      genres: ["Romance", "Drama"], regions: ["England"], figures: [],
+      note: "BBC version of Austen's parody of gothic novels." },
+
+    { id: "northanger-abbey-2007", era: "regency", title: "Northanger Abbey", format: "Movie", released: "2007", network: "ITV",
+      start: 1798, end: 1798, depicted: "About 1798", tier: "fiction",
+      genres: ["Romance", "Comedy"], regions: ["England"], figures: [],
+      note: "Felicity Jones as Catherine, the girl who reads too many gothic novels." },
+
+    { id: "love-and-friendship", era: "regency", title: "Love & Friendship", format: "Movie", released: "2016", network: "Cinema",
+      start: 1794, end: 1794, depicted: "1790s", tier: "fiction",
+      genres: ["Comedy", "Romance"], regions: ["England"], figures: [],
+      note: "Kate Beckinsale as scheming Lady Susan, from Austen's early novella." },
+
+    { id: "miss-austen-regrets", era: "regency", title: "Miss Austen Regrets", format: "Movie", released: "2008", network: "BBC One",
+      start: 1802, end: 1817, depicted: "1802–1817", tier: "mixed",
+      genres: ["Drama", "Biography"], regions: ["England"], figures: ["Jane Austen", "Cassandra Austen"],
+      note: "Olivia Williams as Jane Austen in her last years, wondering if she should have married." },
+
+    { id: "miss-austen", era: "regency", title: "Miss Austen", format: "Series", released: "2025", network: "BBC One / PBS",
+      start: 1830, end: 1830, depicted: "1830", tier: "mixed",
+      genres: ["Drama", "Biography"], regions: ["England"], figures: ["Jane Austen", "Cassandra Austen"],
+      note: "Jane's sister Cassandra looks back after Jane's death and why she burned her letters. Real people, imagined story." },
+
+    { id: "austenland", era: "today", title: "Austenland", format: "Movie", released: "2013", network: "Cinema",
+      start: 2013, end: 2013, depicted: "Modern England", tier: "fiction",
+      genres: ["Comedy", "Romance"], regions: ["England"], figures: [],
+      note: "A superfan visits a Jane Austen theme resort hoping for her own Mr Darcy." }
   ]
 };
