@@ -37975,6 +37975,69 @@ window.TMDB_DATA = {
      "link": "https://www.themoviedb.org/movie/156711-austenland/watch?locale=CA"
     }
    }
+  },
+  "anne-with-an-e": {
+   "tmdbId": 70785,
+   "type": "tv",
+   "poster": "posters/anne-with-an-e.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/70785",
+   "imdbUrl": "https://www.imdb.com/title/tt5421602/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/70785-anne-with-an-e/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/70785-anne-with-an-e/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/70785-anne-with-an-e/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video",
+      "Sky Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/70785-anne-with-an-e/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads",
+      "CBC Gem"
+     ],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/70785-anne-with-an-e/watch?locale=CA"
+    }
+   }
   }
  }
 };
