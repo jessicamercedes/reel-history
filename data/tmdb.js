@@ -21512,8 +21512,7 @@ window.TMDB_DATA = {
     "CA": {
      "stream": [
       "AMC+ Amazon Channel",
-      "AMC+",
-      "AMC Plus Apple TV channel"
+      "AMC+"
      ],
      "rent": [],
      "buy": [
@@ -24479,8 +24478,7 @@ window.TMDB_DATA = {
     },
     "GB": {
      "stream": [
-      "Sky Go",
-      "Channel 4"
+      "Sky Go"
      ],
      "rent": [
       "Apple TV Store",
@@ -34744,8 +34742,12 @@ window.TMDB_DATA = {
       "HBO Max Amazon Channel",
       "Diamond Films Plus Amazon Channel"
      ],
-     "rent": [],
-     "buy": [],
+     "rent": [
+      "Rakuten TV"
+     ],
+     "buy": [
+      "Rakuten TV"
+     ],
      "link": "https://www.themoviedb.org/movie/716612-spencer/watch?locale=ES"
     },
     "GB": {
@@ -34787,6 +34789,60 @@ window.TMDB_DATA = {
       "Amazon Video"
      ],
      "link": "https://www.themoviedb.org/movie/716612-spencer/watch?locale=CA"
+    }
+   }
+  },
+  "twenty-five-twenty-one": {
+   "tmdbId": 129888,
+   "type": "tv",
+   "poster": "posters/twenty-five-twenty-one.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/129888",
+   "imdbUrl": "https://www.imdb.com/title/tt17513352/",
+   "watch": {
+    "US": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/129888-seumuldaseos-seumulhana/watch?locale=US"
+    },
+    "MX": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/129888-seumuldaseos-seumulhana/watch?locale=MX"
+    },
+    "ES": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/129888-seumuldaseos-seumulhana/watch?locale=ES"
+    },
+    "GB": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/129888-seumuldaseos-seumulhana/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [
+      "Netflix",
+      "Netflix Standard with Ads"
+     ],
+     "rent": [],
+     "buy": [],
+     "link": "https://www.themoviedb.org/tv/129888-seumuldaseos-seumulhana/watch?locale=CA"
     }
    }
   },
