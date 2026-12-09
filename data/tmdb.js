@@ -15746,6 +15746,45 @@ window.TMDB_DATA = {
     }
    }
   },
+  "shogun-1980": {
+   "tmdbId": 13862,
+   "type": "tv",
+   "poster": "posters/shogun-1980.jpg",
+   "tmdbUrl": "https://www.themoviedb.org/tv/13862",
+   "imdbUrl": "https://www.imdb.com/title/tt0080274/",
+   "watch": {
+    "US": {
+     "stream": [
+      "RetroCrush Amazon Channel"
+     ],
+     "rent": [],
+     "buy": [
+      "Amazon Video",
+      "Apple TV Store",
+      "Google Play Movies",
+      "Fandango At Home"
+     ],
+     "link": "https://www.themoviedb.org/tv/13862-shogun/watch?locale=US"
+    },
+    "GB": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store",
+      "Amazon Video"
+     ],
+     "link": "https://www.themoviedb.org/tv/13862-shogun/watch?locale=GB"
+    },
+    "CA": {
+     "stream": [],
+     "rent": [],
+     "buy": [
+      "Apple TV Store"
+     ],
+     "link": "https://www.themoviedb.org/tv/13862-shogun/watch?locale=CA"
+    }
+   }
+  },
   "musketeers": {
    "tmdbId": 57736,
    "type": "tv",
