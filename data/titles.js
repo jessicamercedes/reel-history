@@ -1619,6 +1619,12 @@ window.TIMELINE_DATA = {
       figures: ["Tokugawa Ieyasu", "William Adams"],
       note: "Characters are renamed versions of real people (Toranaga is based on Tokugawa Ieyasu). The period detail is meticulous." },
 
+    { id: "shogun-1980", era: "medasia", title: "Shōgun (1980)", searchTitle: "Shōgun", format: "Series", released: "1980", network: "NBC",
+      start: 1600, end: 1600, tier: "mixed",
+      genres: ["Drama", "Adventure", "Romance"], regions: ["Japan"],
+      figures: ["Tokugawa Ieyasu", "William Adams"],
+      note: "The first adaptation of James Clavell's novel, with Richard Chamberlain as the English pilot Blackthorne (based on William Adams). Told from his side, and the Japanese dialogue was left untranslated." },
+
     { id: "musketeers", era: "stuart", title: "The Musketeers", format: "Series", released: "2014–2016", network: "BBC",
       start: 1630, end: 1640, tier: "fiction",
       genres: ["Adventure", "Drama"], regions: ["France"],
