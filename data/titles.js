@@ -2883,6 +2883,11 @@ window.TIMELINE_DATA = {
       genres: ["Drama"], regions: ["England"], figures: ["Princess Diana"],
       note: "Kristen Stewart as Diana over one imagined Christmas weekend." },
 
+    { id: "twenty-five-twenty-one", era: "late20", title: "Twenty-Five Twenty-One", format: "Series", released: "2022", network: "tvN / Netflix",
+      start: 1998, end: 2001, depicted: "1998–2001 South Korea", tier: "fiction",
+      genres: ["Drama", "Romance", "Comedy"], regions: ["Korea"], figures: [],
+      note: "A teenage fencer and a young man ruined by the 1997 Asian financial crisis grow up together. The characters are invented, but the IMF crisis, school fencing cuts and early-internet chat rooms are real touches of the time." },
+
     { id: "united-93", era: "today", title: "United 93", format: "Movie", released: "2006", network: "Cinema",
       start: 2001, end: 2001, depicted: "September 11, 2001", tier: "accurate",
       genres: ["Drama"], regions: ["America"], figures: [],
