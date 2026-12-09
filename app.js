@@ -14,11 +14,39 @@
   const T = window.TMDB_DATA && window.TMDB_DATA.titles ? window.TMDB_DATA : null;
   const byId = Object.fromEntries(D.TITLES.map((t) => [t.id, t]));
 
+  // World regions: used by the Region filter (both views) and as the World view's lanes.
+  // A title's regions come from its `regions` (places), unless it has its own `lanes` field.
+  const LANES = [
+    { id: "world", label: "Whole world", short: "World" },
+    { id: "europe", label: "Europe", short: "Europe" },
+    { id: "mideast", label: "Middle East", short: "Middle East" },
+    { id: "africa", label: "Africa", short: "Africa" },
+    { id: "asia", label: "Asia & Pacific", short: "Asia & Pacific" },
+    { id: "americas", label: "The Americas", short: "Americas" }
+  ];
+  const REGION_LANE = {
+    Space: "world", Earth: "world", Worldwide: "world",
+    England: "europe", Scotland: "europe", France: "europe", Greece: "europe", Rome: "europe", Italy: "europe",
+    Europe: "europe", Scandinavia: "europe", Russia: "europe", Germany: "europe", Spain: "europe", Poland: "europe",
+    Netherlands: "europe", Austria: "europe", Denmark: "europe",
+    "Holy Land": "mideast", Mesopotamia: "mideast", Troy: "mideast", Turkey: "mideast", Arabia: "mideast",
+    Egypt: "africa", Africa: "africa", Morocco: "africa",
+    Asia: "asia", China: "asia", Japan: "asia", India: "asia", Mongolia: "asia", Korea: "asia",
+    America: "americas", Mexico: "americas", Caribbean: "americas", Peru: "americas", Canada: "americas"
+  };
+  const laneLabel = Object.fromEntries(LANES.map((l) => [l.id, l.label]));
+  const titleLanes = (t) => {
+    if (t.lanes) return t.lanes;
+    const l = [...new Set(t.regions.map((r) => REGION_LANE[r]).filter(Boolean))];
+    return l.length ? l : ["world"];
+  };
+  D.TITLES.forEach((t) => (t.worldRegions = titleLanes(t)));
+
   // Who appears where, for "connections"
   const figureIndex = {};
   D.TITLES.forEach((t) => t.figures.forEach((f) => (figureIndex[f] ||= []).push(t.id)));
 
-  const state = { q: "", tier: new Set(), era: new Set(), genre: new Set(), format: new Set(), region: new Set(), figure: "", network: "", from: null, to: null, events: true, country: T ? (T.countries.includes("US") ? "US" : T.countries[0]) : "" };
+  const state = { q: "", tier: new Set(), era: new Set(), genre: new Set(), format: new Set(), region: new Set(), figure: "", place: "", network: "", from: null, to: null, events: true, country: T ? (T.countries.includes("US") ? "US" : T.countries[0]) : "" };
 
   // ---------- Build filter controls ----------
   const chip = (group, value, label, dot) =>
@@ -30,7 +58,8 @@
   $("fEra").innerHTML = D.ERAS.map((e) => chip("era", e.id, `${e.label}`)).join("");
   $("fGenre").innerHTML = D.GENRES.filter((g) => D.TITLES.some((t) => t.genres.includes(g))).map((g) => chip("genre", g, g)).join("");
   $("fFormat").innerHTML = ["Movie", "Series"].map((f) => chip("format", f, f === "Movie" ? "Movies" : "Series")).join("");
-  $("fRegion").innerHTML = uniq(D.TITLES.flatMap((t) => t.regions)).sort().map((r) => chip("region", r, r)).join("");
+  $("fRegion").innerHTML = LANES.map((l) => chip("region", l.id, l.label)).join("");
+  $("fPlace").innerHTML += uniq(D.TITLES.flatMap((t) => t.regions)).sort().map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
   $("fFigure").innerHTML += Object.keys(figureIndex).sort((a, b) => a.localeCompare(b))
     .map((f) => `<option value="${esc(f)}">${esc(f)} (${figureIndex[f].length})</option>`).join("");
   $("fNetwork").innerHTML += uniq(D.TITLES.map((t) => t.network)).sort()
@@ -69,12 +98,13 @@
     if (state.tier.size && !state.tier.has(t.tier)) return false;
     if (state.format.size && !state.format.has(t.format)) return false;
     if (state.genre.size && !t.genres.some((g) => state.genre.has(g))) return false;
-    if (state.region.size && !t.regions.some((r) => state.region.has(r))) return false;
+    if (state.region.size && !t.worldRegions.some((r) => state.region.has(r))) return false;
+    if (state.place && !t.regions.includes(state.place)) return false;
     if (state.figure && !t.figures.includes(state.figure)) return false;
     if (state.network && t.network !== state.network) return false;
     if (!inTime(t.start, t.end, titleEra(t))) return false;
     if (state.q) {
-      const hay = [t.title, t.network, t.note, ...t.genres, ...t.regions, ...t.figures, D.TIERS[t.tier].label].join(" ").toLowerCase();
+      const hay = [t.title, t.network, t.note, ...t.genres, ...t.regions, ...t.worldRegions.map((r) => laneLabel[r]), ...t.figures, D.TIERS[t.tier].label].join(" ").toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -138,7 +168,7 @@
     items.sort((a, b) => a.era.idx - b.era.idx || a.year - b.year || (a.kind === "e" ? -1 : 1));
 
     $("count").textContent = `Showing ${shown.length} of ${D.TITLES.length} titles`;
-    const active = state.tier.size + state.era.size + state.genre.size + state.format.size + state.region.size + !!state.figure + !!state.network + !!state.q + (state.from != null) + (state.to != null);
+    const active = state.tier.size + state.era.size + state.genre.size + state.format.size + state.region.size + !!state.figure + !!state.place + !!state.network + !!state.q + (state.from != null) + (state.to != null);
     $("activeCount").textContent = active ? `(${active})` : "";
 
     if (!shown.length) {
@@ -162,6 +192,7 @@
   function syncControls() {
     document.querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", state[b.dataset.group].has(b.dataset.value)));
     $("fFigure").value = state.figure;
+    $("fPlace").value = state.place;
     $("fNetwork").value = state.network;
   }
 
@@ -197,6 +228,7 @@
   $("q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render(); }, 120); });
   $("fFigure").addEventListener("change", (e) => { state.figure = e.target.value; render(); });
   $("fNetwork").addEventListener("change", (e) => { state.network = e.target.value; render(); });
+  $("fPlace").addEventListener("change", (e) => { state.place = e.target.value; render(); });
   $("fEvents").addEventListener("change", (e) => { state.events = e.target.checked; render(); });
   const yr = (v) => (v === "" || isNaN(+v) ? null : +v);
   $("yFrom").addEventListener("input", (e) => { state.from = yr(e.target.value); render(); });
@@ -204,7 +236,7 @@
 
   function resetState() {
     ["tier", "era", "genre", "format", "region"].forEach((k) => state[k].clear());
-    Object.assign(state, { q: "", figure: "", network: "", from: null, to: null });
+    Object.assign(state, { q: "", figure: "", place: "", network: "", from: null, to: null });
     $("q").value = $("yFrom").value = $("yTo").value = "";
   }
   $("reset").addEventListener("click", () => { resetState(); update(); });
@@ -215,7 +247,7 @@
   });
 
   // Shared with world.js (the World view), which reuses the same filters and cards.
-  window.REEL = { D, T, state, matches, card, fmtYear, esc, tierColor, onRender: (f) => renderHooks.push(f), rerender: render };
+  window.REEL = { D, T, LANES, titleLanes, state, matches, card, fmtYear, esc, tierColor, onRender: (f) => renderHooks.push(f), rerender: render };
 
   render();
 }
