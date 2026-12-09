@@ -2566,6 +2566,12 @@ window.TIMELINE_DATA = {
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["George VI", "Lionel Logue", "Edward VIII", "Winston Churchill"],
       note: "George VI and his speech therapist. Real friendship, with Churchill's role changed." },
 
+    { id: "rrr", era: "twenties", title: "RRR", format: "Movie", released: "2022", network: "Cinema",
+      start: 1920, end: 1920, depicted: "1920 British India", tier: "fiction",
+      genres: ["Drama", "Adventure", "Musical"], regions: ["India"], figures: ["Alluri Sitarama Raju", "Komaram Bheem"],
+      tmdb: { type: "movie", id: 579974 },
+      note: "S. S. Rajamouli's Telugu action epic about two real revolutionaries against British rule. They never actually met: the friendship and the story are invented." },
+
     { id: "the-sound-of-music", era: "ww2", title: "The Sound of Music", format: "Movie", released: "1965", network: "Cinema",
       start: 1938, end: 1938, depicted: "1938", tier: "fiction",
       genres: ["Musical", "Romance"], regions: ["Austria"], figures: ["Maria von Trapp", "Georg von Trapp"],
