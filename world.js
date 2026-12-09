@@ -7,7 +7,7 @@
   line sits across the screen; as you scroll, the year under it is shown at the top and every
   title set in that year lights up, in every lane.
 
-  Lanes come from each title's `regions` (see REGION_LANE below), unless the title has its own
+  Lanes come from each title's `regions` (see REGION_LANE in app.js), unless the title has its own
   `lanes` field in data/titles.js (used where a region is vague, like "At sea"). Each event has
   a `lane` field in data/titles.js.
 */
@@ -18,28 +18,8 @@
   const $ = (id) => document.getElementById(id);
 
   // ---------- Lanes ----------
-  const LANES = [
-    { id: "world", label: "Whole world", short: "World" },
-    { id: "europe", label: "Europe", short: "Europe" },
-    { id: "mea", label: "Middle East & Africa", short: "Mid. East & Africa" },
-    { id: "asia", label: "Asia & Pacific", short: "Asia & Pacific" },
-    { id: "americas", label: "The Americas", short: "Americas" }
-  ];
-  const REGION_LANE = {
-    Space: "world", Earth: "world", Worldwide: "world",
-    England: "europe", Scotland: "europe", France: "europe", Greece: "europe", Rome: "europe", Italy: "europe",
-    Europe: "europe", Scandinavia: "europe", Russia: "europe", Germany: "europe", Spain: "europe", Poland: "europe",
-    Netherlands: "europe", Austria: "europe", Denmark: "europe",
-    Egypt: "mea", "Holy Land": "mea", Africa: "mea", Mesopotamia: "mea", Troy: "mea", Turkey: "mea", Arabia: "mea", Morocco: "mea",
-    Asia: "asia", China: "asia", Japan: "asia", India: "asia", Mongolia: "asia", Korea: "asia",
-    America: "americas", Mexico: "americas", Caribbean: "americas", Peru: "americas", Canada: "americas"
-  };
-  const titleLanes = (t) => {
-    if (t.lanes) return t.lanes;
-    const l = [...new Set(t.regions.map((r) => REGION_LANE[r]).filter(Boolean))];
-    return l.length ? l : ["world"];
-  };
-
+  // The world regions (and how each title maps to them) live in app.js, shared with the Region filter.
+  const { LANES, titleLanes } = R;
   const eventLane = (e) => e.lane || "world";
 
   // ---------- State ----------
@@ -77,7 +57,11 @@
 
   function build() {
     view.dirty = false;
-    const lanes = LANES.filter((l) => view.lanes.has(l.id));
+    // The Region filter narrows the lanes too
+    const rf = R.state.region;
+    let lanes = LANES.filter((l) => view.lanes.has(l.id) && (!rf.size || rf.has(l.id)));
+    if (!lanes.length) lanes = LANES.filter((l) => !rf.size || rf.has(l.id));
+    const on = new Set(lanes.map((l) => l.id));
     const laneW = ($("wLanes").clientWidth || W.clientWidth - 60) / Math.max(1, lanes.length);
     view.compact = laneW < 150;
     W.classList.toggle("compact", view.compact);
@@ -85,13 +69,13 @@
 
     const shown = D.TITLES.filter(R.matches);
     const items = [];
-    shown.forEach((t) => titleLanes(t).forEach((l) => view.lanes.has(l) && items.push({ kind: "t", year: t.start, lane: l, t })));
+    shown.forEach((t) => titleLanes(t).forEach((l) => on.has(l) && items.push({ kind: "t", year: t.start, lane: l, t })));
     if (R.state.events && shown.length) {
       const lo = Math.min(...shown.map((t) => t.start)), hi = Math.max(...shown.map((t) => t.end));
       const span = Math.max(50, (hi - lo) * 0.05);
       D.EVENTS.forEach((e) => {
         const l = eventLane(e);
-        if (!view.lanes.has(l) || e.year < lo - span || e.year > hi + span) return;
+        if (!on.has(l) || e.year < lo - span || e.year > hi + span) return;
         if (R.state.from != null && e.year < R.state.from) return;
         if (R.state.to != null && e.year > R.state.to) return;
         items.push({ kind: "e", year: e.year, lane: l, e });
@@ -176,7 +160,7 @@
     $("wHeads").style.setProperty("--n", lanes.length);
     $("wHeads").innerHTML = `<span class="w-corner"></span>` + lanes.map((l) => `<button type="button" class="w-head" data-lane="${l.id}" title="Hide ${esc(l.label)}${lanes.length > 1 ? "" : " (at least one lane stays)"}">
       <b>${esc(view.compact ? l.short : l.label)} <span aria-hidden="true">×</span></b><small data-count="${l.id}"></small></button>`).join("");
-    const hidden = LANES.filter((l) => !view.lanes.has(l.id));
+    const hidden = LANES.filter((l) => !view.lanes.has(l.id) && (!rf.size || rf.has(l.id)));
     $("wHidden").innerHTML = hidden.map((l) => `<button type="button" class="w-add" data-lane="${l.id}">+ ${esc(l.short)}</button>`).join("");
     cards = [...$("wLanes").querySelectorAll(".w-card")];
     spans = [...$("wLanes").querySelectorAll(".w-span")];
@@ -263,8 +247,7 @@
   addEventListener("resize", () => {
     if (!view.on) return;
     const was = view.compact;
-    const lanes = view.lanes.size;
-    if ((($("wLanes").clientWidth / lanes) < 150) !== was) keepYear(build); else schedule();
+    if ((($("wLanes").clientWidth / Math.max(1, $("wLanes").style.getPropertyValue("--n"))) < 150) !== was) keepYear(build); else schedule();
   });
 
   // Rebuild while keeping the year under the line where it is
