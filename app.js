@@ -117,7 +117,13 @@
     </article>`;
   }
 
+  const renderHooks = [];
   function render() {
+    renderEras();
+    renderHooks.forEach((f) => f());
+  }
+
+  function renderEras() {
     const shown = D.TITLES.filter(matches);
     const items = shown.map((t) => ({ kind: "t", year: t.start, t, era: titleEra(t) }));
     if (state.events && shown.length) {
@@ -173,7 +179,7 @@
     if (fig) {
       state.figure = fig.dataset.figure;
       update();
-      $("timeline").scrollIntoView({ behavior: "smooth", block: "start" });
+      (document.querySelector(".view:not([hidden])") || $("timeline")).scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
     const jump = ev.target.closest("[data-jump]");
@@ -207,6 +213,9 @@
     const open = $("filters").classList.toggle("open");
     $("filterToggle").setAttribute("aria-expanded", open);
   });
+
+  // Shared with world.js (the World view), which reuses the same filters and cards.
+  window.REEL = { D, T, state, matches, card, fmtYear, esc, tierColor, onRender: (f) => renderHooks.push(f), rerender: render };
 
   render();
 }
