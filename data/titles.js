@@ -1987,6 +1987,16 @@ window.TIMELINE_DATA = {
       genres: ["Adventure", "Drama"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu"],
       note: "French blockbuster version of Dumas, with real French locations." },
 
+    { id: "three-musketeers-milady", era: "stuart", title: "The Three Musketeers: Milady", format: "Movie", released: "2023", network: "Cinema",
+      start: 1627, end: 1628, depicted: "1627–1628", tier: "fiction",
+      genres: ["Adventure", "Drama"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu"],
+      note: "Part two of the French version, with Eva Green as Milady. The siege of La Rochelle is real history; the plot is Dumas." },
+
+    { id: "three-musketeers-1993", era: "stuart", title: "The Three Musketeers", format: "Movie", released: "1993", network: "Cinema",
+      start: 1625, end: 1625, depicted: "1625", tier: "fiction",
+      genres: ["Adventure", "Comedy"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu", "Anne of Austria"],
+      note: "Disney's light, fast take with Charlie Sheen and Kiefer Sutherland. Real king and cardinal, fictional heroes and a loose plot." },
+
     { id: "girl-with-a-pearl-earring", era: "stuart", title: "Girl with a Pearl Earring", format: "Movie", released: "2003", network: "Cinema",
       start: 1665, end: 1665, depicted: "1665", tier: "mixed",
       genres: ["Drama"], regions: ["Netherlands"], figures: ["Johannes Vermeer"],
@@ -3113,6 +3123,16 @@ window.TIMELINE_DATA = {
       start: 1830, end: 1830, depicted: "1830", tier: "mixed",
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["Jane Austen", "Cassandra Austen"],
       note: "Jane's sister Cassandra looks back after Jane's death and why she burned her letters. Real people, imagined story." },
+
+    { id: "count-of-monte-cristo-2024", era: "regency", title: "The Count of Monte Cristo", format: "Movie", released: "2024", network: "Cinema",
+      start: 1815, end: 1838, depicted: "1815–1838", tier: "fiction",
+      genres: ["Adventure", "Drama", "Romance"], regions: ["France"], figures: [],
+      note: "The French film with Pierre Niney. A sailor wrongly jailed in 1815, in Napoleon's last days, escapes and takes revenge as a rich count. Dumas fiction, loosely inspired by a real case of revenge." },
+
+    { id: "count-of-monte-cristo-2002", era: "regency", title: "The Count of Monte Cristo", format: "Movie", released: "2002", network: "Cinema",
+      start: 1815, end: 1838, depicted: "1815–1838", tier: "fiction",
+      genres: ["Adventure", "Drama", "Romance"], regions: ["France"], figures: ["Napoleon Bonaparte"],
+      note: "Jim Caviezel as Edmond Dantès, with a short scene of Napoleon in exile on Elba. Dumas fiction with a much happier ending than the book." },
 
     { id: "cien-anos-de-soledad", era: "regency", lanes: ["americas"], title: "Cien años de soledad", searchTitle: "One Hundred Years of Solitude", format: "Series", released: "2024–2026", network: "Netflix",
       start: 1820, end: 1930, depicted: "c. 1820s–1920s Colombia", tier: "fiction",
