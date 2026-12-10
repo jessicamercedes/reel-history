@@ -2728,6 +2728,21 @@ window.TIMELINE_DATA = {
       genres: ["Drama", "Political"], regions: ["America", "Germany"], figures: ["James B. Donovan", "Rudolf Abel", "Francis Gary Powers"],
       note: "Tom Hanks negotiates a Cold War spy swap in Berlin." },
 
+    { id: "one-two-three", era: "postwar", title: "One, Two, Three", format: "Movie", released: "1961", network: "Cinema",
+      start: 1961, end: 1961, depicted: "1961 West Berlin", tier: "fiction",
+      genres: ["Comedy"], regions: ["Germany"], figures: [],
+      note: "Billy Wilder's fast Cold War farce about a Coca-Cola boss in West Berlin. The Wall went up during the shoot, and the crew had to rebuild the Brandenburg Gate scenes in Munich." },
+
+    { id: "der-tunnel", era: "postwar", title: "The Tunnel (Der Tunnel)", searchTitle: "Der Tunnel", format: "Movie", released: "2001", network: "Sat.1",
+      start: 1961, end: 1962, depicted: "1961–1962 Berlin", tier: "mixed",
+      genres: ["Drama", "Adventure"], regions: ["Germany"], figures: ["Hasso Herschel"],
+      note: "Based on a real 1962 escape tunnel dug under the new Berlin Wall, led by swimmer Hasso Herschel. Names and some events are changed." },
+
+    { id: "spy-who-came-in-from-the-cold", era: "postwar", title: "The Spy Who Came in from the Cold", format: "Movie", released: "1965", network: "Cinema",
+      start: 1962, end: 1962, depicted: "Early 1960s Berlin", tier: "fiction",
+      genres: ["Drama", "Political"], regions: ["Germany", "England"], figures: [],
+      note: "Richard Burton as a worn-out British spy in John le Carré's bleak thriller, set at the Wall soon after it was built. Fiction, but it reflects how real Cold War spying worked." },
+
     { id: "the-right-stuff", era: "postwar", title: "The Right Stuff", format: "Movie", released: "1983", network: "Cinema",
       start: 1947, end: 1963, depicted: "1947–1963", tier: "mixed",
       genres: ["Drama", "Adventure"], regions: ["America"], figures: ["Chuck Yeager", "John Glenn", "Alan Shepard"],
@@ -2907,6 +2922,16 @@ window.TIMELINE_DATA = {
       start: 1991, end: 1991, depicted: "Christmas 1991", tier: "fiction",
       genres: ["Drama"], regions: ["England"], figures: ["Princess Diana"],
       note: "Kristen Stewart as Diana over one imagined Christmas weekend." },
+
+    { id: "deutschland-83", era: "late20", title: "Deutschland 83", format: "Series", released: "2015", network: "RTL / SundanceTV",
+      start: 1983, end: 1983, depicted: "1983 West Germany", tier: "mixed",
+      genres: ["Drama", "Political"], regions: ["Germany"], figures: [],
+      note: "A young East German soldier is sent undercover into the West German army. He is invented, but the Pershing missiles and the Able Archer war scare were real." },
+
+    { id: "atomic-blonde", era: "late20", title: "Atomic Blonde", format: "Movie", released: "2017", network: "Cinema",
+      start: 1989, end: 1989, depicted: "November 1989 Berlin", tier: "fiction",
+      genres: ["Adventure"], regions: ["Germany"], figures: [],
+      note: "Charlize Theron as an MI6 agent in Berlin in the days before the Wall falls. Pure spy fiction against a real backdrop." },
 
     { id: "twenty-five-twenty-one", era: "late20", title: "Twenty-Five Twenty-One", format: "Series", released: "2022", network: "tvN / Netflix",
       start: 1998, end: 2001, depicted: "1998–2001 South Korea", tier: "fiction",
