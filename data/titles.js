@@ -2572,6 +2572,21 @@ window.TIMELINE_DATA = {
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["George VI", "Lionel Logue", "Edward VIII", "Winston Churchill"],
       note: "George VI and his speech therapist. Real friendship, with Churchill's role changed." },
 
+    { id: "downton-abbey-2019", era: "twenties", title: "Downton Abbey", format: "Movie", released: "2019", network: "Cinema",
+      start: 1927, end: 1927, depicted: "1927", tier: "fiction",
+      genres: ["Drama", "Comedy"], regions: ["England"], figures: ["George V", "Mary of Teck"],
+      note: "The first film after the series: King George V and Queen Mary come to stay. The royal tour of Yorkshire is real; the visit to Downton is invented." },
+
+    { id: "downton-abbey-a-new-era", era: "twenties", title: "Downton Abbey: A New Era", format: "Movie", released: "2022", network: "Cinema",
+      start: 1928, end: 1928, depicted: "1928", tier: "fiction",
+      genres: ["Drama", "Comedy", "Romance"], regions: ["England", "France"], figures: [],
+      note: "A film crew takes over the house as silent movies give way to the talkies, while the family travels to a villa in the south of France." },
+
+    { id: "downton-abbey-grand-finale", era: "twenties", title: "Downton Abbey: The Grand Finale", format: "Movie", released: "2025", network: "Cinema",
+      start: 1930, end: 1930, depicted: "1930", tier: "fiction",
+      genres: ["Drama", "Comedy"], regions: ["England"], figures: ["Noël Coward"],
+      note: "The last film: Lady Mary faces scandal after her divorce, and the Crawleys feel the money troubles of the Depression." },
+
     { id: "rrr", era: "twenties", title: "RRR", format: "Movie", released: "2022", network: "Cinema",
       start: 1920, end: 1920, depicted: "1920 British India", tier: "fiction",
       genres: ["Drama", "Adventure", "Musical"], regions: ["India"], figures: ["Alluri Sitarama Raju", "Komaram Bheem"],
@@ -3098,6 +3113,11 @@ window.TIMELINE_DATA = {
       start: 1830, end: 1830, depicted: "1830", tier: "mixed",
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["Jane Austen", "Cassandra Austen"],
       note: "Jane's sister Cassandra looks back after Jane's death and why she burned her letters. Real people, imagined story." },
+
+    { id: "cien-anos-de-soledad", era: "regency", lanes: ["americas"], title: "Cien años de soledad", searchTitle: "One Hundred Years of Solitude", format: "Series", released: "2024–2026", network: "Netflix",
+      start: 1820, end: 1930, depicted: "c. 1820s–1920s Colombia", tier: "fiction",
+      genres: ["Drama", "Fantasy", "Romance"], regions: ["Colombia"], figures: [],
+      note: "Gabriel García Márquez's magical-realist saga of the Buendía family in the invented town of Macondo. Fiction, but it echoes real Colombian history: the civil wars between Liberals and Conservatives and the 1928 banana massacre." },
 
     { id: "austenland", era: "today", title: "Austenland", format: "Movie", released: "2013", network: "Cinema",
       start: 2013, end: 2013, depicted: "Modern England", tier: "fiction",
