@@ -1987,6 +1987,16 @@ window.TIMELINE_DATA = {
       genres: ["Adventure", "Drama"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu"],
       note: "French blockbuster version of Dumas, with real French locations." },
 
+    { id: "three-musketeers-milady", era: "stuart", title: "The Three Musketeers: Milady", format: "Movie", released: "2023", network: "Cinema",
+      start: 1627, end: 1628, depicted: "1627–1628", tier: "fiction",
+      genres: ["Adventure", "Drama"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu"],
+      note: "Part two of the French version, with Eva Green as Milady. The siege of La Rochelle is real history; the plot is Dumas." },
+
+    { id: "three-musketeers-1993", era: "stuart", title: "The Three Musketeers", format: "Movie", released: "1993", network: "Cinema",
+      start: 1625, end: 1625, depicted: "1625", tier: "fiction",
+      genres: ["Adventure", "Comedy"], regions: ["France"], figures: ["Louis XIII", "Cardinal Richelieu", "Anne of Austria"],
+      note: "Disney's light, fast take with Charlie Sheen and Kiefer Sutherland. Real king and cardinal, fictional heroes and a loose plot." },
+
     { id: "girl-with-a-pearl-earring", era: "stuart", title: "Girl with a Pearl Earring", format: "Movie", released: "2003", network: "Cinema",
       start: 1665, end: 1665, depicted: "1665", tier: "mixed",
       genres: ["Drama"], regions: ["Netherlands"], figures: ["Johannes Vermeer"],
@@ -2572,6 +2582,21 @@ window.TIMELINE_DATA = {
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["George VI", "Lionel Logue", "Edward VIII", "Winston Churchill"],
       note: "George VI and his speech therapist. Real friendship, with Churchill's role changed." },
 
+    { id: "downton-abbey-2019", era: "twenties", title: "Downton Abbey", format: "Movie", released: "2019", network: "Cinema",
+      start: 1927, end: 1927, depicted: "1927", tier: "fiction",
+      genres: ["Drama", "Comedy"], regions: ["England"], figures: ["George V", "Mary of Teck"],
+      note: "The first film after the series: King George V and Queen Mary come to stay. The royal tour of Yorkshire is real; the visit to Downton is invented." },
+
+    { id: "downton-abbey-a-new-era", era: "twenties", title: "Downton Abbey: A New Era", format: "Movie", released: "2022", network: "Cinema",
+      start: 1928, end: 1928, depicted: "1928", tier: "fiction",
+      genres: ["Drama", "Comedy", "Romance"], regions: ["England", "France"], figures: [],
+      note: "A film crew takes over the house as silent movies give way to the talkies, while the family travels to a villa in the south of France." },
+
+    { id: "downton-abbey-grand-finale", era: "twenties", title: "Downton Abbey: The Grand Finale", format: "Movie", released: "2025", network: "Cinema",
+      start: 1930, end: 1930, depicted: "1930", tier: "fiction",
+      genres: ["Drama", "Comedy"], regions: ["England"], figures: ["Noël Coward"],
+      note: "The last film: Lady Mary faces scandal after her divorce, and the Crawleys feel the money troubles of the Depression." },
+
     { id: "rrr", era: "twenties", title: "RRR", format: "Movie", released: "2022", network: "Cinema",
       start: 1920, end: 1920, depicted: "1920 British India", tier: "fiction",
       genres: ["Drama", "Adventure", "Musical"], regions: ["India"], figures: ["Alluri Sitarama Raju", "Komaram Bheem"],
@@ -3098,6 +3123,21 @@ window.TIMELINE_DATA = {
       start: 1830, end: 1830, depicted: "1830", tier: "mixed",
       genres: ["Drama", "Biography"], regions: ["England"], figures: ["Jane Austen", "Cassandra Austen"],
       note: "Jane's sister Cassandra looks back after Jane's death and why she burned her letters. Real people, imagined story." },
+
+    { id: "count-of-monte-cristo-2024", era: "regency", title: "The Count of Monte Cristo", format: "Movie", released: "2024", network: "Cinema",
+      start: 1815, end: 1838, depicted: "1815–1838", tier: "fiction",
+      genres: ["Adventure", "Drama", "Romance"], regions: ["France"], figures: [],
+      note: "The French film with Pierre Niney. A sailor wrongly jailed in 1815, in Napoleon's last days, escapes and takes revenge as a rich count. Dumas fiction, loosely inspired by a real case of revenge." },
+
+    { id: "count-of-monte-cristo-2002", era: "regency", title: "The Count of Monte Cristo", format: "Movie", released: "2002", network: "Cinema",
+      start: 1815, end: 1838, depicted: "1815–1838", tier: "fiction",
+      genres: ["Adventure", "Drama", "Romance"], regions: ["France"], figures: ["Napoleon Bonaparte"],
+      note: "Jim Caviezel as Edmond Dantès, with a short scene of Napoleon in exile on Elba. Dumas fiction with a much happier ending than the book." },
+
+    { id: "cien-anos-de-soledad", era: "regency", lanes: ["americas"], title: "Cien años de soledad", searchTitle: "One Hundred Years of Solitude", format: "Series", released: "2024–2026", network: "Netflix",
+      start: 1820, end: 1930, depicted: "c. 1820s–1920s Colombia", tier: "fiction",
+      genres: ["Drama", "Fantasy", "Romance"], regions: ["Colombia"], figures: [],
+      note: "Gabriel García Márquez's magical-realist saga of the Buendía family in the invented town of Macondo. Fiction, but it echoes real Colombian history: the civil wars between Liberals and Conservatives and the 1928 banana massacre." },
 
     { id: "austenland", era: "today", title: "Austenland", format: "Movie", released: "2013", network: "Cinema",
       start: 2013, end: 2013, depicted: "Modern England", tier: "fiction",
